@@ -1,0 +1,1022 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="澳門大學 JAPN1004 Quiz 3 溫習：第5–6課生字、助詞、日期讀音、模擬練習，附日語發音。">
+<title>JAPN1004 Quiz 3　第5–6課</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --paper: #f3efe4; --card: #fffdf8; --ink: #1c2430; --muted: #5c6570;
+    --line: #e3d9c6; --teal: #0c5f59; --teal-soft: #e5f3f1; --seal: #9d341f;
+    --gold: #8a6230; --ok: #1d7a45; --ok-bg: #e7f6ee; --bad: #a32626; --bad-bg: #fdecec;
+    --shadow: 0 10px 30px rgba(60, 42, 20, 0.06);
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0; color: var(--ink);
+    background: radial-gradient(1200px 500px at 10% -10%, #efe4cf 0%, transparent 55%), var(--paper);
+    font-family: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", "Noto Sans JP", sans-serif;
+    font-size: 17px; line-height: 1.65;
+  }
+  .jp, .kana, .kanji, .ex, input.ans, .flash-jp { font-family: "Noto Sans JP", "Yu Gothic", "Meiryo", "Hiragino Sans", sans-serif; }
+  a { color: var(--teal); }
+  header.top, footer, main { max-width: 1080px; margin: 0 auto; }
+  header.top { padding: 28px 20px 18px; }
+  .eyebrow { letter-spacing: .14em; text-transform: uppercase; font-size: 12px; color: var(--gold); margin: 0 0 6px; font-weight: 700; }
+  h1 { font-size: clamp(1.8rem, 4vw, 2.6rem); line-height: 1.25; margin: 0 0 8px; }
+  h2 { font-size: 1.55rem; margin: 0 0 8px; line-height: 2.15; padding-top: .35em; }
+  h3 { font-size: 1.15rem; margin: 22px 0 8px; line-height: 2.15; padding-top: .45em; }
+  .lede { margin: 0; color: var(--muted); max-width: 46rem; }
+  .meta, .chips { display: flex; flex-wrap: wrap; gap: 8px; }
+  .meta { margin-top: 16px; }
+  .pill { background: var(--card); border: 1px solid var(--line); border-radius: 999px; padding: 6px 12px; font-size: 14px; }
+  .pill strong { color: var(--seal); }
+  nav.bar { position: sticky; top: 0; z-index: 20; background: rgba(243, 239, 228, .92); backdrop-filter: blur(10px); border-bottom: 1px solid var(--line); }
+  nav.bar .inner { max-width: 1080px; margin: 0 auto; padding: 8px 16px; display: flex; gap: 8px; overflow-x: auto; }
+  nav.bar a { flex: 0 0 auto; text-decoration: none; color: var(--ink); background: var(--card); border: 1px solid var(--line); border-radius: 999px; padding: 8px 12px; font-size: 14px; }
+  main { padding: 18px 16px 80px; }
+  section { margin: 0 0 28px; }
+  .block, .q, .flash, .dlg, .vcard { background: var(--card); border: 1px solid var(--line); border-radius: 16px; box-shadow: var(--shadow); }
+  .block, .dlg, .q { padding: 14px 16px; margin: 10px 0; }
+  .note { background: var(--teal-soft); border-radius: 14px; padding: 12px 14px; margin: 10px 0; }
+  .warn { background: #fbf1e6; border-radius: 14px; padding: 12px 14px; margin: 10px 0; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(270px, 1fr)); gap: 10px; }
+  .vcard { display: grid; grid-template-columns: 1fr auto; gap: 8px; align-items: center; border-radius: 14px; padding: 10px 10px 10px 12px; }
+  .vcard.known { opacity: .45; }
+  .kanji { font-size: 1.35rem; font-weight: 700; line-height: 1.3; }
+  .kana { color: var(--teal); font-size: .95rem; }
+  .zh, .ex-zh, .title-zh { color: var(--muted); }
+  .title-zh { display: block; font-size: 1rem; font-weight: 500; }
+  button.speak, button.know, button.btn, button.check, button.reveal { font: inherit; cursor: pointer; border: 0; }
+  button.speak { width: 44px; height: 44px; border-radius: 50%; background: var(--seal); color: white; display: grid; place-items: center; }
+  button.speak.on { outline: 3px solid #f2c7be; }
+  button.speak svg { width: 22px; height: 22px; fill: currentColor; }
+  button.know { background: transparent; color: var(--muted); font-size: 12px; }
+  .tools { display: flex; flex-direction: column; gap: 6px; }
+  .exline { display: flex; align-items: flex-start; gap: 8px; margin: 8px 0; }
+  .ex-pair { display: flex; flex-direction: column; flex: 1; min-width: 0; }
+  .ex, .jp { font-size: 1.08rem; line-height: 2.05; }
+  .yomi { display: inline-flex; flex-direction: column; align-items: center; vertical-align: bottom; line-height: 1; margin: 0 0.04em; }
+  .yomi-rt { font-size: 0.58em; line-height: 1.15; font-weight: 500; color: var(--teal); user-select: none; white-space: nowrap; }
+  .yomi-rb { line-height: 1.25; }
+  .dlg-zh { display: block; margin: 2px 0 10px; }
+  .who { color: var(--gold); font-weight: 700; }
+  .pattern { font-weight: 700; color: var(--teal); }
+  .search, input.ans { font: inherit; padding: 10px 12px; border-radius: 10px; border: 1px solid #d9d0c0; background: white; }
+  .search { width: 100%; margin: 8px 0 12px; }
+  input.ans { font-size: 1.05rem; min-width: min(100%, 220px); flex: 1 1 180px; font-family: "Noto Sans JP", "Yu Gothic", sans-serif; }
+  .q .row, .q label.exline { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+  button.btn, button.check, button.reveal { background: var(--teal); color: white; border-radius: 10px; padding: 10px 14px; min-height: 44px; }
+  button.reveal { background: transparent; color: var(--teal); border: 1px solid var(--teal); }
+  .feedback { margin: 8px 0 0; }
+  .q.ok { background: var(--ok-bg); }
+  .q.bad { background: var(--bad-bg); }
+  .score { font-size: 1.2rem; font-weight: 700; }
+  .flash { padding: 22px 16px; text-align: center; min-height: 180px; }
+  .flash-zh { font-size: 1.4rem; }
+  .flash-jp { font-size: 2rem; font-weight: 700; }
+  .hidden { display: none !important; }
+  .lesson-kicker { color: var(--gold); font-weight: 700; margin: 0; letter-spacing: .08em; }
+  .table-wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: 14px; background: var(--card); }
+  table.plain { width: 100%; border-collapse: collapse; }
+  th, td { padding: 8px 10px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+  th { background: #f7f1e4; }
+  footer { padding: 0 16px 40px; color: var(--muted); font-size: .92rem; }
+  .toast { position: fixed; left: 50%; bottom: 16px; transform: translateX(-50%); background: var(--ink); color: white; padding: 10px 14px; border-radius: 999px; display: none; z-index: 30; max-width: 90vw; }
+  @media (max-width: 640px) { body { font-size: 16.5px; } .grid { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<header class="top">
+  <p class="eyebrow">University of Macau · JAPN1004 · 2026/2027 Semester 1</p>
+  <h1>Quiz 3　第5–6課</h1>
+  <p class="lede">範圍是《大家的日本語 初級Ⅰ 改訂版》第5課、第6課。漢字上面是讀音。電腦用系統日語；手機改播日語語音，請關掉靜音並保持網路連線。<a href="index.html">第1–4課期中溫習</a></p>
+  <div class="meta">
+    <span class="pill">Quiz L5–6 <strong>11月5日（星期四）</strong></span>
+    <span class="pill">へ・で・と・を・ませんか</span>
+    <span class="pill" id="countPill">生字載入中</span>
+  </div>
+  <div class="warn hidden" id="voiceBanner">這部裝置還沒有日語語音。Windows 可加裝日本語語音；手機請用網路，按鈕會改播日語錄音。</div>
+</header>
+<nav class="bar" aria-label="頁內導覽">
+  <div class="inner">
+    <a href="index.html">第1–4課</a>
+    <a href="#traps">易錯</a>
+    <a href="#l5">第5課</a>
+    <a href="#dates">日期讀音</a>
+    <a href="#l6">第6課</a>
+    <a href="#cards">生字卡</a>
+    <a href="#quiz">模擬試題</a>
+    <a href="#top" id="stopLink">停止發音</a>
+  </div>
+</nav>
+<main id="app"></main>
+<p class="toast" id="toast" role="status"></p>
+<footer>
+  <p>依第5、6課講義和課本生字表整理，題型對應講義裡的練習和問題。語音不是課本錄音。手機請關掉靜音。</p>
+</footer>
+<script>
+const SPEAKER = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9v6h4l5 4V5L7 9H3zm13.5 3a4.5 4.5 0 0 0-2.5-4.03v8.06A4.5 4.5 0 0 0 16.5 12zM14 3.23v2.06a7 7 0 0 1 0 13.42v2.06a9 9 0 0 0 0-17.54z"/></svg>';
+
+const LESSONS = [
+  {
+    id: "l5",
+    kicker: "Lesson 5",
+    title: "この電車は甲子園へ行きますか",
+    zhTitle: "這班電車去甲子園嗎",
+    sub: "行きます・来ます・帰ります。へ、で、と、いつ。",
+    groups: [
+      { name: "移動・交通", items: [
+        ["いきます", "行きます", "去"],
+        ["きます", "来ます", "來"],
+        ["かえります", "帰ります", "回去、回來"],
+        ["がっこう", "学校", "學校"],
+        ["スーパー", "", "超市"],
+        ["えき", "駅", "車站"],
+        ["ひこうき", "飛行機", "飛機"],
+        ["ふね", "船", "船"],
+        ["でんしゃ", "電車", "電氣火車"],
+        ["ちかてつ", "地下鉄", "地鐵"],
+        ["しんかんせん", "新幹線", "新幹線"],
+        ["バス", "", "公車"],
+        ["タクシー", "", "計程車"],
+        ["じてんしゃ", "自転車", "自行車"],
+        ["あるいて", "歩いて", "走路。本身已表示方式，不再加で"]
+      ]},
+      { name: "人", items: [
+        ["ひと", "人", "人"],
+        ["ともだち", "友達", "朋友"],
+        ["かれ", "彼", "他；也可以指男朋友"],
+        ["かのじょ", "彼女", "她；也可以指女朋友"],
+        ["かぞく", "家族", "家人"],
+        ["ひとりで", "一人で", "自己一個人。不用と"]
+      ]},
+      { name: "時候", items: [
+        ["せんしゅう", "先週", "上星期"],
+        ["こんしゅう", "今週", "這個星期"],
+        ["らいしゅう", "来週", "下星期"],
+        ["せんげつ", "先月", "上個月"],
+        ["こんげつ", "今月", "這個月"],
+        ["らいげつ", "来月", "下個月"],
+        ["きょねん", "去年", "去年"],
+        ["ことし", "", "今年"],
+        ["らいねん", "来年", "明年"],
+        ["なんねん", "何年", "哪一年。なんねん"],
+        ["なんがつ", "何月", "幾月。なんがつ"],
+        ["なんにち", "何日", "幾號，或幾天。なんにち"],
+        ["いつ", "", "什麼時候"],
+        ["たんじょうび", "誕生日", "生日"]
+      ]},
+      { name: "会話・地名", items: [
+        ["どうもありがとうございました", "", "非常感謝。事情已經做完用ました"],
+        ["どういたしまして", "", "不客氣"],
+        ["ばんせん", "番線", "月台。5番線＝ごばんせん"],
+        ["つぎ", "次", "下一個。次の普通"],
+        ["ふつう", "普通", "普通車"],
+        ["きゅうこう", "急行", "快車"],
+        ["とっきゅう", "特急", "特急"],
+        ["こうしえん", "甲子園", "甲子園"],
+        ["おおさかじょう", "大阪城", "大阪城"]
+      ]}
+    ],
+    blocks: [
+      { h: "文型1　場所へ 行きます／来ます／帰ります", p: "へ 寫成へ，讀え。問地點用どこへ。哪裡都不去，用どこへも／どこも，後面接否定。", ex: [
+        ["わたしは京都へ行きます。", "我去京都。"],
+        ["彼は来年マカオ大学へ来ます。", "他明年來澳門大學。"],
+        ["わたしはうちへ帰ります。", "我回家。"],
+        ["彼女は先月どこへ行きましたか。……京都へ行きました。", "她上個月去了哪裡？……去了京都。"],
+        ["あしたどこへ行きますか。……どこへも行きません。", "明天去哪裡？……哪裡都不去。"]
+      ]},
+      { h: "文型2　手段で 場所へ", p: "交通工具用で。問法是何で，讀なんで，不讀なにで。歩いて 已經是方式，不加で。", ex: [
+        ["わたしはタクシーでうちへ帰ります。", "我坐計程車回家。"],
+        ["彼女は飛行機で日本へ行きます。", "她坐飛機去日本。"],
+        ["田中さんは船でマカオへ来ました。", "田中坐船來了澳門。"],
+        ["何で学校へ来ましたか。……バスで来ました。", "你怎麼來學校的？……坐公車來的。"],
+        ["何でうちへ帰りますか。……歩いて帰ります。", "你怎麼回家？……走路回去。"],
+        ["自転車で学校へ行きます。", "騎自行車去學校。"],
+        ["飛行機で東京へ行きます。", "坐飛機去東京。"],
+        ["船で九州へ行きます。", "坐船去九州。"],
+        ["歩いて駅へ行きます。", "走路去車站。"]
+      ]},
+      { h: "文型3　人といっしょに行く", p: "和誰一起用と。問だれと。自己一個人用一人で，不用一人と。", ex: [
+        ["わたしは家族と日本へ来ました。", "我和家人一起來了日本。"],
+        ["友達と秋葉原へ行きます。", "和朋友去秋葉原。"],
+        ["だれと美術館へ行きますか。……彼女と行きます。", "和誰去美術館？……和女朋友去。"],
+        ["おとといだれと新宿へ行きましたか。……一人で行きました。", "前天和誰去了新宿？……自己一個人去的。"],
+        ["会社の人と広島へ行きます。", "和公司的人去廣島。"]
+      ]},
+      { h: "いつ：有的要に，有的不要", p: "幾點、幾月幾日要に。來週、來月、來年、今天、明天、昨天、いつ 本身已經是時間，不再加に。回答「生日是幾月幾日」是名詞句，用です，不加に。", ex: [
+        ["いつ京都へ行きますか。……3月3日に行きます。", "什麼時候去京都？……3月3日去。"],
+        ["いつ東京へ行きますか。……来週行きます。", "什麼時候去東京？……下星期去。"],
+        ["いつ日本へ来ましたか。……去年の9月に来ました。", "什麼時候來日本的？……去年9月來的。"],
+        ["毎朝何時に会社へ行きますか。……7時半に行きます。", "每天早上幾點去公司？……7點半去。"],
+        ["誕生日はいつですか。……11月1日です。", "生日是什麼時候？……11月1日。"],
+        ["あした友達と自転車で美術館へ行きます。", "明天和朋友騎自行車去美術館。"],
+        ["先週の日曜日に彼女と電車で甲子園へ行きました。", "上星期日和她坐電車去了甲子園。"],
+        ["昼休みに一人で歩いて図書館へ行きます。", "午休一個人走路去圖書館。"]
+      ]}
+    ],
+    dialogue: [
+      ["サントス", "すみません。甲子園までいくらですか。", "請問，到甲子園多少錢？"],
+      ["女の人", "350円です。", "350日圓。"],
+      ["サントス", "350円ですね。ありがとうございました。", "350日圓對吧。非常感謝。"],
+      ["女の人", "どういたしまして。", "不客氣。"],
+      ["サントス", "甲子園は何番線ですか。", "甲子園是第幾月台？"],
+      ["駅員", "5番線です。", "5號月台。"],
+      ["サントス", "この電車は甲子園へ行きますか。", "這班電車去甲子園嗎？"],
+      ["男の人", "いいえ。次の「普通」ですよ。", "不是。下一班普通車才去。"]
+    ],
+    dialogueNote: "謝謝一件已經做完的事，用ありがとうございました。還在進行或一般道謝，用ありがとうございます。",
+    traps: [
+      "へ 寫へ，讀え。不要寫成え。",
+      "交通工具是で：電車で行きます。走路是歩いて帰ります，不加で。",
+      "何で 讀なんで。何を、何も 的何讀なに。",
+      "和人一起用と。一人で 不用と。",
+      "3月3日に行きます 有に。来週行きます、いつ行きますか 不加に。",
+      "生日的回答是11月1日です，不是11月1日にです。",
+      "どこへも行きません：哪裡都不去，動詞用否定。",
+      "4月しがつ、7月しちがつ、9月くがつ。1日ついたち、20日はつか，和「4時よじ」不是同一套。"
+    ]
+  },
+  {
+    id: "l6",
+    kicker: "Lesson 6",
+    title: "いっしょに行きませんか",
+    zhTitle: "要不要一起去",
+    sub: "を、場所で、ませんか、ましょう。",
+    groups: [
+      { name: "動詞", items: [
+        ["たべます", "食べます", "吃"],
+        ["のみます", "飲みます", "喝"],
+        ["すいます", "吸います", "吸。たばこを吸います"],
+        ["みます", "見ます", "看"],
+        ["ききます", "聞きます", "聽"],
+        ["よみます", "読みます", "讀、看（書、報）"],
+        ["かきます", "書きます", "寫；畫也用這個"],
+        ["かいます", "買います", "買"],
+        ["とります", "撮ります", "拍。写真を撮ります"],
+        ["します", "", "做。サッカーをします、宿題をします"],
+        ["あいます", "会います", "見面。友達に会います，人用に"]
+      ]},
+      { name: "吃的喝的", items: [
+        ["ごはん", "", "飯；一餐"],
+        ["あさごはん", "朝ごはん", "早餐"],
+        ["ひるごはん", "昼ごはん", "午餐"],
+        ["ばんごはん", "晩ごはん", "晚餐"],
+        ["パン", "", "麵包"],
+        ["たまご", "卵", "蛋"],
+        ["にく", "肉", "肉"],
+        ["さかな", "魚", "魚"],
+        ["やさい", "野菜", "蔬菜"],
+        ["くだもの", "果物", "水果"],
+        ["みず", "水", "水"],
+        ["おちゃ", "お茶", "茶、綠茶"],
+        ["こうちゃ", "紅茶", "紅茶"],
+        ["ぎゅうにゅう", "牛乳", "牛奶"],
+        ["ジュース", "", "果汁"],
+        ["ビール", "", "啤酒"],
+        ["おさけ", "お酒", "酒"],
+        ["たばこ", "", "香煙"]
+      ]},
+      { name: "東西・活動", items: [
+        ["てがみ", "手紙", "信"],
+        ["レポート", "", "報告。用書きます，不說レポートをします"],
+        ["しゃしん", "写真", "照片"],
+        ["ビデオ", "", "錄影"],
+        ["みせ", "店", "商店"],
+        ["にわ", "庭", "院子"],
+        ["しゅくだい", "宿題", "作業。宿題をします"],
+        ["テニス", "", "網球。テニスをします"],
+        ["サッカー", "", "足球。サッカーをします"],
+        ["おはなみ", "お花見", "看櫻花。お花見をします"],
+        ["なに", "何", "什麼。何を 讀なにを"]
+      ]},
+      { name: "一起、頻率、店名", items: [
+        ["いっしょに", "", "一起"],
+        ["ちょっと", "", "一下；一點點"],
+        ["いつも", "", "總是、經常"],
+        ["ときどき", "時々", "有時候"],
+        ["それから", "", "然後"],
+        ["ええ", "", "嗯、好。接受邀請時常用"],
+        ["いいですね", "", "真好"],
+        ["わかりました", "", "知道了"],
+        ["なんですか", "何ですか", "什麼事？"],
+        ["またあした", "", "那明天見。じゃ、またあした"],
+        ["メキシコ", "", "墨西哥"],
+        ["おおさかデパート", "大阪デパート", "大阪百貨公司（虛構）"],
+        ["つるや", "鶴屋", "鶴屋（虛構餐廳）"],
+        ["フランスや", "フランス屋", "法國屋（虛構）"],
+        ["まいにちや", "毎日屋", "每日屋（虛構）"]
+      ]}
+    ],
+    blocks: [
+      { h: "文型1　名詞を 動詞", p: "を 標出吃、喝、看、買的對象。何を 問做什麼。什麼都沒做，用何も加否定，不用何を。", ex: [
+        ["わたしは本を読みます。", "我看書。"],
+        ["ごはんを食べます。", "吃飯。"],
+        ["きのう本を読みました。", "昨天看了書。"],
+        ["お酒を飲みますか。……いいえ、飲みません。", "喝酒嗎？……不喝。"],
+        ["水を飲みます。", "喝水。"],
+        ["手紙を書きます。", "寫信。"],
+        ["写真を撮ります。", "拍照。"],
+        ["毎朝何を食べますか。……パンと卵を食べます。", "每天早上吃什麼？……吃麵包和蛋。"],
+        ["けさ何を食べましたか。……何も食べませんでした。", "今天早上吃了什麼？……什麼都沒吃。"],
+        ["サッカーをします。宿題をします。", "踢足球。做作業。"],
+        ["レポートを書きます。", "寫報告。報告用書きます。"]
+      ]},
+      { h: "文型2　場所で 做事情", p: "第5課的で 是交通工具。第6課的で 是做這件事的地方。去那裡仍然用へ。同一家店：去用へ，在那裡買用で。", ex: [
+        ["駅で新聞を買います。", "在車站買報紙。"],
+        ["教室で勉強します。", "在教室學習。"],
+        ["どこでそのかばんを買いましたか。……メキシコで買いました。", "那個袋子在哪裡買的？……在墨西哥買的。"],
+        ["どこで写真を撮りますか。……庭で撮ります。", "在哪裡拍照？……在院子拍。"],
+        ["どこでミラーさんに会いますか。……駅で会います。", "在哪裡見米勒？……在車站見。"],
+        ["会社の食堂で昼ごはんを食べます。", "在公司食堂吃午飯。"],
+        ["スーパーで牛乳を買いました。", "在超市買了牛奶。"],
+        ["いつも「毎日屋」でパンを買います。時々「フランス屋」へ行きます。", "總是在每日屋買麵包。有時去法國屋。"]
+      ]},
+      { h: "文型3　〜ませんか：邀請", p: "動詞ます形去掉ます，加ませんか，是「要不要……」。接受可以說ええ、いいですね，或ええ、〜ましょう。", ex: [
+        ["いっしょに神戸へ行きませんか。", "要不要一起去神戶？"],
+        ["お酒を飲みませんか。", "要不要喝酒？"],
+        ["あしたテニスをしませんか。……ええ、いいですね。", "明天要不要打網球？……好啊。"],
+        ["いっしょに京都へ行きませんか。……ええ、行きましょう。", "要不要一起去京都？……好，走吧。"],
+        ["いっしょに映画を見ませんか。……ええ、見ましょう。", "要不要一起看電影？……好，看吧。"]
+      ]},
+      { h: "文型4　〜ましょう：我們做吧", p: "提議「我們……吧」。對方可以回答わかりました，或いいですね。邀請用ませんか，敲定用ましょう。", ex: [
+        ["ちょっと休みましょう。", "休息一下吧。"],
+        ["お花見をしましょう。", "去看櫻花吧。"],
+        ["あした10時に駅で会いましょう。……わかりました。", "明天10點在車站見吧。……知道了。"],
+        ["じゃ、11時に駅で会いましょう。", "那麼11點在車站見吧。"],
+        ["あした友達とお花見をします。ミラーさんもいっしょに行きませんか。", "明天我和朋友去看櫻花。米勒也一起去好嗎？"]
+      ]}
+    ],
+    dialogue: [
+      ["佐藤", "ミラーさん。", "米勒。"],
+      ["ミラー", "何ですか。", "什麼事？"],
+      ["佐藤", "あした友達とお花見をします。ミラーさんもいっしょに行きませんか。", "明天我和朋友去看櫻花。你也一起去好嗎？"],
+      ["ミラー", "いいですね。どこへ行きますか。", "好啊。去哪裡？"],
+      ["佐藤", "大阪城です。", "大阪城。"],
+      ["ミラー", "何時に行きますか。", "幾點去？"],
+      ["佐藤", "10時に大阪駅で会いましょう。", "10點在大阪站見吧。"],
+      ["ミラー", "わかりました。", "知道了。"],
+      ["佐藤", "じゃ、またあした。", "那明天見。"]
+    ],
+    dialogueNote: "また 後面可以接あした、午後、来週、木曜日：じゃ、また木曜日。",
+    traps: [
+      "第5課で＝交通工具。第6課で＝做事情的地點。去某地仍然用へ。",
+      "見朋友用に：友達に会います。問地點仍是どこで会いますか。",
+      "何をしますか 的何讀なに。何で、何月、何日、何時 的何讀なん。",
+      "什麼都沒吃：何も食べませんでした。不說何を食べませんでした。",
+      "サッカーをします、宿題をします、お花見をします。レポートと手紙は書きます。",
+      "ませんか 是邀請，不是過去否定。過去否定是ませんでした。",
+      "接受邀請：ええ、いいですね／ええ、行きましょう。敲定時間地點用ましょう。"
+    ]
+  }
+];
+
+const CHARTS = [
+  { id: "days", title: "日（第5課）", note: "1到10、14、20、24 是特別讀音。促音要寫小っ。11日以後普通用數字加にち，但14、20、24 仍然特殊。何日 讀なんにち。", rows: [
+    ["1日", "ついたち", "1號"], ["2日", "ふつか", "2號"], ["3日", "みっか", "3號"], ["4日", "よっか", "4號"],
+    ["5日", "いつか", "5號"], ["6日", "むいか", "6號"], ["7日", "なのか", "7號"], ["8日", "ようか", "8號"],
+    ["9日", "ここのか", "9號"], ["10日", "とおか", "10號"], ["14日", "じゅうよっか", "14號"], ["20日", "はつか", "20號"],
+    ["24日", "にじゅうよっか", "24號"], ["11日", "じゅういちにち", "11號，普通讀法"], ["15日", "じゅうごにち", "15號"],
+    ["17日", "じゅうしちにち", "17號"], ["25日", "にじゅうごにち", "25號"], ["何日", "なんにち", "幾號／幾天"]
+  ]},
+  { id: "months", title: "月（第5課）", note: "4月、7月、9月 要特別記。7月是しちがつ，不是なながつ。9月是くがつ，不是きゅうがつ。", rows: [
+    ["1月", "いちがつ", "一月"], ["2月", "にがつ", "二月"], ["3月", "さんがつ", "三月"], ["4月", "しがつ", "四月"],
+    ["5月", "ごがつ", "五月"], ["6月", "ろくがつ", "六月"], ["7月", "しちがつ", "七月"], ["8月", "はちがつ", "八月"],
+    ["9月", "くがつ", "九月"], ["10月", "じゅうがつ", "十月"], ["11月", "じゅういちがつ", "十一月"], ["12月", "じゅうにがつ", "十二月"],
+    ["何月", "なんがつ", "幾月"]
+  ]}
+];
+
+const QUIZ = [
+  { part: "A", title: "一、日期讀音", lead: "寫平假名。4月、7月、9月，以及帶小っ 的日子最常考。", items: [
+    { kind: "write", q: "4月", zh: "四月", answers: ["しがつ"] },
+    { kind: "write", q: "7月", zh: "七月", answers: ["しちがつ"] },
+    { kind: "write", q: "9月", zh: "九月", answers: ["くがつ"] },
+    { kind: "write", q: "1日", zh: "1號", answers: ["ついたち"] },
+    { kind: "write", q: "4日", zh: "4號", answers: ["よっか"] },
+    { kind: "write", q: "7日", zh: "7號", answers: ["なのか"] },
+    { kind: "write", q: "8日", zh: "8號", answers: ["ようか"] },
+    { kind: "write", q: "14日", zh: "14號", answers: ["じゅうよっか"] },
+    { kind: "write", q: "20日", zh: "20號", answers: ["はつか"] },
+    { kind: "write", q: "24日", zh: "24號", answers: ["にじゅうよっか"] },
+    { kind: "write", q: "9月1日", zh: "9月1日，整串讀音", answers: ["くがつついたち"] },
+    { kind: "write", q: "4月8日", zh: "4月8日，整串讀音", answers: ["しがつようか"] },
+    { kind: "write", q: "何日", zh: "幾號", answers: ["なんにち"] },
+    { kind: "write", q: "何で行きますか", zh: "這一問的「何で」怎麼讀", answers: ["なんでいきますか", "なんで"] }
+  ]},
+  { part: "B", title: "二、助詞", lead: "只填助詞。へ 要寫へ，不要寫成え。", items: [
+    { kind: "write", q: "わたしは京都（　）行きます。", zh: "我去京都。", answers: ["へ"] },
+    { kind: "write", q: "タクシー（　）うちへ帰ります。", zh: "坐計程車回家。", answers: ["で"] },
+    { kind: "write", q: "家族（　）日本へ来ました。", zh: "和家人來了日本。", answers: ["と"] },
+    { kind: "write", q: "駅（　）新聞を買います。", zh: "在車站買報紙。", answers: ["で"] },
+    { kind: "write", q: "本（　）読みます。", zh: "看書。", answers: ["を"] },
+    { kind: "write", q: "友達（　）会います。", zh: "見朋友。", answers: ["に"] },
+    { kind: "write", q: "3月3日（　）京都へ行きます。", zh: "3月3日去京都。", answers: ["に"] },
+    { kind: "write", q: "アメリカ（　）来ました。", zh: "從美國來。", answers: ["から"] },
+    { kind: "write", q: "毎日電車（　）会社（　）行きます。", zh: "兩個空：交通工具、目的地。", answers: ["でへ"] },
+    { kind: "write", q: "ことし（　）4月（　）アメリカ（　）来ました。", zh: "三個空：的、在（時間）、從。", answers: ["のにから"] },
+    { kind: "write", q: "けさ松本さん（　）ここ（　）来ました。", zh: "和松本、來到這裡。", answers: ["とへ"] },
+    { kind: "write", q: "8時（　）9時（　）テレビを見ます。", zh: "從8點到9點。", answers: ["からまで"] },
+    { kind: "write", q: "デパート（　）ネクタイを買います。", zh: "在百貨公司買領帶。", answers: ["で"] },
+    { kind: "write", q: "おとといどこ（　）も行きませんでした。", zh: "前天哪裡都沒去。", answers: ["へ"] }
+  ]},
+  { part: "C", title: "三、疑問詞", lead: "看回答，選問句裡該用的詞。", items: [
+    { kind: "choice", q: "（　　）日本へ来ましたか。……8月17日に来ました。", zh: "8月17日來的。", options: ["いつ", "どこ", "だれ", "何で"], answer: 0 },
+    { kind: "choice", q: "（　　）と日本へ来ましたか。……家族と来ました。", zh: "和家人來的。", options: ["だれ", "どこ", "いつ", "何"], answer: 0 },
+    { kind: "choice", q: "あした（　　）へ行きますか。……どこも行きません。", zh: "哪裡都不去。", options: ["どこ", "だれ", "いつ", "何"], answer: 0 },
+    { kind: "choice", q: "京都まで（　　）ですか。……390円です。", zh: "390日圓。", options: ["いくら", "何番線", "何時", "何で"], answer: 0 },
+    { kind: "choice", q: "（　　）で京都へ行きますか。……電車で行きます。", zh: "坐電車去。", options: ["何", "どこ", "いつ", "だれ"], answer: 0 },
+    { kind: "choice", q: "（　　）にうちへ帰りますか。……7時に帰ります。", zh: "7點回家。", options: ["何時", "何日", "どこ", "何で"], answer: 0 },
+    { kind: "choice", q: "日曜日（　　）しますか。……テニスをします。", zh: "打網球。", options: ["何を", "どこで", "何で", "いつ"], answer: 0 },
+    { kind: "choice", q: "（　　）そのカメラを買いましたか。……大阪デパートで買いました。", zh: "在大阪百貨公司買的。", options: ["どこで", "どこへ", "いつ", "だれに"], answer: 0 },
+    { kind: "choice", q: "けさ（　　）食べましたか。……何も食べませんでした。", zh: "什麼都沒吃。", options: ["何を", "何で", "どこで", "いつ"], answer: 0 },
+    { kind: "choice", q: "おととい（　　）会いましたか。……グプタさんに会いました。", zh: "見了古普塔。", options: ["だれに", "どこで", "何時に", "何を"], answer: 0 }
+  ]},
+  { part: "D", title: "四、動詞形式", lead: "昨天用過去，明天用現在形。邀請是ませんか，過去否定才是ませんでした。", items: [
+    { kind: "choice", q: "きのうの晩手紙を（　　）。", zh: "昨晚寫了信。", options: ["書きました", "書きます", "書きませんか"], answer: 0 },
+    { kind: "choice", q: "毎朝新聞を（　　）。……いいえ、読みません。", zh: "每天早上看報紙嗎。", options: ["読みますか", "読みましたか", "読みませんでしたか"], answer: 0 },
+    { kind: "choice", q: "いっしょに美術館へ（　　）。……ええ、行きましょう。", zh: "要不要一起去美術館。", options: ["行きませんか", "行きませんでしたか", "行きましたか"], answer: 0 },
+    { kind: "choice", q: "あした大阪城で花見を（　　）。", zh: "明天在大阪城看櫻花。", options: ["します", "しました", "しませんでした"], answer: 0 },
+    { kind: "choice", q: "けさ新聞を読みましたか。……はい、（　　）。", zh: "今天早上真的看了。", options: ["読みました", "読みます", "読みません"], answer: 0 },
+    { kind: "choice", q: "きのうの晩テレビを見ましたか。……いいえ、（　　）。", zh: "昨晚沒看。", options: ["見ませんでした", "見ません", "見ませんか"], answer: 0 },
+    { kind: "write", q: "あした何をしますか。（レポート）", zh: "寫完整回答。", answers: ["レポートを書きます"] },
+    { kind: "write", q: "きのう何をしましたか。（宿題）", zh: "寫完整回答。", answers: ["宿題をしました"] },
+    { kind: "write", q: "何を買いましたか。（雑誌とCD）", zh: "寫完整回答。", answers: ["雑誌とCDを買いました", "ざっしとCDをかいました"] },
+    { kind: "write", q: "聽寫", zh: "按播放，寫出「哪裡都不去」。", answers: ["どこへもいきません", "どこもいきません"], speak: "どこへも行きません" }
+  ]},
+  { part: "E", title: "五、句子對不對", lead: "先看對話或規則，再判斷下面這句。", items: [
+    { kind: "ox", q: "対話：去年の6月に来ました。まとめ：イーさんは去年の9月に韓国から来ました。", zh: "對話說6月，總結寫成9月。", answer: false, why: "月份不對，是6月。" },
+    { kind: "ox", q: "対話：はい、お酒を飲みます。まとめ：山田さんはお酒を飲みません。", zh: "他說會喝。", answer: false, why: "他說喝，總結卻寫成不喝。" },
+    { kind: "ox", q: "対話：パンと卵を食べました。まとめ：ミラーさんは今朝パンと卵を食べました。", zh: "早餐吃了麵包和蛋。", answer: true, why: "和對話一致。" },
+    { kind: "ox", q: "対話：午後、神戸で映画を見ました。まとめ：土曜日の午後神戸で映画を見ました。", zh: "星期六下午在神戶看了電影。", answer: true, why: "時間、地點、事情都一致。" },
+    { kind: "ox", q: "来週アメリカへ行きます。這句要写成来週に行きます。", zh: "来週要不要加に。", answer: false, why: "来週、来月、来年、いつ 不加に。" },
+    { kind: "ox", q: "歩いてで帰ります。", zh: "走路回家。", answer: false, why: "歩いて 不加で。正確是歩いて帰ります。" },
+    { kind: "ox", q: "一人と行きました。", zh: "一個人去的。", answer: false, why: "一個人是一人で，不是一人と。" },
+    { kind: "ox", q: "レポートをします。", zh: "寫報告。", answer: false, why: "報告和信用書きます。します 用在足球、作業、賞花。" },
+    { kind: "ox", q: "けさ何を食べませんでした。", zh: "今天早上什麼都沒吃。", answer: false, why: "「什麼都没」用何も食べませんでした。" },
+    { kind: "ox", q: "「京都へ行きます」的へ要寫成え。", zh: "助詞的寫法。", answer: false, why: "寫へ，讀え。" }
+  ]}
+];
+
+const EXTRA = [
+  ["どこへも行きませんでした", "どこへもいきませんでした"],
+  ["どこへも行きません", "どこへもいきません"],
+  ["ありがとうございました", "ありがとうございました"],
+  ["行きませんでした", "いきませんでした"],
+  ["食べませんでした", "たべませんでした"],
+  ["見ませんでした", "みませんでした"],
+  ["読みませんでした", "よみませんでした"],
+  ["買いました", "かいました"],
+  ["勉強しました", "べんきょうしました"],
+  ["勉強します", "べんきょうします"],
+  ["行きませんか", "いきませんか"],
+  ["飲みませんか", "のみませんか"],
+  ["食べませんか", "たべませんか"],
+  ["見ませんか", "みませんか"],
+  ["行きましょう", "いきましょう"],
+  ["飲みましょう", "のみましょう"],
+  ["食べましょう", "たべましょう"],
+  ["見ましょう", "みましょう"],
+  ["会いましょう", "あいましょう"],
+  ["休みましょう", "やすみましょう"],
+  ["働きません", "はたらきません"],
+  ["読みますか", "よみますか"],
+  ["読みましたか", "よみましたか"],
+  ["行きました", "いきました"],
+  ["来ました", "きました"],
+  ["帰りました", "かえりました"],
+  ["食べました", "たべました"],
+  ["飲みました", "のみました"],
+  ["見ました", "みました"],
+  ["読みました", "よみました"],
+  ["書きました", "かきました"],
+  ["会いました", "あいました"],
+  ["働きます", "はたらきます"],
+  ["起きます", "おきます"],
+  ["行きません", "いきません"],
+  ["来ません", "きません"],
+  ["食べません", "たべません"],
+  ["飲みません", "のみません"],
+  ["読みません", "よみません"],
+  ["見ません", "みません"],
+  ["書きます", "かきます"],
+  ["読みます", "よみます"],
+  ["8月17日", "はちがつじゅうしちにち"],
+  ["9月14日", "くがつじゅうよっか"],
+  ["9月1日", "くがつついたち"],
+  ["10月6日", "じゅうがつむいか"],
+  ["7月15日", "しちがつじゅうごにち"],
+  ["4月8日", "しがつようか"],
+  ["3月3日", "さんがつみっか"],
+  ["11月1日", "じゅういちがつついたち"],
+  ["去年の9月", "きょねんのくがつ"],
+  ["去年の6月", "きょねんのろくがつ"],
+  ["7時半", "しちじはん"],
+  ["9時半", "くじはん"],
+  ["会社の食堂", "かいしゃのしょくどう"],
+  ["会社の人", "かいしゃのひと"],
+  ["女の人", "おんなのひと"],
+  ["男の人", "おとこのひと"],
+  ["マカオ大学", "マカオだいがく"],
+  ["富士大学", "ふじだいがく"],
+  ["大阪駅", "おおさかえき"],
+  ["大阪城", "おおさかじょう"],
+  ["何番線", "なんばんせん"],
+  ["5番線", "ごばんせん"],
+  ["350円", "さんびゃくごじゅうえん"],
+  ["390円", "さんびゃくきゅうじゅうえん"],
+  ["次の", "つぎの"],
+  ["何を", "なにを"],
+  ["何も", "なにも"],
+  ["何で", "なんで"],
+  ["何月", "なんがつ"],
+  ["何年", "なんねん"],
+  ["何日", "なんにち"],
+  ["何時", "なんじ"],
+  ["何番", "なんばん"],
+  ["一人で", "ひとりで"],
+  ["お酒", "おさけ"],
+  ["お花見", "おはなみ"],
+  ["朝ごはん", "あさごはん"],
+  ["昼ごはん", "ひるごはん"],
+  ["晩ごはん", "ばんごはん"],
+  ["昼休み", "ひるやすみ"],
+  ["秋葉原", "あきはばら"],
+  ["新宿", "しんじゅく"],
+  ["九州", "きゅうしゅう"],
+  ["広島", "ひろしま"],
+  ["北海道", "ほっかいどう"],
+  ["名古屋", "なごや"],
+  ["奈良", "なら"],
+  ["京都", "きょうと"],
+  ["東京", "とうきょう"],
+  ["大阪", "おおさか"],
+  ["神戸", "こうべ"],
+  ["日本", "にほん"],
+  ["韓国", "かんこく"],
+  ["美術館", "びじゅつかん"],
+  ["図書館", "としょかん"],
+  ["郵便局", "ゆうびんきょく"],
+  ["銀行", "ぎんこう"],
+  ["病院", "びょういん"],
+  ["大学", "だいがく"],
+  ["会社", "かいしゃ"],
+  ["食堂", "しょくどう"],
+  ["教室", "きょうしつ"],
+  ["新聞", "しんぶん"],
+  ["英語", "えいご"],
+  ["映画", "えいが"],
+  ["会議", "かいぎ"],
+  ["駅員", "えきいん"],
+  ["友達", "ともだち"],
+  ["彼女", "かのじょ"],
+  ["家族", "かぞく"],
+  ["先生", "せんせい"],
+  ["学生", "がくせい"],
+  ["松本", "まつもと"],
+  ["佐藤", "さとう"],
+  ["山田", "やまだ"],
+  ["田中", "たなか"],
+  ["車", "くるま"],
+  ["本", "ほん"],
+  ["文型", "ぶんけい"],
+  ["場所", "ばしょ"],
+  ["手段", "しゅだん"],
+  ["国", "くに"],
+  ["10時", "じゅうじ"],
+  ["11時", "じゅういちじ"],
+  ["12時", "じゅうにじ"],
+  ["8時", "はちじ"],
+  ["7時", "しちじ"],
+  ["9時", "くじ"],
+  ["6時", "ろくじ"],
+  ["4時", "よじ"],
+  ["3時", "さんじ"],
+  ["2時", "にじ"],
+  ["5時", "ごじ"],
+  ["1時", "いちじ"],
+  ["今晩", "こんばん"],
+  ["午後", "ごご"],
+  ["午前", "ごぜん"],
+  ["毎朝", "まいあさ"],
+  ["毎日", "まいにち"],
+  ["毎晩", "まいばん"],
+  ["先週", "せんしゅう"],
+  ["今週", "こんしゅう"],
+  ["来週", "らいしゅう"],
+  ["先月", "せんげつ"],
+  ["今月", "こんげつ"],
+  ["来月", "らいげつ"],
+  ["去年", "きょねん"],
+  ["来年", "らいねん"],
+  ["日曜日", "にちようび"],
+  ["月曜日", "げつようび"],
+  ["火曜日", "かようび"],
+  ["水曜日", "すいようび"],
+  ["木曜日", "もくようび"],
+  ["金曜日", "きんようび"],
+  ["土曜日", "どようび"],
+  ["何曜日", "なんようび"],
+  ["円", "えん"],
+  ["年", "ねん"],
+  ["人", "ひと"],
+  ["何", "なに"]
+];
+
+const seen = new Set();
+const RUBY = [];
+function addRuby(surface, reading) {
+  const s = String(surface || "").replace(/^[～〜…]+/, "").replace(/[～〜]+$/g, "");
+  const r = String(reading || "").replace(/^[～〜…]+/, "").replace(/[～〜]+$/g, "");
+  if (!s || !r || seen.has(s) || !/[\u3400-\u9fff0-9]/.test(s)) return;
+  seen.add(s);
+  RUBY.push([s, r]);
+}
+EXTRA.forEach(pair => addRuby(pair[0], pair[1]));
+LESSONS.forEach(ls => ls.groups.forEach(g => g.items.forEach(it => { if (it[1]) addRuby(it[1], it[0]); })));
+CHARTS.forEach(ch => ch.rows.forEach(row => addRuby(row[0], row[1])));
+RUBY.sort((a, b) => b[0].length - a[0].length);
+
+let voice = null, voiceReady = false, phoneAudio = null, audioToken = 0, speakToken = 0;
+
+function isKanji(ch) { return /[\u3400-\u9fff]/.test(ch || ""); }
+let segText = "", segReach = null;
+function reaches(text) {
+  if (text === segText && segReach) return segReach;
+  const n = text.length;
+  const can = Array.from({ length: n + 1 }, () => new Uint8Array(n + 1));
+  for (let s = 0; s <= n; s++) can[s][s] = 1;
+  for (let s = n - 1; s >= 0; s--) {
+    for (let k = 0; k < RUBY.length; k++) {
+      const word = RUBY[k][0], nxt = s + word.length;
+      if (nxt <= n && text.startsWith(word, s)) {
+        const from = can[nxt], dest = can[s];
+        for (let e = nxt; e <= n; e++) if (from[e]) dest[e] = 1;
+      }
+    }
+  }
+  segText = text; segReach = can; return can;
+}
+function matchRuby(text, i) {
+  for (let k = 0; k < RUBY.length; k++) {
+    const word = RUBY[k][0];
+    if (!text.startsWith(word, i)) continue;
+    const end = i + word.length;
+    const prevKanji = i > 0 && isKanji(text[i - 1]);
+    const nextKanji = end < text.length && isKanji(text[end]);
+    if (prevKanji || nextKanji) {
+      let a = i;
+      while (a > 0 && isKanji(text[a - 1])) a--;
+      const can = reaches(text);
+      let ok = false;
+      for (let p = end; p <= text.length; p++) {
+        if (can[a][p] && (p === text.length || !isKanji(text[p]))) { ok = true; break; }
+      }
+      if (!ok) continue;
+    }
+    return RUBY[k];
+  }
+  return null;
+}
+function esc(s) {
+  return String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+}
+function jpHtml(text) {
+  const s = String(text ?? "");
+  let i = 0, out = "";
+  while (i < s.length) {
+    const hit = matchRuby(s, i);
+    if (hit) { out += `<span class="yomi"><span class="yomi-rt">${esc(hit[1])}</span><span class="yomi-rb">${esc(hit[0])}</span></span>`; i += hit[0].length; }
+    else { out += esc(s[i]); i++; }
+  }
+  return out;
+}
+function kanaOf(text) {
+  const s = String(text ?? "");
+  let i = 0, out = "";
+  while (i < s.length) {
+    const hit = matchRuby(s, i);
+    if (hit) { out += hit[1]; i += hit[0].length; }
+    else { out += s[i]; i++; }
+  }
+  return out;
+}
+function isPhone() {
+  const ua = navigator.userAgent || "";
+  return /Android|iPhone|iPad|iPod/i.test(ua) || (/Macintosh/i.test(ua) && navigator.maxTouchPoints > 1);
+}
+function pickVoice() {
+  const list = window.speechSynthesis ? window.speechSynthesis.getVoices() : [];
+  voice = list.find(v => /ja[-_]JP/i.test(v.lang)) || list.find(v => /^ja/i.test(v.lang)) || null;
+  voiceReady = list.length > 0;
+  const banner = document.getElementById("voiceBanner");
+  if (banner) banner.classList.toggle("hidden", isPhone() || !voiceReady || !!voice);
+}
+if ("speechSynthesis" in window) {
+  pickVoice();
+  window.speechSynthesis.onvoiceschanged = pickVoice;
+}
+function toast(msg) {
+  const t = document.getElementById("toast");
+  t.textContent = msg; t.style.display = "block";
+  clearTimeout(toast._h);
+  toast._h = setTimeout(() => { t.style.display = "none"; }, 2400);
+}
+function speakDesktop(text, btn) {
+  if (!("speechSynthesis" in window)) { toast("這個瀏覽器不能朗讀。"); if (btn) btn.classList.remove("on"); return; }
+  const synth = window.speechSynthesis;
+  pickVoice();
+  const token = ++speakToken;
+  synth.resume(); synth.cancel();
+  const u = new SpeechSynthesisUtterance(text);
+  u.lang = "ja-JP"; u.rate = 0.92; if (voice) u.voice = voice;
+  let started = false;
+  u.onstart = () => { started = true; };
+  u.onend = () => { if (token === speakToken && btn) btn.classList.remove("on"); };
+  u.onerror = () => { if (token === speakToken && btn) btn.classList.remove("on"); };
+  synth.speak(u);
+  if (synth.paused) synth.resume();
+  window.setTimeout(() => {
+    if (token !== speakToken || started || synth.speaking || synth.pending) return;
+    const again = new SpeechSynthesisUtterance(text);
+    again.lang = "ja-JP"; again.rate = 0.92; if (voice) again.voice = voice;
+    again.onend = () => btn && btn.classList.remove("on");
+    again.onerror = () => btn && btn.classList.remove("on");
+    synth.speak(again);
+  }, 250);
+}
+function ttsUrl(text) {
+  return "https://translate.google.com/translate_tts?ie=UTF-8&client=tw-ob&tl=ja&q=" + encodeURIComponent(text);
+}
+function splitSpeech(text) {
+  const bits = String(text).split(/(?<=[。！？])/);
+  const out = []; let buf = "";
+  bits.forEach(part => {
+    if (!part) return;
+    if (buf && (buf + part).length > 70) { out.push(buf); buf = part; }
+    else buf += part;
+  });
+  if (buf) out.push(buf);
+  return out.length ? out : [String(text)];
+}
+function speakPhone(text, btn) {
+  const token = audioToken;
+  const parts = splitSpeech(text);
+  let fell = false;
+  const fallback = () => {
+    if (fell || token !== audioToken) return;
+    fell = true;
+    if (phoneAudio) { phoneAudio.pause(); phoneAudio = null; }
+    speakDesktop(kanaOf(text), btn);
+  };
+  const playAt = (i) => {
+    if (token !== audioToken || fell) return;
+    if (i >= parts.length) { if (btn) btn.classList.remove("on"); return; }
+    const a = new Audio();
+    a.referrerPolicy = "no-referrer";
+    a.preload = "auto";
+    a.src = ttsUrl(parts[i]);
+    phoneAudio = a;
+    a.onended = () => playAt(i + 1);
+    a.onerror = fallback;
+    const p = a.play();
+    if (p && p.catch) p.catch(fallback);
+  };
+  playAt(0);
+}
+function speak(text, btn) {
+  stopSpeak();
+  if (btn) btn.classList.add("on");
+  const jaVoice = voice && /^ja/i.test(voice.lang);
+  if (!isPhone() || jaVoice) speakDesktop(text, btn);
+  else speakPhone(text, btn);
+}
+function stopSpeak() {
+  audioToken++; speakToken++;
+  if (phoneAudio) { phoneAudio.pause(); phoneAudio.src = ""; phoneAudio = null; }
+  if ("speechSynthesis" in window) speechSynthesis.cancel();
+  document.querySelectorAll("button.speak.on").forEach(b => b.classList.remove("on"));
+}
+
+function sayOf(item) { return item[1] || item[0]; }
+function cardHTML(item, key) {
+  const kana = item[0], kanji = item[1], zh = item[2];
+  const say = sayOf(item);
+  return `<article class="vcard" data-key="${esc(key)}" data-find="${esc((kana + kanji + zh).toLowerCase())}">
+    <div><span class="kanji jp">${kanji ? esc(kanji) : esc(kana)}</span>${kanji ? `<span class="kana">${esc(kana)}</span>` : ""}<span class="zh">${esc(zh)}</span></div>
+    <div class="tools"><button class="speak" type="button" data-say="${esc(say)}" aria-label="播放">${SPEAKER}</button><button class="know" type="button">會了</button></div>
+  </article>`;
+}
+function examplesHTML(ex) {
+  return (ex || []).map(([jp, zh]) => `<div class="exline"><div class="ex-pair"><span class="ex jp">${jpHtml(jp)}</span><span class="ex-zh">${esc(zh)}</span></div><button class="speak" type="button" data-say="${esc(jp)}" aria-label="播放例句">${SPEAKER}</button></div>`).join("");
+}
+function renderLessons() {
+  return LESSONS.map(ls => {
+    const groups = ls.groups.map(g => `<h3>${esc(g.name)}</h3><div class="grid">${g.items.map((it, i) => cardHTML(it, ls.id + "-" + g.name + "-" + i)).join("")}</div>`).join("");
+    const blocks = ls.blocks.map(b => `<div class="block"><h3>${jpHtml(b.h)}</h3><p>${esc(b.p)}</p>${examplesHTML(b.ex)}</div>`).join("");
+    const lines = ls.dialogue.map(([w, t, zh]) => `<p><span class="who">${esc(w)}：</span><span class="jp">${jpHtml(t)}</span> <button class="speak" type="button" data-say="${esc(t)}" aria-label="播放">${SPEAKER}</button><span class="ex-zh dlg-zh">${esc(zh)}</span></p>`).join("");
+    const traps = `<div class="warn" id="${ls.id === "l5" ? "traps" : ""}"><strong>這一課最容易錯</strong><ul>${ls.traps.map(t => `<li>${esc(t)}</li>`).join("")}</ul></div>`;
+    return `<section id="${ls.id}"><p class="lesson-kicker">${esc(ls.kicker)}</p><h2><span class="jp">${jpHtml(ls.title)}</span><span class="title-zh">${esc(ls.zhTitle)}</span></h2><p class="jp">${jpHtml(ls.sub)}</p>${groups}${blocks}<h3>課文裡要會的句子</h3><div class="dlg">${lines}<p>${esc(ls.dialogueNote)}</p></div>${traps}</section>`;
+  }).join("");
+}
+function renderCharts() {
+  const body = CHARTS.map(ch => `<h3 id="${ch.id}">${esc(ch.title)}</h3><p>${esc(ch.note)}</p><div class="grid">${ch.rows.map((r, i) => cardHTML([r[1], r[0], r[2]], "ch-" + ch.id + "-" + i)).join("")}</div>`).join("");
+  return `<section id="dates"><h2>日期讀音</h2><div class="note">第4課的「4時」讀よじ，「7時」讀しちじ。第5課的「4月」讀しがつ，「7月」讀しちがつ，「4日」讀よっか，「7日」讀なのか。三套不要混。</div>${body}</section>`;
+}
+function allVocab() {
+  const out = [];
+  LESSONS.forEach(ls => ls.groups.forEach(g => g.items.forEach(it => out.push({ lesson: ls.id, label: it[1] || it[0], kana: it[0], zh: it[2] }))));
+  CHARTS.forEach(ch => ch.rows.forEach(r => out.push({ lesson: "dates", label: r[0], kana: r[1], zh: r[2] })));
+  return out;
+}
+let deck = [], deckI = 0;
+function showCard() {
+  const meta = document.getElementById("flashMeta");
+  const zh = document.getElementById("flashZh");
+  const jp = document.getElementById("flashJp");
+  if (!deck.length) { meta.textContent = "沒有卡片"; return; }
+  const c = deck[deckI % deck.length];
+  meta.textContent = `${deckI % deck.length + 1} / ${deck.length}`;
+  zh.textContent = c.zh;
+  jp.innerHTML = jpHtml(c.label) + (c.label !== c.kana ? `<div class="kana">${esc(c.kana)}</div>` : "");
+  jp.dataset.say = c.label;
+  jp.classList.add("hidden");
+}
+function renderFlash() {
+  return `<section id="cards"><h2>生字卡</h2><p>先看中文，再翻開日語。</p><div class="chips noprint">
+    <button class="btn" type="button" data-deck="all">全部</button>
+    <button class="btn" type="button" data-deck="l5">第5課</button>
+    <button class="btn" type="button" data-deck="l6">第6課</button>
+    <button class="btn" type="button" data-deck="dates">日期</button>
+  </div><div class="flash"><p id="flashMeta"></p><p class="flash-zh" id="flashZh">按上面的範圍開始。</p><p class="flash-jp hidden" id="flashJp"></p>
+  <div class="chips"><button class="reveal" type="button" id="flashShow">翻開並朗讀</button><button class="btn" type="button" id="flashNext">下一張</button></div></div></section>`;
+}
+function renderQuiz() {
+  const parts = QUIZ.map(part => {
+    const items = part.items.map((it, idx) => {
+      const id = part.part + "-" + idx;
+      const zh = it.zh ? `<span class="ex-zh dlg-zh">${esc(it.zh)}</span>` : "";
+      const qHtml = part.part === "A" ? esc(it.q) : jpHtml(it.q);
+      if (it.kind === "choice") {
+        const opts = it.options.map((op, i) => `<label class="exline"><input type="radio" name="${id}" value="${i}"> <span class="jp">${jpHtml(op)}</span></label>`).join("");
+        return `<div class="q" data-kind="choice" data-answer="${it.answer}"><p class="prompt"><span class="jp">${qHtml}</span>${zh}</p>${opts}<button class="check" type="button">批改</button><p class="feedback"></p></div>`;
+      }
+      if (it.kind === "ox") {
+        return `<div class="q" data-kind="ox" data-answer="${it.answer ? "1" : "0"}" data-why="${esc(it.why || "")}"><p class="prompt"><span class="jp">${qHtml}</span>${zh}</p><div class="row"><label><input type="radio" name="${id}" value="1"> ○ 對</label><label><input type="radio" name="${id}" value="0"> × 錯</label><button class="check" type="button">批改</button></div><p class="feedback"></p></div>`;
+      }
+      const say = it.speak ? `<button class="speak" type="button" data-say="${esc(it.speak)}" aria-label="播放">${SPEAKER}</button>` : "";
+      return `<div class="q" data-kind="write" data-answers="${esc(JSON.stringify(it.answers))}"><p class="prompt"><span class="jp">${qHtml}</span>${zh}</p><div class="row"><input class="ans" spellcheck="false" autocapitalize="off" autocomplete="off" placeholder="輸入日語">${say}<button class="check" type="button">批改</button><button class="reveal" type="button">答案</button></div><p class="feedback"></p></div>`;
+    }).join("");
+    return `<h3>${esc(part.title)}</h3><p>${esc(part.lead)}</p>${items}`;
+  }).join("");
+  return `<section id="quiz"><h2>模擬試題</h2><p>照講義的問題來練：讀音、助詞、疑問詞、動詞、○×。空著的題不會算進分數。</p><div class="chips"><button class="btn" type="button" id="gradeAll">批改已答</button><button class="reveal" type="button" id="revealAll">全部答案</button></div><p class="score" id="scoreLine"></p>${parts}</section>`;
+}
+function renderMap() {
+  return `<section id="map"><h2>這份 Quiz 在考什麼</h2>
+    <div class="table-wrap"><table class="plain"><thead><tr><th>課</th><th>要會</th><th>一句就夠背</th></tr></thead><tbody>
+      <tr><td>5</td><td>去哪裡、怎麼去、和誰、什麼時候。へ讀え。</td><td class="jp">${jpHtml("来週友達と電車で京都へ行きます。")}<div class="ex-zh">下星期和朋友坐電車去京都。</div></td></tr>
+      <tr><td>5</td><td>日子和月份的特殊讀音。</td><td class="jp">${jpHtml("誕生日は4月8日です。")}<div class="ex-zh">生日是4月8日。しがつようか。</div></td></tr>
+      <tr><td>6</td><td>を、在哪裡做、邀請、我們做吧。</td><td class="jp">${jpHtml("10時に大阪駅で会いましょう。")}<div class="ex-zh">10點在大阪站見吧。</div></td></tr>
+    </tbody></table></div>
+    <div class="note">助詞對照：へ 去哪裡。で 第5課是交通工具，第6課是做事情的地方。と 和誰。に 幾點、幾月幾日、見某人。を 吃喝看買的對象。から 從。まで 到。</div>
+  </section>`;
+}
+
+function norm(s) {
+  return String(s || "").replace(/[\s\u3000]/g, "").replace(/[。．.、,，]/g, "").replace(/[〜～]/g, "").replace(/[－–—\-]/g, "");
+}
+function gradeWrite(box, revealOnly) {
+  const answers = JSON.parse(box.dataset.answers);
+  const input = box.querySelector("input.ans");
+  const fb = box.querySelector(".feedback");
+  const shown = answers.map(a => `<span class="jp">${jpHtml(a)}</span>`).join(" ／ ");
+  if (revealOnly) { fb.innerHTML = "答案：" + shown; return null; }
+  if (!input.value.trim()) { fb.textContent = "還沒填。"; box.classList.remove("ok", "bad"); return null; }
+  const value = norm(input.value);
+  const ok = answers.some(a => value === norm(a));
+  box.classList.toggle("ok", ok);
+  box.classList.toggle("bad", !ok);
+  fb.innerHTML = ok ? "對。" : "還不是。答案：" + shown;
+  return ok;
+}
+function gradeChoice(box) {
+  const picked = box.querySelector("input:checked");
+  const fb = box.querySelector(".feedback");
+  if (!picked) { fb.textContent = "還沒選。"; return null; }
+  const ok = picked.value === String(box.dataset.answer);
+  box.classList.toggle("ok", ok);
+  box.classList.toggle("bad", !ok);
+  const right = box.querySelectorAll("input")[Number(box.dataset.answer)];
+  fb.textContent = ok ? "對。" : "答案是：" + (right ? right.parentElement.textContent.trim() : "");
+  return ok;
+}
+function gradeOx(box, revealOnly) {
+  const fb = box.querySelector(".feedback");
+  const ans = box.dataset.answer === "1" ? "○" : "×";
+  if (revealOnly) { fb.textContent = "答案：" + ans + (box.dataset.why ? " " + box.dataset.why : ""); return null; }
+  const picked = box.querySelector("input:checked");
+  if (!picked) { fb.textContent = "還沒選。"; return null; }
+  const ok = picked.value === box.dataset.answer;
+  box.classList.toggle("ok", ok);
+  box.classList.toggle("bad", !ok);
+  fb.textContent = (ok ? "對。" : "答案是 " + ans + "。") + (box.dataset.why || "");
+  return ok;
+}
+function gradeBox(box, revealOnly) {
+  if (box.dataset.kind === "write") return gradeWrite(box, revealOnly);
+  if (box.dataset.kind === "choice") {
+    if (revealOnly) {
+      const right = box.querySelectorAll("input")[Number(box.dataset.answer)];
+      box.querySelector(".feedback").textContent = "答案：" + (right ? right.parentElement.textContent.trim() : "");
+      return null;
+    }
+    return gradeChoice(box);
+  }
+  if (box.dataset.kind === "ox") return gradeOx(box, revealOnly);
+  return null;
+}
+
+const KNOWN = "japn1004-q3-known-v1";
+function knownSet() { try { return new Set(JSON.parse(localStorage.getItem(KNOWN) || "[]")); } catch (e) { return new Set(); } }
+function saveKnown(set) { localStorage.setItem(KNOWN, JSON.stringify([...set])); }
+
+function bind() {
+  document.body.addEventListener("click", e => {
+    const speakBtn = e.target.closest("button.speak");
+    if (speakBtn) { speak(speakBtn.dataset.say, speakBtn); return; }
+    const know = e.target.closest("button.know");
+    if (know) {
+      const card = know.closest(".vcard");
+      const set = knownSet();
+      if (set.has(card.dataset.key)) { set.delete(card.dataset.key); card.classList.remove("known"); know.textContent = "會了"; }
+      else { set.add(card.dataset.key); card.classList.add("known"); know.textContent = "再看"; }
+      saveKnown(set);
+      return;
+    }
+    if (e.target.id === "stopLink" || e.target.closest("#stopLink")) { e.preventDefault(); stopSpeak(); toast("已停止"); return; }
+    const check = e.target.closest("button.check");
+    if (check) { gradeBox(check.closest(".q"), false); return; }
+    const rev = e.target.closest(".q button.reveal");
+    if (rev) { gradeBox(rev.closest(".q"), true); return; }
+    const deckBtn = e.target.closest("[data-deck]");
+    if (deckBtn) {
+      const id = deckBtn.dataset.deck;
+      const all = allVocab();
+      deck = (id === "all" ? all : all.filter(x => x.lesson === id)).slice();
+      for (let i = deck.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [deck[i], deck[j]] = [deck[j], deck[i]]; }
+      deckI = 0; showCard(); return;
+    }
+    if (e.target.id === "flashShow") {
+      const jp = document.getElementById("flashJp");
+      jp.classList.remove("hidden");
+      if (jp.dataset.say) speak(jp.dataset.say, null);
+      return;
+    }
+    if (e.target.id === "flashNext") { deckI++; showCard(); return; }
+    if (e.target.id === "gradeAll") {
+      let ok = 0, n = 0;
+      document.querySelectorAll("#quiz .q").forEach(box => {
+        const r = gradeBox(box, false);
+        if (r === false || r === true) { n++; if (r) ok++; }
+      });
+      document.getElementById("scoreLine").textContent = n ? `已作答 ${n} 題，對了 ${ok} 題。` : "還沒有作答。";
+      return;
+    }
+    if (e.target.id === "revealAll") document.querySelectorAll("#quiz .q").forEach(box => gradeBox(box, true));
+  });
+  const search = document.getElementById("search");
+  search.addEventListener("input", () => {
+    const q = search.value.trim().toLowerCase();
+    document.querySelectorAll(".vcard").forEach(card => card.classList.toggle("hidden", q && !card.dataset.find.includes(q)));
+  });
+  const set = knownSet();
+  document.querySelectorAll(".vcard").forEach(card => {
+    if (set.has(card.dataset.key)) { card.classList.add("known"); card.querySelector(".know").textContent = "再看"; }
+  });
+}
+
+const vocabCount = LESSONS.reduce((n, ls) => n + ls.groups.reduce((m, g) => m + g.items.length, 0), 0);
+document.getElementById("countPill").textContent = `課本生字 ${vocabCount} 項，都可以聽`;
+document.getElementById("app").innerHTML = `
+  <label for="search">搜尋生字</label>
+  <input class="search" id="search" placeholder="搜尋，例如 駅、ついたち、花見" autocomplete="off">
+  ${renderMap()}
+  ${renderLessons()}
+  ${renderCharts()}
+  ${renderFlash()}
+  ${renderQuiz()}
+`;
+bind();
+document.getElementById("stopLink").addEventListener("click", e => { e.preventDefault(); stopSpeak(); });
+window.setTimeout(pickVoice, 400);
+window.setTimeout(pickVoice, 1200);
+</script>
+</body>
+</html>
