@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="referrer" content="no-referrer">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="澳門大學 JAPN1004 第1–9課考試練習。單詞只從第5–9課出，其他題型涵蓋第1–9課。">
-<title>JAPN1004 第1–9課 考試練習</title>
+<meta name="description" content="澳門大學 JAPN1004 考試温習。按試卷順序，一次做一份。">
+<title>JAPN1004 考試温習</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
@@ -76,6 +76,10 @@
   button.btn, button.check, button.reveal { background: var(--teal); color: white; border-radius: 10px; padding: 10px 14px; min-height: 44px; }
   button.reveal { background: transparent; color: var(--teal); border: 1px solid var(--teal); }
   button.btn.on { outline: 3px solid #b7ddd8; }
+  button.btn.set { background: var(--card); color: var(--ink); border: 1px solid var(--line); }
+  button.btn.set.on { background: var(--teal); color: white; outline: none; }
+  button.btn.set.done { box-shadow: inset 0 -3px 0 var(--ok); }
+  button.btn:disabled { opacity: .4; cursor: default; }
   .feedback { margin: 8px 0 0; }
   .q.ok { background: var(--ok-bg); }
   .q.bad { background: var(--bad-bg); }
@@ -99,32 +103,21 @@
 <body>
 <header class="top" id="top">
   <p class="eyebrow">University of Macau · JAPN1004 · 2026/2027 Semester 1</p>
-  <h1>第1–9課　考試練習</h1>
-  <p class="lede">單詞頁只從第5–9課抽題，形式和期中一樣：漢字、平假名、片假名。其餘題型用第1–9課。每一種題型的做法在「題型」。超出這個範圍的說法會判錯。可以一直出新的一份。<a href="index.html">第1–4課</a>　<a href="quiz3.html">Quiz 3</a>　<a href="quiz4.html">Quiz 4</a></p>
+  <h1>考試温習</h1>
+  <p class="lede">按試卷順序，一次只做一份。做完按「下一份」。前三份是單詞頁，只出第5–9課。第4份起到第10份是第1–9課的其他題。最後一份是完整卷。</p>
   <div class="meta">
-    <span class="pill">單詞 <strong>第5–9課</strong></span>
-    <span class="pill">其他題 <strong>第1–9課</strong></span>
-    <span class="pill" id="countPill">題庫載入中</span>
+    <span class="pill" id="countPill">載入中</span>
+    <span class="pill">超出第1–9課的說法 <strong>算錯</strong></span>
   </div>
   <div class="warn hidden" id="voiceBanner">這部裝置還沒有日語語音。Windows 可加裝日本語語音；手機請用網路，按鈕會改播日語錄音。請關掉靜音。</div>
 </header>
-<nav class="bar" aria-label="頁內導覽">
-  <div class="inner">
-    <a href="#quiz">開始練習</a>
-    <a href="#types">題型</a>
-    <a href="#scope">範圍</a>
-    <a href="#l9">第9課</a>
-    <a href="#cards">生字</a>
-    <a href="index.html">第1–4課</a>
-    <a href="quiz3.html">Quiz 3</a>
-    <a href="quiz4.html">Quiz 4</a>
-    <a href="#top" id="stopLink">停止發音</a>
-  </div>
+<nav class="bar" aria-label="份數">
+  <div class="inner" id="setNav"></div>
 </nav>
 <main id="app"></main>
 <p class="toast" id="toast" role="status"></p>
 <footer>
-  <p>單詞取自第5–9課課本生字。文法取自第16週複習講義、第9課練習和之前的 Quiz。語音不是課本錄音。手機請關掉靜音。</p>
+  <p>單詞頁只從第5–9課出。其餘題用第1–9課。語音不是課本錄音。手機請關掉靜音。</p>
 </footer>
 <script>
 const SPEAKER = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9v6h4l5 4V5L7 9H3zm13.5 3a4.5 4.5 0 0 0-2.5-4.03v8.06A4.5 4.5 0 0 0 16.5 12zM14 3.23v2.06a7 7 0 0 1 0 13.42v2.06a9 9 0 0 0 0-17.54z"/></svg>';
@@ -804,72 +797,127 @@ function showCard() {
   jp.classList.add("hidden");
 }
 
+const STEP = "japn1004-final-step-v1";
+const SETS = [
+  { short: "漢字", name: "寫漢字", where: "單詞頁　第5–9課", pool: "kanji", n: 8, rule: "看平假名，寫漢字。動詞寫ます形。貸します是借給別人，借ります是向別人借。天氣熱寫暑い，茶和湯寫熱い。" },
+  { short: "平假名", name: "寫平假名", where: "單詞頁　第5–9課", pool: "hira", n: 8, rule: "看漢字，寫平假名。長音和小っ要寫出來。小さい是ちいさい，切符是きっぷ，消しゴム是けしゴム。1日是ついたち，20日是はつか。" },
+  { short: "片假名", name: "寫片假名", where: "單詞頁　第5–9課", pool: "kata", n: 8, rule: "看中文，寫片假名。長音用ー。手機是ケータイ。車票是平假名的切符，演唱會的票才是チケット。" },
+  { short: "助詞", name: "助詞", where: "第1–9課", pool: "particle", n: 8, rule: "只填括號裡的助詞。兩個空連著寫，例如にを。去哪裡寫へ。走路不加で。公司、圖書館、學校用から。喜歡、懂、有用が。日期和幾點用に，来週不加に。" },
+  { short: "動詞", name: "動詞", where: "第4–7課", pool: "verb", n: 6, rule: "現在和將來用ます，否定ません，過去ました，過去否定ませんでした。邀請用ませんか，一起去用ましょう。報告用書きます。給和收、教和學、借出和借入要整句對調。已經用もう加ました，還沒有用まだです。" },
+  { short: "形容詞", name: "形容詞", where: "第8課", pool: "adj", n: 6, rule: "な形容詞否定用じゃありません，接名詞加な。い形容詞否定把い改成くないです，接名詞不加な。いい的否定是よくないです。相反用ですが，同一方向用そして。什麼樣的後面有名詞，用どんな。" },
+  { short: "第9課", name: "喜歡、懂、有、因為", where: "第9課", pool: "l9", n: 8, rule: "對象用が。好き、上手的否定是じゃありません。懂用わかります，沒有用ありません。肯定用よく、だいたい、たくさん、少し。否定用あまり、全然。原因放前面，名詞用ですから。不要寫だから。問別人的丈夫用ご主人，講自己的用夫。" },
+  { short: "疑問詞", name: "疑問詞", where: "第1–9課", pool: "qword", n: 6, rule: "看回答選詞。何で讀なんで，何を讀なに，何語讀なにご，何階讀なんがい。怎麼樣用どう。什麼樣的後面有名詞，用どんな。為什麼用どうして。多少錢用いくら。禮貌的「哪位」用どなた。" },
+  { short: "數字", name: "數字、時間、樓層", where: "第1–4課　不在單詞頁", pool: "num", n: 8, rule: "寫平假名。4用よ，7用しち，9用く，0用れい。4時よじ，7時しちじ，9時くじ。1分いっぷん，10分じゅっぷん。1階いっかい，3階さんがい，何階なんがい。20歲はたち。" },
+  { short: "對不對", name: "句子對不對", where: "第1–9課", pool: "ox", n: 6, rule: "先看句子。多一個字、換一個詞、換一個助詞，都算錯。ている、たい、だから、好きくない、全然接肯定，都超出這門課，算錯。" },
+  { short: "完整卷", name: "完整一份", where: "單詞在前，其餘題在後", mode: "paper", rule: "這一份照試卷排。前面是漢字、平假名、片假名，只從第5–9課抽。後面是第1–9課的其他題。做完可以再出一份。" }
+];
+function loadStep() {
+  try {
+    const raw = JSON.parse(localStorage.getItem(STEP) || "{}");
+    const i = Number.isInteger(raw.i) ? raw.i : 0;
+    const done = Array.isArray(raw.done) ? raw.done.filter(n => Number.isInteger(n)) : [];
+    return { i: Math.max(0, Math.min(i, SETS.length - 1)), done };
+  } catch (e) { return { i: 0, done: [] }; }
+}
+let step = loadStep();
+function saveStep() { localStorage.setItem(STEP, JSON.stringify(step)); }
+function renderShell() {
+  const chips = SETS.map((s, i) => `<button class="btn set" type="button" data-set="${i}">${i + 1} ${esc(s.short)}</button>`).join("");
+  document.getElementById("setNav").innerHTML = chips + `<a href="#top" id="stopLink">停止發音</a>`;
+  document.getElementById("app").innerHTML = `<section id="quiz">
+    <p class="lesson-kicker" id="setKicker"></p>
+    <h2 id="setTitle"></h2>
+    <p id="setRule"></p>
+    <div class="chips">
+      <button class="btn" type="button" id="gradeAll">批改這份</button>
+      <button class="reveal" type="button" id="revealAll">答案</button>
+      <button class="reveal" type="button" id="again">再出這份</button>
+      <button class="reveal" type="button" id="prevSet">上一份</button>
+      <button class="btn" type="button" id="nextSet">下一份</button>
+    </div>
+    <p class="score" id="scoreLine"></p>
+    <div id="paper"></div>
+  </section>`;
+}
+function paintChrome() {
+  const s = SETS[step.i];
+  document.getElementById("setKicker").textContent = `第 ${step.i + 1} / ${SETS.length} 份　${s.where}`;
+  document.getElementById("setTitle").textContent = s.name;
+  document.getElementById("setRule").textContent = s.rule;
+  document.getElementById("countPill").textContent = `第 ${step.i + 1} / ${SETS.length} 份`;
+  document.querySelectorAll("button.set").forEach(b => {
+    const i = Number(b.dataset.set);
+    b.classList.toggle("on", i === step.i);
+    b.classList.toggle("done", step.done.includes(i));
+  });
+  const prev = document.getElementById("prevSet");
+  prev.disabled = step.i === 0;
+  document.getElementById("nextSet").textContent = step.i === SETS.length - 1 ? "回到第一份" : "下一份";
+}
+function fillSet(scroll) {
+  const s = SETS[step.i];
+  const root = document.getElementById("paper");
+  const seen = seenSet();
+  let html = "";
+  let count = 0;
+  if (s.mode === "paper") {
+    const blocked = new Set();
+    PRESETS.paper.parts.forEach(part => {
+      const [pool, n, lesson, title, lead] = part;
+      const items = take(pool, n, lesson, blocked, seen);
+      if (!items.length) return;
+      html += `<h3>${esc(title)}</h3><p>${esc(lead)}</p>` + items.map(it => questionHTML(it, ++count)).join("");
+    });
+    saveSet(SEEN, seen, false);
+  } else {
+    const items = take(s.pool, s.n, null, new Set(), seen);
+    saveSet(SEEN, seen, false);
+    html = items.map(it => questionHTML(it, ++count)).join("");
+  }
+  root.innerHTML = html;
+  document.getElementById("scoreLine").textContent = `這份 ${count} 題。`;
+  if (scroll) document.getElementById("top").scrollIntoView({ behavior: "smooth", block: "start" });
+}
+function goSet(i, scroll) {
+  step.i = Math.max(0, Math.min(i, SETS.length - 1));
+  saveStep();
+  paintChrome();
+  fillSet(scroll);
+}
 function bind() {
   document.body.addEventListener("click", e => {
     const speakBtn = e.target.closest("button.speak");
     if (speakBtn) { speak(speakBtn.dataset.say, speakBtn); return; }
-    const know = e.target.closest("button.know");
-    if (know) {
-      const card = know.closest(".vcard");
-      const set = knownSet();
-      if (set.has(card.dataset.key)) { set.delete(card.dataset.key); card.classList.remove("known"); know.textContent = "會了"; }
-      else { set.add(card.dataset.key); card.classList.add("known"); know.textContent = "再看"; }
-      saveKnown(set);
-      return;
-    }
     if (e.target.id === "stopLink" || e.target.closest("#stopLink")) { e.preventDefault(); stopSpeak(); toast("已停止"); return; }
-    const drillBtn = e.target.closest("button[data-drill]");
-    if (drillBtn) { drill(drillBtn.dataset.drill); return; }
-    const modeBtn = e.target.closest("button[data-mode]");
-    if (modeBtn) { currentMode = modeBtn.dataset.mode; renderPaper(currentMode, true); return; }
+    const setBtn = e.target.closest("button[data-set]");
+    if (setBtn) { goSet(Number(setBtn.dataset.set), true); return; }
     const check = e.target.closest("button.check");
     if (check) { gradeBox(check.closest(".q"), false); return; }
     const rev = e.target.closest(".q button.reveal");
     if (rev) { gradeBox(rev.closest(".q"), true); return; }
-    const deckBtn = e.target.closest("[data-deck]");
-    if (deckBtn) {
-      const id = deckBtn.dataset.deck;
-      deck = VOCAB.filter(it => id === "all" || String(it.lesson) === id).slice();
-      shuffle(deck); deckI = 0; showCard(); return;
-    }
-    if (e.target.id === "flashShow") {
-      const jp = document.getElementById("flashJp");
-      jp.classList.remove("hidden");
-      if (jp.dataset.say) speak(jp.dataset.say, null);
-      return;
-    }
-    if (e.target.id === "flashNext") { deckI++; showCard(); return; }
     if (e.target.id === "gradeAll") {
       let ok = 0, n = 0;
       document.querySelectorAll("#paper .q").forEach(box => {
         const r = gradeBox(box, false);
         if (r === false || r === true) { n++; if (r) ok++; }
       });
-      document.getElementById("scoreLine").textContent = n ? `已作答 ${n} 題，對了 ${ok} 題。` : "還沒有作答。";
+      document.getElementById("scoreLine").textContent = n ? `這份已作答 ${n} 題，對了 ${ok} 題。` : "還沒有作答。";
       return;
     }
-    if (e.target.id === "revealAll") document.querySelectorAll("#paper .q").forEach(box => gradeBox(box, true));
-    if (e.target.id === "again") {
-      if (currentMode === "drill") drill(currentDrill);
-      else renderPaper(currentMode, true);
+    if (e.target.id === "revealAll") { document.querySelectorAll("#paper .q").forEach(box => gradeBox(box, true)); return; }
+    if (e.target.id === "again") { fillSet(false); return; }
+    if (e.target.id === "prevSet") { if (step.i > 0) goSet(step.i - 1, true); return; }
+    if (e.target.id === "nextSet") {
+      if (!step.done.includes(step.i)) step.done.push(step.i);
+      if (step.i === SETS.length - 1) { toast("十一份都走過了。從第一份再做。"); goSet(0, true); }
+      else goSet(step.i + 1, true);
     }
-  });
-  const search = document.getElementById("search");
-  search.addEventListener("input", () => {
-    const q = search.value.trim().toLowerCase();
-    document.querySelectorAll(".vcard").forEach(card => card.classList.toggle("hidden", q && !card.dataset.find.includes(q)));
-  });
-  const set = knownSet();
-  document.querySelectorAll(".vcard").forEach(card => {
-    if (set.has(card.dataset.key)) { card.classList.add("known"); card.querySelector(".know").textContent = "再看"; }
   });
 }
 
-const counts = BANK.reduce((m, it) => { m[it.pool] = (m[it.pool] || 0) + 1; return m; }, {});
-document.getElementById("countPill").textContent = `題庫 ${BANK.length} 題，生字 ${VOCAB.length} 個`;
-document.getElementById("app").innerHTML = renderScope() + renderTypes() + renderQuiz() + renderL9() + renderCards();
+renderShell();
 bind();
-renderPaper("paper");
+goSet(step.i, false);
 document.getElementById("stopLink").addEventListener("click", e => { e.preventDefault(); stopSpeak(); });
 window.setTimeout(pickVoice, 400);
 window.setTimeout(pickVoice, 1200);
