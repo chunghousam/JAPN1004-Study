@@ -2,6 +2,7 @@
 <html lang="zh-Hant">
 <head>
 <meta charset="utf-8">
+<meta name="referrer" content="no-referrer">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>JAPN1004 第1–9課要學什麼</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -10,7 +11,7 @@
 <style>
   :root {
     --paper: #f3efe4; --card: #fffdf8; --ink: #1c2430; --muted: #5c6570;
-    --line: #e3d9c6; --teal: #0c5f59; --teal-soft: #e5f3f1; --gold: #8a6230;
+    --line: #e3d9c6; --teal: #0c5f59; --teal-soft: #e5f3f1; --gold: #8a6230; --seal: #9d341f;
     --shadow: 0 10px 30px rgba(60, 42, 20, 0.06);
   }
   * { box-sizing: border-box; }
@@ -20,7 +21,17 @@
     font-family: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
     font-size: 17px; line-height: 1.7;
   }
-  .jp, .kana { font-family: "Noto Sans JP", "Yu Gothic", Meiryo, sans-serif; }
+  .jp, .kana, .yomi { font-family: "Noto Sans JP", "Yu Gothic", Meiryo, sans-serif; }
+  .jp { line-height: 2.05; }
+  .yomi { display: inline-flex; flex-direction: column; align-items: center; vertical-align: bottom; line-height: 1; margin: 0 0.04em; }
+  .yomi-rt { font-size: 0.58em; line-height: 1.15; font-weight: 500; color: var(--teal); user-select: none; white-space: nowrap; }
+  .yomi-rb { line-height: 1.25; }
+  button.speak { font: inherit; cursor: pointer; border: 0; width: 40px; height: 40px; border-radius: 50%; background: var(--seal); color: white; display: grid; place-items: center; padding: 0; }
+  button.speak.on { outline: 3px solid #f2c7be; }
+  button.speak svg { width: 20px; height: 20px; fill: currentColor; }
+  .lex p { display: grid; grid-template-columns: 1fr auto; align-items: center; column-gap: 8px; }
+  .lex .zh { grid-column: 1 / -1; }
+  .toast { position: fixed; left: 50%; bottom: 16px; transform: translateX(-50%); background: var(--ink); color: white; padding: 10px 14px; border-radius: 999px; display: none; z-index: 30; max-width: 90vw; }
   a { color: var(--teal); }
   header, main { max-width: 980px; margin: 0 auto; padding: 24px 16px; }
   main { padding-top: 8px; }
@@ -59,32 +70,32 @@
 <main>
 
 <section id="l1">
-  <h2>第1課　初めまして</h2>
+  <h2>第1<span class="yomi"><span class="yomi-rt">か</span><span class="yomi-rb">課</span></span>　<span class="yomi"><span class="yomi-rt">はじめまして</span><span class="yomi-rb">初めまして</span></span></h2>
   <div class="note">這課學自我介紹，以及「是／不是／是嗎／也是」。句子是名詞句，還沒有動詞。</div>
 
   <article class="block">
-    <h3>文型1　N1はN2です</h3>
+    <h3><span class="yomi"><span class="yomi-rt">ぶんけい</span><span class="yomi-rb">文型</span></span>1　N1はN2です</h3>
     <p><span class="tag">學什麼</span>　判斷句。主題加は，結尾加です。</p>
     <p><span class="tag">怎麼用</span>　先寫要講的人，加は，再寫身分、國籍或歲數，最後です。は寫は，讀わ。叫別人時名字後面加さん。小孩子用ちゃん。</p>
     <p><span class="tag">為什麼</span>　は把這句話的主題標出來。です負責「是」，它不是動作。</p>
     <ul>
-      <li><span class="jp">わたしは学生です。</span>　我是學生。填は和です。</li>
-      <li><span class="jp">あの人は田中さんです。</span>　那個人是田中。</li>
-      <li><span class="jp">わたしは20歳です。</span>　二十歲讀はたち。</li>
-      <li><span class="jp">胡さんは中国人です。</span>　國籍是國家加人。</li>
+      <li><span class="jp">わたしは<span class="yomi"><span class="yomi-rt">がくせい</span><span class="yomi-rb">学生</span></span>です。</span>　我是學生。填は和です。</li>
+      <li><span class="jp">あの<span class="yomi"><span class="yomi-rt">ひと</span><span class="yomi-rb">人</span></span>は<span class="yomi"><span class="yomi-rt">たなか</span><span class="yomi-rb">田中</span></span>さんです。</span>　那個人是田中。</li>
+      <li><span class="jp">わたしは<span class="yomi"><span class="yomi-rt">はたち</span><span class="yomi-rb">20歳</span></span>です。</span>　二十歲讀はたち。</li>
+      <li><span class="jp"><span class="yomi"><span class="yomi-rt">こ</span><span class="yomi-rb">胡</span></span>さんは<span class="yomi"><span class="yomi-rt">ちゅうごくじん</span><span class="yomi-rb">中国人</span></span>です。</span>　國籍是國家加人。</li>
       <li><span class="jp">ミラーです。</span>　自我介紹可以省掉わたしは。</li>
     </ul>
   </article>
 
   <article class="block">
-    <h3>文型2　N1はN2じゃありません</h3>
+    <h3><span class="yomi"><span class="yomi-rt">ぶんけい</span><span class="yomi-rb">文型</span></span>2　N1はN2じゃありません</h3>
     <p><span class="tag">學什麼</span>　名詞句的否定。</p>
     <p><span class="tag">怎麼用</span>　把です改成じゃありません。正式一點寫ではありません。兩種都對。</p>
     <p><span class="tag">為什麼</span>　否定的是後面那個名詞。不要寫成ですじゃありません。</p>
     <ul>
-      <li><span class="jp">わたしは学生じゃありません。</span></li>
-      <li><span class="jp">マリアさんは中国人ではありません。</span></li>
-      <li><span class="jp">ミラーさんは銀行員じゃありません。</span></li>
+      <li><span class="jp">わたしは<span class="yomi"><span class="yomi-rt">がくせい</span><span class="yomi-rb">学生</span></span>じゃありません。</span></li>
+      <li><span class="jp">マリアさんは<span class="yomi"><span class="yomi-rt">ちゅうごくじん</span><span class="yomi-rb">中国人</span></span>ではありません。</span></li>
+      <li><span class="jp">ミラーさんは<span class="yomi"><span class="yomi-rt">ぎんこういん</span><span class="yomi-rb">銀行員</span></span>じゃありません。</span></li>
     </ul>
   </article>
 
@@ -94,23 +105,23 @@
     <p><span class="tag">怎麼用</span>　是非題在です後面加か。答「是」：はい、學生です，也可以只重複名詞。答「不是」：いいえ、再加じゃありません。問人用だれ，客氣用どなた，問「那位」時用あの方。問年紀用何歳或おいくつ。何歳讀なんさい。</p>
     <p><span class="tag">為什麼</span>　か把句子變成問句。だれ和何歳對的是不同回答，不能拿だれ去問歲數。</p>
     <ul>
-      <li><span class="jp">ミラーさんは学生ですか。……はい、学生です。</span></li>
-      <li><span class="jp">ミラーさんは医者ですか。……いいえ、医者じゃありません。</span></li>
-      <li><span class="jp">あの人はだれですか。……カリナさんです。</span></li>
-      <li><span class="jp">あの方はどなたですか。……田中先生です。</span></li>
-      <li><span class="jp">カリナさんは何歳ですか。……24歳です。</span>　二十四歲讀にじゅうよんさい。</li>
+      <li><span class="jp">ミラーさんは<span class="yomi"><span class="yomi-rt">がくせい</span><span class="yomi-rb">学生</span></span>ですか。……はい、<span class="yomi"><span class="yomi-rt">がくせい</span><span class="yomi-rb">学生</span></span>です。</span></li>
+      <li><span class="jp">ミラーさんは<span class="yomi"><span class="yomi-rt">いしゃ</span><span class="yomi-rb">医者</span></span>ですか。……いいえ、<span class="yomi"><span class="yomi-rt">いしゃ</span><span class="yomi-rb">医者</span></span>じゃありません。</span></li>
+      <li><span class="jp">あの<span class="yomi"><span class="yomi-rt">ひと</span><span class="yomi-rb">人</span></span>はだれですか。……カリナさんです。</span></li>
+      <li><span class="jp">あの<span class="yomi"><span class="yomi-rt">かた</span><span class="yomi-rb">方</span></span>はどなたですか。……<span class="yomi"><span class="yomi-rt">たなか</span><span class="yomi-rb">田中</span></span><span class="yomi"><span class="yomi-rt">せんせい</span><span class="yomi-rb">先生</span></span>です。</span></li>
+      <li><span class="jp">カリナさんは<span class="yomi"><span class="yomi-rt">なんさい</span><span class="yomi-rb">何歳</span></span>ですか。……<span class="yomi"><span class="yomi-rt">にじゅうよんさい</span><span class="yomi-rb">24歳</span></span>です。</span>　二十四歲讀にじゅうよんさい。</li>
     </ul>
   </article>
 
   <article class="block">
-    <h3>文型4　N1もN2です</h3>
+    <h3><span class="yomi"><span class="yomi-rt">ぶんけい</span><span class="yomi-rb">文型</span></span>4　N1もN2です</h3>
     <p><span class="tag">學什麼</span>　「也是」「也不是」。</p>
     <p><span class="tag">怎麼用</span>　第二個人和第一個人一樣時，は改成も。否定也一樣：も學生じゃありません。問第二個人時：グプタさんも会社員ですか。回答如果不是，改回は：いいえ、グプタさんはアメリカ人じゃありません。</p>
     <p><span class="tag">為什麼</span>　も佔的是は的位置，所以不要寫はも。</p>
     <ul>
-      <li><span class="jp">胡さんは学生です。田中さんも学生です。</span></li>
-      <li><span class="jp">李さんは学生ではありません。田中さんも学生ではありません。</span></li>
-      <li><span class="jp">ミラーさんは会社員です。グプタさんも会社員ですか。……はい、グプタさんも会社員です。</span></li>
+      <li><span class="jp"><span class="yomi"><span class="yomi-rt">こ</span><span class="yomi-rb">胡</span></span>さんは<span class="yomi"><span class="yomi-rt">がくせい</span><span class="yomi-rb">学生</span></span>です。<span class="yomi"><span class="yomi-rt">たなか</span><span class="yomi-rb">田中</span></span>さんも<span class="yomi"><span class="yomi-rt">がくせい</span><span class="yomi-rb">学生</span></span>です。</span></li>
+      <li><span class="jp"><span class="yomi"><span class="yomi-rt">り</span><span class="yomi-rb">李</span></span>さんは<span class="yomi"><span class="yomi-rt">がくせい</span><span class="yomi-rb">学生</span></span>ではありません。<span class="yomi"><span class="yomi-rt">たなか</span><span class="yomi-rb">田中</span></span>さんも<span class="yomi"><span class="yomi-rt">がくせい</span><span class="yomi-rb">学生</span></span>ではありません。</span></li>
+      <li><span class="jp">ミラーさんは<span class="yomi"><span class="yomi-rt">かいしゃいん</span><span class="yomi-rb">会社員</span></span>です。グプタさんも<span class="yomi"><span class="yomi-rt">かいしゃいん</span><span class="yomi-rb">会社員</span></span>ですか。……はい、グプタさんも<span class="yomi"><span class="yomi-rt">かいしゃいん</span><span class="yomi-rb">会社員</span></span>です。</span></li>
     </ul>
   </article>
 
@@ -118,10 +129,10 @@
     <h3>自我介紹和招呼</h3>
     <p><span class="tag">怎麼用</span>　初次見面：初めまして。名前です。〜から来ました。どうぞよろしく。更客氣：どうぞよろしくお願いします。介紹人：こちらは〜さんです。問姓名前先說失礼ですが，再問お名前は？</p>
     <ul>
-      <li><span class="jp">初めまして。ミラーです。アメリカから来ました。どうぞよろしく。</span></li>
+      <li><span class="jp"><span class="yomi"><span class="yomi-rt">はじめまして</span><span class="yomi-rb">初めまして</span></span>。ミラーです。アメリカから<span class="yomi"><span class="yomi-rt">きました</span><span class="yomi-rb">来ました</span></span>。どうぞよろしく。</span></li>
       <li><span class="jp">こちらはマイク・ミラーさんです。</span>　こちら可以指人，也可以指學校。</li>
-      <li><span class="jp">中国から来ました。</span>　從哪裡來，用から。</li>
-      <li><span class="jp">失礼ですが、お名前は？</span></li>
+      <li><span class="jp"><span class="yomi"><span class="yomi-rt">ちゅうごく</span><span class="yomi-rb">中国</span></span>から<span class="yomi"><span class="yomi-rt">きました</span><span class="yomi-rb">来ました</span></span>。</span>　從哪裡來，用から。</li>
+      <li><span class="jp"><span class="yomi"><span class="yomi-rt">しつれい</span><span class="yomi-rb">失礼</span></span>ですが、お<span class="yomi"><span class="yomi-rt">なまえ</span><span class="yomi-rb">名前</span></span>は？</span></li>
     </ul>
     <p>早上おはようございます。白天こんにちは。晚上こんばんは。晚安お休みなさい。再見さようなら。謝謝ありがとうございます。對不起、不好意思すみません。請お願いします。</p>
   </article>
@@ -133,60 +144,60 @@
 
   <h3>第1課生字</h3>
   <div class="lex">
-    <p><span class="jp">わたし</span><span class="zh">我</span></p>
-    <p><span class="jp">あなた</span><span class="zh">你</span></p>
-    <p><span class="jp">あの人</span><span class="kana">あのひと</span><span class="zh">那個人。客氣：あの方</span></p>
-    <p><span class="jp">〜さん</span><span class="zh">先生、小姐。接在名字後面</span></p>
-    <p><span class="jp">〜ちゃん</span><span class="zh">叫小孩子，代替さん</span></p>
-    <p><span class="jp">〜人</span><span class="kana">〜じん</span><span class="zh">哪國人。アメリカ人</span></p>
-    <p><span class="jp">先生</span><span class="kana">せんせい</span><span class="zh">老師。叫職業時用這個</span></p>
-    <p><span class="jp">教師</span><span class="kana">きょうし</span><span class="zh">教師</span></p>
-    <p><span class="jp">学生</span><span class="kana">がくせい</span><span class="zh">學生</span></p>
-    <p><span class="jp">会社員</span><span class="kana">かいしゃいん</span><span class="zh">公司職員</span></p>
-    <p><span class="jp">社員</span><span class="kana">しゃいん</span><span class="zh">某公司的職員。IMCの社員</span></p>
-    <p><span class="jp">銀行員</span><span class="kana">ぎんこういん</span><span class="zh">銀行職員</span></p>
-    <p><span class="jp">医者</span><span class="kana">いしゃ</span><span class="zh">醫生</span></p>
-    <p><span class="jp">研究者</span><span class="kana">けんきゅうしゃ</span><span class="zh">研究人員</span></p>
-    <p><span class="jp">大学</span><span class="kana">だいがく</span><span class="zh">大學</span></p>
-    <p><span class="jp">病院</span><span class="kana">びょういん</span><span class="zh">醫院</span></p>
-    <p><span class="jp">だれ</span><span class="zh">誰。客氣：どなた</span></p>
-    <p><span class="jp">何歳</span><span class="kana">なんさい</span><span class="zh">幾歲。也可以おいくつ</span></p>
-    <p><span class="jp">はい／いいえ</span><span class="zh">是／不是</span></p>
-    <p><span class="jp">アメリカ</span><span class="zh">美國</span></p>
-    <p><span class="jp">イギリス</span><span class="zh">英國</span></p>
-    <p><span class="jp">インド</span><span class="zh">印度</span></p>
-    <p><span class="jp">インドネシア</span><span class="zh">印尼</span></p>
-    <p><span class="jp">韓国</span><span class="kana">かんこく</span><span class="zh">韓國</span></p>
-    <p><span class="jp">タイ</span><span class="zh">泰國</span></p>
-    <p><span class="jp">中国</span><span class="kana">ちゅうごく</span><span class="zh">中國</span></p>
-    <p><span class="jp">ドイツ</span><span class="zh">德國</span></p>
-    <p><span class="jp">日本</span><span class="kana">にほん</span><span class="zh">日本</span></p>
-    <p><span class="jp">ブラジル</span><span class="zh">巴西</span></p>
+    <p><span class="jp">わたし</span><button class="speak" type="button" data-say="わたし" aria-label="播放"></button><span class="zh">我</span></p>
+    <p><span class="jp">あなた</span><button class="speak" type="button" data-say="あなた" aria-label="播放"></button><span class="zh">你</span></p>
+    <p><span class="jp">あの<span class="yomi"><span class="yomi-rt">ひと</span><span class="yomi-rb">人</span></span></span><button class="speak" type="button" data-say="あの人" aria-label="播放"></button><span class="zh">那個人。客氣：あの方</span></p>
+    <p><span class="jp">〜さん</span><button class="speak" type="button" data-say="〜さん" aria-label="播放"></button><span class="zh">先生、小姐。接在名字後面</span></p>
+    <p><span class="jp">〜ちゃん</span><button class="speak" type="button" data-say="〜ちゃん" aria-label="播放"></button><span class="zh">叫小孩子，代替さん</span></p>
+    <p><span class="jp">〜<span class="yomi"><span class="yomi-rt">じん</span><span class="yomi-rb">人</span></span></span><button class="speak" type="button" data-say="〜人" aria-label="播放"></button><span class="zh">哪國人。アメリカ人</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">せんせい</span><span class="yomi-rb">先生</span></span></span><button class="speak" type="button" data-say="先生" aria-label="播放"></button><span class="zh">老師。叫職業時用這個</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">きょうし</span><span class="yomi-rb">教師</span></span></span><button class="speak" type="button" data-say="教師" aria-label="播放"></button><span class="zh">教師</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">がくせい</span><span class="yomi-rb">学生</span></span></span><button class="speak" type="button" data-say="学生" aria-label="播放"></button><span class="zh">學生</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">かいしゃいん</span><span class="yomi-rb">会社員</span></span></span><button class="speak" type="button" data-say="会社員" aria-label="播放"></button><span class="zh">公司職員</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">しゃいん</span><span class="yomi-rb">社員</span></span></span><button class="speak" type="button" data-say="社員" aria-label="播放"></button><span class="zh">某公司的職員。IMCの社員</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">ぎんこういん</span><span class="yomi-rb">銀行員</span></span></span><button class="speak" type="button" data-say="銀行員" aria-label="播放"></button><span class="zh">銀行職員</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">いしゃ</span><span class="yomi-rb">医者</span></span></span><button class="speak" type="button" data-say="医者" aria-label="播放"></button><span class="zh">醫生</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">けんきゅうしゃ</span><span class="yomi-rb">研究者</span></span></span><button class="speak" type="button" data-say="研究者" aria-label="播放"></button><span class="zh">研究人員</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">だいがく</span><span class="yomi-rb">大学</span></span></span><button class="speak" type="button" data-say="大学" aria-label="播放"></button><span class="zh">大學</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">びょういん</span><span class="yomi-rb">病院</span></span></span><button class="speak" type="button" data-say="病院" aria-label="播放"></button><span class="zh">醫院</span></p>
+    <p><span class="jp">だれ</span><button class="speak" type="button" data-say="だれ" aria-label="播放"></button><span class="zh">誰。客氣：どなた</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">なんさい</span><span class="yomi-rb">何歳</span></span></span><button class="speak" type="button" data-say="何歳" aria-label="播放"></button><span class="zh">幾歲。也可以おいくつ</span></p>
+    <p><span class="jp">はい／いいえ</span><button class="speak" type="button" data-say="はい、いいえ" aria-label="播放"></button><span class="zh">是／不是</span></p>
+    <p><span class="jp">アメリカ</span><button class="speak" type="button" data-say="アメリカ" aria-label="播放"></button><span class="zh">美國</span></p>
+    <p><span class="jp">イギリス</span><button class="speak" type="button" data-say="イギリス" aria-label="播放"></button><span class="zh">英國</span></p>
+    <p><span class="jp">インド</span><button class="speak" type="button" data-say="インド" aria-label="播放"></button><span class="zh">印度</span></p>
+    <p><span class="jp">インドネシア</span><button class="speak" type="button" data-say="インドネシア" aria-label="播放"></button><span class="zh">印尼</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">かんこく</span><span class="yomi-rb">韓国</span></span></span><button class="speak" type="button" data-say="韓国" aria-label="播放"></button><span class="zh">韓國</span></p>
+    <p><span class="jp">タイ</span><button class="speak" type="button" data-say="タイ" aria-label="播放"></button><span class="zh">泰國</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">ちゅうごく</span><span class="yomi-rb">中国</span></span></span><button class="speak" type="button" data-say="中国" aria-label="播放"></button><span class="zh">中國</span></p>
+    <p><span class="jp">ドイツ</span><button class="speak" type="button" data-say="ドイツ" aria-label="播放"></button><span class="zh">德國</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">にほん</span><span class="yomi-rb">日本</span></span></span><button class="speak" type="button" data-say="日本" aria-label="播放"></button><span class="zh">日本</span></p>
+    <p><span class="jp">ブラジル</span><button class="speak" type="button" data-say="ブラジル" aria-label="播放"></button><span class="zh">巴西</span></p>
   </div>
 </section>
 
 <section id="l2">
-  <h2>第2課　これ、それ、あれ</h2>
+  <h2>第2<span class="yomi"><span class="yomi-rt">か</span><span class="yomi-rb">課</span></span>　これ、それ、あれ</h2>
   <div class="note">這課學指東西，以及「誰的、什麼的」。これ單獨用，この後面必須有名詞。</div>
 
   <article class="block">
-    <h3>文型1　これは辞書です</h3>
+    <h3><span class="yomi"><span class="yomi-rt">ぶんけい</span><span class="yomi-rb">文型</span></span>1　これは<span class="yomi"><span class="yomi-rt">じしょ</span><span class="yomi-rb">辞書</span></span>です</h3>
     <p><span class="tag">學什麼</span>　近、中、遠的東西。</p>
     <p><span class="tag">怎麼用</span>　離自己近：これ。離對方近：それ。兩邊都遠：あれ。問哪一個東西：どれ。句型仍然是はです。是非題加か。答「對」可以說はい、そうです。答「不對」說いいえ、違います，然後說出正確的東西。二選一：Aですか、Bですか。</p>
     <p><span class="tag">為什麼</span>　これ、それ、あれ本身就是「這個東西」，所以後面不再加名詞。</p>
     <ul>
-      <li><span class="jp">これは辞書です。</span></li>
-      <li><span class="jp">それは本です。</span></li>
-      <li><span class="jp">あれは時計です。</span></li>
-      <li><span class="jp">これは辞書ですか。……はい、そうです。</span></li>
-      <li><span class="jp">それはシャープペンシルですか。……いいえ、違います。これは鉛筆です。</span></li>
-      <li><span class="jp">それは何ですか。……ラジオです。</span>　何讀なん。</li>
+      <li><span class="jp">これは<span class="yomi"><span class="yomi-rt">じしょ</span><span class="yomi-rb">辞書</span></span>です。</span></li>
+      <li><span class="jp">それは<span class="yomi"><span class="yomi-rt">ほん</span><span class="yomi-rb">本</span></span>です。</span></li>
+      <li><span class="jp">あれは<span class="yomi"><span class="yomi-rt">とけい</span><span class="yomi-rb">時計</span></span>です。</span></li>
+      <li><span class="jp">これは<span class="yomi"><span class="yomi-rt">じしょ</span><span class="yomi-rb">辞書</span></span>ですか。……はい、そうです。</span></li>
+      <li><span class="jp">それはシャープペンシルですか。……いいえ、<span class="yomi"><span class="yomi-rt">ちがいます</span><span class="yomi-rb">違います</span></span>。これは<span class="yomi"><span class="yomi-rt">えんぴつ</span><span class="yomi-rb">鉛筆</span></span>です。</span></li>
+      <li><span class="jp">それは<span class="yomi"><span class="yomi-rt">なんですか</span><span class="yomi-rb">何ですか</span></span>。……ラジオです。</span>　何讀なん。</li>
       <li><span class="jp">それはボールペンですか、シャープペンシルですか。……ボールペンです。</span></li>
     </ul>
   </article>
 
   <article class="block">
-    <h3>文型2　それはわたしの傘です</h3>
+    <h3><span class="yomi"><span class="yomi-rt">ぶんけい</span><span class="yomi-rb">文型</span></span>2　それはわたしの<span class="yomi"><span class="yomi-rt">かさ</span><span class="yomi-rb">傘</span></span>です</h3>
     <p><span class="tag">學什麼</span>　助詞の。誰的、哪裡的、哪一類。</p>
     <p><span class="tag">怎麼用</span>　の放在兩個名詞中間。所屬：わたしの本、ミラーさんの傘、IMCの社員。種類：日本語の本、コンピューターの本。問誰的用だれの，回答可以說佐藤さんのかばん，也可以只說佐藤さんのです。問什麼書用何の，何讀なん。何の後面一定要有名詞，不能只說何のです。</p>
     <p><span class="tag">為什麼</span>　の前面的詞說明後面的名詞屬於誰，或是哪一類。疑問詞換掉以後，の留在原位。</p>
@@ -194,80 +205,80 @@
       <li><span class="jp">これはミラーさんのかぎですか。……はい、そうです。</span></li>
       <li><span class="jp">これはカリナさんのですか。……はい、カリナさんのです。</span></li>
       <li><span class="jp">これはミラーさんのですか。……いいえ、ミラーさんのじゃありません。</span></li>
-      <li><span class="jp">あれはだれのかばんですか。……佐藤さんのかばんです。</span></li>
-      <li><span class="jp">それは何の本ですか。……コンピューターの本です。</span></li>
+      <li><span class="jp">あれはだれのかばんですか。……<span class="yomi"><span class="yomi-rt">さとう</span><span class="yomi-rb">佐藤</span></span>さんのかばんです。</span></li>
+      <li><span class="jp">それは<span class="yomi"><span class="yomi-rt">なんの</span><span class="yomi-rb">何の</span></span><span class="yomi"><span class="yomi-rt">ほん</span><span class="yomi-rb">本</span></span>ですか。……コンピューターの<span class="yomi"><span class="yomi-rt">ほん</span><span class="yomi-rb">本</span></span>です。</span></li>
     </ul>
   </article>
 
   <article class="block">
-    <h3>文型3　この本はわたしのです</h3>
+    <h3><span class="yomi"><span class="yomi-rt">ぶんけい</span><span class="yomi-rb">文型</span></span>3　この<span class="yomi"><span class="yomi-rt">ほん</span><span class="yomi-rb">本</span></span>はわたしのです</h3>
     <p><span class="tag">學什麼</span>　この、その、あの、どの。</p>
     <p><span class="tag">怎麼用</span>　後面馬上有名詞，用この、その、あの、どの。これは英語の本です。この本はわたしのです。不能說このは。</p>
     <p><span class="tag">為什麼</span>　この這一組不是完整的名詞，它只負責修飾後面那個詞。</p>
     <ul>
-      <li><span class="jp">この本はわたしの本です。</span>　這是我的書。</li>
-      <li><span class="jp">この本はわたしのです。</span>　這本書是我的。</li>
+      <li><span class="jp">この<span class="yomi"><span class="yomi-rt">ほん</span><span class="yomi-rb">本</span></span>はわたしの<span class="yomi"><span class="yomi-rt">ほん</span><span class="yomi-rb">本</span></span>です。</span>　這是我的書。</li>
+      <li><span class="jp">この<span class="yomi"><span class="yomi-rt">ほん</span><span class="yomi-rb">本</span></span>はわたしのです。</span>　這本書是我的。</li>
       <li><span class="jp">このかばんはだれのですか。……カリナさんのです。</span></li>
-      <li><span class="jp">その鉛筆はミラーさんのですか。……いいえ、ミラーさんのじゃありません。</span></li>
+      <li><span class="jp">その<span class="yomi"><span class="yomi-rt">えんぴつ</span><span class="yomi-rb">鉛筆</span></span>はミラーさんのですか。……いいえ、ミラーさんのじゃありません。</span></li>
     </ul>
   </article>
 
   <article class="block">
     <h3>課文裡要會的句子</h3>
     <ul>
-      <li><span class="jp">これからお世話になります。</span>　以後請多關照。</li>
-      <li><span class="jp">どうぞよろしくお願いします。</span></li>
-      <li><span class="jp">こちらこそよろしくお願いします。</span></li>
+      <li><span class="jp">これから<span class="yomi"><span class="yomi-rt">おせわになります</span><span class="yomi-rb">お世話になります</span></span>。</span>　以後請多關照。</li>
+      <li><span class="jp">どうぞよろしく<span class="yomi"><span class="yomi-rt">おねがいします</span><span class="yomi-rb">お願いします</span></span>。</span></li>
+      <li><span class="jp">こちらこそよろしく<span class="yomi"><span class="yomi-rt">おねがいします</span><span class="yomi-rb">お願いします</span></span>。</span></li>
       <li><span class="jp">どうもありがとうございます。</span></li>
     </ul>
   </article>
 
   <h3>第2課生字</h3>
   <div class="lex">
-    <p><span class="jp">これ／それ／あれ</span><span class="zh">這、那、那邊那個。單獨用</span></p>
-    <p><span class="jp">この／その／あの</span><span class="zh">後面要加名詞</span></p>
-    <p><span class="jp">本</span><span class="kana">ほん</span><span class="zh">書</span></p>
-    <p><span class="jp">辞書</span><span class="kana">じしょ</span><span class="zh">詞典</span></p>
-    <p><span class="jp">雑誌</span><span class="kana">ざっし</span><span class="zh">雜誌</span></p>
-    <p><span class="jp">新聞</span><span class="kana">しんぶん</span><span class="zh">報紙</span></p>
-    <p><span class="jp">ノート</span><span class="zh">筆記本</span></p>
-    <p><span class="jp">手帳</span><span class="kana">てちょう</span><span class="zh">手冊</span></p>
-    <p><span class="jp">名刺</span><span class="kana">めいし</span><span class="zh">名片</span></p>
-    <p><span class="jp">カード</span><span class="zh">卡</span></p>
-    <p><span class="jp">鉛筆</span><span class="kana">えんぴつ</span><span class="zh">鉛筆</span></p>
-    <p><span class="jp">ボールペン</span><span class="zh">原子筆</span></p>
-    <p><span class="jp">シャープペンシル</span><span class="zh">鉛芯筆</span></p>
-    <p><span class="jp">かぎ</span><span class="zh">鑰匙</span></p>
-    <p><span class="jp">時計</span><span class="kana">とけい</span><span class="zh">鐘、錶</span></p>
-    <p><span class="jp">傘</span><span class="kana">かさ</span><span class="zh">傘</span></p>
-    <p><span class="jp">かばん</span><span class="zh">袋子</span></p>
-    <p><span class="jp">テレビ／ラジオ／カメラ</span><span class="zh">電視、收音機、相機</span></p>
-    <p><span class="jp">車</span><span class="kana">くるま</span><span class="zh">車</span></p>
-    <p><span class="jp">机</span><span class="kana">つくえ</span><span class="zh">桌子</span></p>
-    <p><span class="jp">いす</span><span class="zh">椅子</span></p>
-    <p><span class="jp">チョコレート／コーヒー</span><span class="zh">朱古力、咖啡</span></p>
-    <p><span class="jp">お土産</span><span class="kana">おみやげ</span><span class="zh">伴手禮</span></p>
-    <p><span class="jp">英語</span><span class="kana">えいご</span><span class="zh">英文</span></p>
-    <p><span class="jp">日本語</span><span class="kana">にほんご</span><span class="zh">日文</span></p>
-    <p><span class="jp">〜語</span><span class="kana">〜ご</span><span class="zh">某種語言。何語讀なにご</span></p>
-    <p><span class="jp">何</span><span class="kana">なん／なに</span><span class="zh">什麼。何の讀なん</span></p>
+    <p><span class="jp">これ／それ／あれ</span><button class="speak" type="button" data-say="これ、それ、あれ" aria-label="播放"></button><span class="zh">這、那、那邊那個。單獨用</span></p>
+    <p><span class="jp">この／その／あの</span><button class="speak" type="button" data-say="この、その、あの" aria-label="播放"></button><span class="zh">後面要加名詞</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">ほん</span><span class="yomi-rb">本</span></span></span><button class="speak" type="button" data-say="本" aria-label="播放"></button><span class="zh">書</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">じしょ</span><span class="yomi-rb">辞書</span></span></span><button class="speak" type="button" data-say="辞書" aria-label="播放"></button><span class="zh">詞典</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">ざっし</span><span class="yomi-rb">雑誌</span></span></span><button class="speak" type="button" data-say="雑誌" aria-label="播放"></button><span class="zh">雜誌</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">しんぶん</span><span class="yomi-rb">新聞</span></span></span><button class="speak" type="button" data-say="新聞" aria-label="播放"></button><span class="zh">報紙</span></p>
+    <p><span class="jp">ノート</span><button class="speak" type="button" data-say="ノート" aria-label="播放"></button><span class="zh">筆記本</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">てちょう</span><span class="yomi-rb">手帳</span></span></span><button class="speak" type="button" data-say="手帳" aria-label="播放"></button><span class="zh">手冊</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">めいし</span><span class="yomi-rb">名刺</span></span></span><button class="speak" type="button" data-say="名刺" aria-label="播放"></button><span class="zh">名片</span></p>
+    <p><span class="jp">カード</span><button class="speak" type="button" data-say="カード" aria-label="播放"></button><span class="zh">卡</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">えんぴつ</span><span class="yomi-rb">鉛筆</span></span></span><button class="speak" type="button" data-say="鉛筆" aria-label="播放"></button><span class="zh">鉛筆</span></p>
+    <p><span class="jp">ボールペン</span><button class="speak" type="button" data-say="ボールペン" aria-label="播放"></button><span class="zh">原子筆</span></p>
+    <p><span class="jp">シャープペンシル</span><button class="speak" type="button" data-say="シャープペンシル" aria-label="播放"></button><span class="zh">鉛芯筆</span></p>
+    <p><span class="jp">かぎ</span><button class="speak" type="button" data-say="かぎ" aria-label="播放"></button><span class="zh">鑰匙</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">とけい</span><span class="yomi-rb">時計</span></span></span><button class="speak" type="button" data-say="時計" aria-label="播放"></button><span class="zh">鐘、錶</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">かさ</span><span class="yomi-rb">傘</span></span></span><button class="speak" type="button" data-say="傘" aria-label="播放"></button><span class="zh">傘</span></p>
+    <p><span class="jp">かばん</span><button class="speak" type="button" data-say="かばん" aria-label="播放"></button><span class="zh">袋子</span></p>
+    <p><span class="jp">テレビ／ラジオ／カメラ</span><button class="speak" type="button" data-say="テレビ、ラジオ、カメラ" aria-label="播放"></button><span class="zh">電視、收音機、相機</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">くるま</span><span class="yomi-rb">車</span></span></span><button class="speak" type="button" data-say="車" aria-label="播放"></button><span class="zh">車</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">つくえ</span><span class="yomi-rb">机</span></span></span><button class="speak" type="button" data-say="机" aria-label="播放"></button><span class="zh">桌子</span></p>
+    <p><span class="jp">いす</span><button class="speak" type="button" data-say="いす" aria-label="播放"></button><span class="zh">椅子</span></p>
+    <p><span class="jp">チョコレート／コーヒー</span><button class="speak" type="button" data-say="チョコレート、コーヒー" aria-label="播放"></button><span class="zh">朱古力、咖啡</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">おみやげ</span><span class="yomi-rb">お土産</span></span></span><button class="speak" type="button" data-say="お土産" aria-label="播放"></button><span class="zh">伴手禮</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">えいご</span><span class="yomi-rb">英語</span></span></span><button class="speak" type="button" data-say="英語" aria-label="播放"></button><span class="zh">英文</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">にほんご</span><span class="yomi-rb">日本語</span></span></span><button class="speak" type="button" data-say="日本語" aria-label="播放"></button><span class="zh">日文</span></p>
+    <p><span class="jp">〜<span class="yomi"><span class="yomi-rt">ご</span><span class="yomi-rb">語</span></span></span><button class="speak" type="button" data-say="〜語" aria-label="播放"></button><span class="zh">某種語言。何語讀なにご</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">なに</span><span class="yomi-rb">何</span></span></span><button class="speak" type="button" data-say="何" aria-label="播放"></button><span class="zh">什麼。何の讀なん</span></p>
   </div>
 </section>
 
 <section id="l3">
-  <h2>第3課　ここ、そこ、あそこ</h2>
+  <h2>第3<span class="yomi"><span class="yomi-rt">か</span><span class="yomi-rb">課</span></span>　ここ、そこ、あそこ</h2>
   <div class="note">這課學地方、方向、樓層、價錢，以及買東西時的兩句話。</div>
 
   <article class="block">
-    <h3>文型1　ここは食堂です</h3>
+    <h3><span class="yomi"><span class="yomi-rt">ぶんけい</span><span class="yomi-rb">文型</span></span>1　ここは<span class="yomi"><span class="yomi-rt">しょくどう</span><span class="yomi-rb">食堂</span></span>です</h3>
     <p><span class="tag">學什麼</span>　指地方。</p>
     <p><span class="tag">怎麼用</span>　近：ここ。對方那裡：そこ。遠：あそこ。問：どこ。客氣或指方向：こちら、そちら、あちら、どちら。地方不用これ。</p>
     <p><span class="tag">為什麼</span>　これ指東西，ここ指地方。問「洗手間在哪」問的是地方。</p>
     <ul>
-      <li><span class="jp">ここは食堂です。</span></li>
+      <li><span class="jp">ここは<span class="yomi"><span class="yomi-rt">しょくどう</span><span class="yomi-rb">食堂</span></span>です。</span></li>
       <li><span class="jp">そこはトイレです。</span></li>
-      <li><span class="jp">あそこは会議室です。</span></li>
-      <li><span class="jp">こちらは教室です。</span></li>
+      <li><span class="jp">あそこは<span class="yomi"><span class="yomi-rt">かいぎしつ</span><span class="yomi-rb">会議室</span></span>です。</span></li>
+      <li><span class="jp">こちらは<span class="yomi"><span class="yomi-rt">きょうしつ</span><span class="yomi-rb">教室</span></span>です。</span></li>
       <li><span class="jp">トイレはどこですか。……あそこです。</span>　客氣可以問どちら，回答あちら。</li>
     </ul>
   </article>
@@ -276,13 +287,13 @@
     <h3>文型2　人、地方在幾樓</h3>
     <p><span class="tag">怎麼用</span>　地方、人、東西的位置用「は＋樓層／方向＋です」。問國家、公司、大學，用どちら或どこ，回答直接說名字。</p>
     <ul>
-      <li><span class="jp">ロビーはG階です。</span></li>
-      <li><span class="jp">胡先生は3階です。</span>　三樓讀さんがい。</li>
-      <li><span class="jp">お手洗いはあそこです。</span></li>
-      <li><span class="jp">自動販売機はどこですか。……2階です。</span>　二樓讀にかい。</li>
-      <li><span class="jp">お国はどちらですか。……アメリカです。</span></li>
-      <li><span class="jp">大学はどちらですか。……マカオ大学です。</span></li>
-      <li><span class="jp">会社はどちらですか。……IMCです。</span></li>
+      <li><span class="jp">ロビーは<span class="yomi"><span class="yomi-rt">ジーかい</span><span class="yomi-rb">G階</span></span>です。</span></li>
+      <li><span class="jp"><span class="yomi"><span class="yomi-rt">こせんせい</span><span class="yomi-rb">胡先生</span></span>は<span class="yomi"><span class="yomi-rt">さんがい</span><span class="yomi-rb">3階</span></span>です。</span>　三樓讀さんがい。</li>
+      <li><span class="jp"><span class="yomi"><span class="yomi-rt">おてあらい</span><span class="yomi-rb">お手洗い</span></span>はあそこです。</span></li>
+      <li><span class="jp"><span class="yomi"><span class="yomi-rt">じどうはんばいき</span><span class="yomi-rb">自動販売機</span></span>はどこですか。……<span class="yomi"><span class="yomi-rt">にかい</span><span class="yomi-rb">2階</span></span>です。</span>　二樓讀にかい。</li>
+      <li><span class="jp"><span class="yomi"><span class="yomi-rt">おくに</span><span class="yomi-rb">お国</span></span>はどちらですか。……アメリカです。</span></li>
+      <li><span class="jp"><span class="yomi"><span class="yomi-rt">だいがく</span><span class="yomi-rb">大学</span></span>はどちらですか。……マカオ<span class="yomi"><span class="yomi-rt">だいがく</span><span class="yomi-rb">大学</span></span>です。</span></li>
+      <li><span class="jp"><span class="yomi"><span class="yomi-rt">かいしゃ</span><span class="yomi-rb">会社</span></span>はどちらですか。……IMCです。</span></li>
     </ul>
   </article>
 
@@ -290,8 +301,8 @@
     <h3>樓層和錢</h3>
     <p>1階いっかい、6階ろっかい、8階はっかい、10階じゅっかい。3階さんがい。問法何階なんがい。百：300さんびゃく、600ろっぴゃく、800はっぴゃく。千：3000さんぜん、8000はっせん。問價錢いくら，回答加円。小數和分數講義標了不考。</p>
     <ul>
-      <li><span class="jp">これはいくらですか。……300円です。</span></li>
-      <li><span class="jp">これはどこのワインですか。……日本のです。</span>　產地用どこの，回答用の。</li>
+      <li><span class="jp">これはいくらですか。……<span class="yomi"><span class="yomi-rt">さんびゃくえん</span><span class="yomi-rb">300円</span></span>です。</span></li>
+      <li><span class="jp">これはどこのワインですか。……<span class="yomi"><span class="yomi-rt">にほん</span><span class="yomi-rb">日本</span></span>のです。</span>　產地用どこの，回答用の。</li>
     </ul>
   </article>
 
@@ -299,175 +310,175 @@
     <h3>買東西的兩句</h3>
     <p><span class="tag">怎麼用</span>　請對方拿出來看：〜を見せてください。決定要這個：〜をください。這兩句按課文背。店員先說いらっしゃいませ。</p>
     <ul>
-      <li><span class="jp">ワイン売り場はどこですか。……地下1階です。</span>　地下一樓讀ちかいっかい。</li>
-      <li><span class="jp">そのワインを見せてください。</span></li>
+      <li><span class="jp">ワイン<span class="yomi"><span class="yomi-rt">うりば</span><span class="yomi-rb">売り場</span></span>はどこですか。……<span class="yomi"><span class="yomi-rt">ちかいっかい</span><span class="yomi-rb">地下1階</span></span>です。</span>　地下一樓讀ちかいっかい。</li>
+      <li><span class="jp">そのワインを<span class="yomi"><span class="yomi-rt">みせてください</span><span class="yomi-rb">見せてください</span></span>。</span></li>
       <li><span class="jp">じゃ、これをください。</span></li>
-      <li><span class="jp">2500円です。</span>　にせんごひゃくえん。</li>
+      <li><span class="jp"><span class="yomi"><span class="yomi-rt">にせんごひゃくえん</span><span class="yomi-rb">2500円</span></span>です。</span>　にせんごひゃくえん。</li>
     </ul>
   </article>
 
   <h3>第3課生字</h3>
   <div class="lex">
-    <p><span class="jp">ここ／そこ／あそこ／どこ</span><span class="zh">這裡、那裡、那裡、哪裡</span></p>
-    <p><span class="jp">こちら／そちら／あちら／どちら</span><span class="zh">這邊、那邊。更客氣，也指方向</span></p>
-    <p><span class="jp">教室</span><span class="kana">きょうしつ</span><span class="zh">教室</span></p>
-    <p><span class="jp">食堂</span><span class="kana">しょくどう</span><span class="zh">食堂</span></p>
-    <p><span class="jp">事務所</span><span class="kana">じむしょ</span><span class="zh">辦公室</span></p>
-    <p><span class="jp">会議室</span><span class="kana">かいぎしつ</span><span class="zh">會議室</span></p>
-    <p><span class="jp">受付</span><span class="kana">うけつけ</span><span class="zh">接待處</span></p>
-    <p><span class="jp">ロビー</span><span class="zh">大堂</span></p>
-    <p><span class="jp">部屋</span><span class="kana">へや</span><span class="zh">房間</span></p>
-    <p><span class="jp">トイレ</span><span class="zh">洗手間。也可以お手洗い</span></p>
-    <p><span class="jp">階段</span><span class="kana">かいだん</span><span class="zh">樓梯</span></p>
-    <p><span class="jp">エレベーター</span><span class="zh">電梯</span></p>
-    <p><span class="jp">エスカレーター</span><span class="zh">扶手電梯</span></p>
-    <p><span class="jp">自動販売機</span><span class="kana">じどうはんばいき</span><span class="zh">自動售賣機</span></p>
-    <p><span class="jp">電話</span><span class="kana">でんわ</span><span class="zh">電話</span></p>
-    <p><span class="jp">国</span><span class="kana">くに</span><span class="zh">國家。問別人：お国</span></p>
-    <p><span class="jp">会社</span><span class="kana">かいしゃ</span><span class="zh">公司</span></p>
-    <p><span class="jp">うち</span><span class="zh">家</span></p>
-    <p><span class="jp">靴</span><span class="kana">くつ</span><span class="zh">鞋</span></p>
-    <p><span class="jp">ネクタイ</span><span class="zh">領帶</span></p>
-    <p><span class="jp">ワイン</span><span class="zh">葡萄酒</span></p>
-    <p><span class="jp">売り場</span><span class="kana">うりば</span><span class="zh">售賣區</span></p>
-    <p><span class="jp">地下</span><span class="kana">ちか</span><span class="zh">地下</span></p>
-    <p><span class="jp">階</span><span class="kana">かい／がい</span><span class="zh">樓。何階なんがい</span></p>
-    <p><span class="jp">円</span><span class="kana">えん</span><span class="zh">日圓</span></p>
-    <p><span class="jp">いくら</span><span class="zh">多少錢</span></p>
-    <p><span class="jp">百／千／万</span><span class="zh">ひゃく、せん、まん</span></p>
+    <p><span class="jp">ここ／そこ／あそこ／どこ</span><button class="speak" type="button" data-say="ここ、そこ、あそこ、どこ" aria-label="播放"></button><span class="zh">這裡、那裡、那裡、哪裡</span></p>
+    <p><span class="jp">こちら／そちら／あちら／どちら</span><button class="speak" type="button" data-say="こちら、そちら、あちら、どちら" aria-label="播放"></button><span class="zh">這邊、那邊。更客氣，也指方向</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">きょうしつ</span><span class="yomi-rb">教室</span></span></span><button class="speak" type="button" data-say="教室" aria-label="播放"></button><span class="zh">教室</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">しょくどう</span><span class="yomi-rb">食堂</span></span></span><button class="speak" type="button" data-say="食堂" aria-label="播放"></button><span class="zh">食堂</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">じむしょ</span><span class="yomi-rb">事務所</span></span></span><button class="speak" type="button" data-say="事務所" aria-label="播放"></button><span class="zh">辦公室</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">かいぎしつ</span><span class="yomi-rb">会議室</span></span></span><button class="speak" type="button" data-say="会議室" aria-label="播放"></button><span class="zh">會議室</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">うけつけ</span><span class="yomi-rb">受付</span></span></span><button class="speak" type="button" data-say="受付" aria-label="播放"></button><span class="zh">接待處</span></p>
+    <p><span class="jp">ロビー</span><button class="speak" type="button" data-say="ロビー" aria-label="播放"></button><span class="zh">大堂</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">へや</span><span class="yomi-rb">部屋</span></span></span><button class="speak" type="button" data-say="部屋" aria-label="播放"></button><span class="zh">房間</span></p>
+    <p><span class="jp">トイレ</span><button class="speak" type="button" data-say="トイレ" aria-label="播放"></button><span class="zh">洗手間。也可以お手洗い</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">かいだん</span><span class="yomi-rb">階段</span></span></span><button class="speak" type="button" data-say="階段" aria-label="播放"></button><span class="zh">樓梯</span></p>
+    <p><span class="jp">エレベーター</span><button class="speak" type="button" data-say="エレベーター" aria-label="播放"></button><span class="zh">電梯</span></p>
+    <p><span class="jp">エスカレーター</span><button class="speak" type="button" data-say="エスカレーター" aria-label="播放"></button><span class="zh">扶手電梯</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">じどうはんばいき</span><span class="yomi-rb">自動販売機</span></span></span><button class="speak" type="button" data-say="自動販売機" aria-label="播放"></button><span class="zh">自動售賣機</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">でんわ</span><span class="yomi-rb">電話</span></span></span><button class="speak" type="button" data-say="電話" aria-label="播放"></button><span class="zh">電話</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">くに</span><span class="yomi-rb">国</span></span></span><button class="speak" type="button" data-say="国" aria-label="播放"></button><span class="zh">國家。問別人：お国</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">かいしゃ</span><span class="yomi-rb">会社</span></span></span><button class="speak" type="button" data-say="会社" aria-label="播放"></button><span class="zh">公司</span></p>
+    <p><span class="jp">うち</span><button class="speak" type="button" data-say="うち" aria-label="播放"></button><span class="zh">家</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">くつ</span><span class="yomi-rb">靴</span></span></span><button class="speak" type="button" data-say="靴" aria-label="播放"></button><span class="zh">鞋</span></p>
+    <p><span class="jp">ネクタイ</span><button class="speak" type="button" data-say="ネクタイ" aria-label="播放"></button><span class="zh">領帶</span></p>
+    <p><span class="jp">ワイン</span><button class="speak" type="button" data-say="ワイン" aria-label="播放"></button><span class="zh">葡萄酒</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">うりば</span><span class="yomi-rb">売り場</span></span></span><button class="speak" type="button" data-say="売り場" aria-label="播放"></button><span class="zh">售賣區</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">ちか</span><span class="yomi-rb">地下</span></span></span><button class="speak" type="button" data-say="地下" aria-label="播放"></button><span class="zh">地下</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">かい</span><span class="yomi-rb">階</span></span></span><button class="speak" type="button" data-say="階" aria-label="播放"></button><span class="zh">樓。何階なんがい</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">えん</span><span class="yomi-rb">円</span></span></span><button class="speak" type="button" data-say="円" aria-label="播放"></button><span class="zh">日圓</span></p>
+    <p><span class="jp">いくら</span><button class="speak" type="button" data-say="いくら" aria-label="播放"></button><span class="zh">多少錢</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">ひゃく</span><span class="yomi-rb">百</span></span>／<span class="yomi"><span class="yomi-rt">せん</span><span class="yomi-rb">千</span></span>／<span class="yomi"><span class="yomi-rt">まん</span><span class="yomi-rb">万</span></span></span><button class="speak" type="button" data-say="百、千、万" aria-label="播放"></button><span class="zh">ひゃく、せん、まん</span></p>
   </div>
 </section>
 
 <section id="l4">
-  <h2>第4課　時間和ます</h2>
+  <h2>第4<span class="yomi"><span class="yomi-rt">か</span><span class="yomi-rb">課</span></span>　<span class="yomi"><span class="yomi-rt">じかん</span><span class="yomi-rb">時間</span></span>和ます</h2>
   <div class="note">這課開始有動詞。先看時間詞，再決定ます、ません、ました、ませんでした。幾點後面加に。</div>
 
   <article class="block">
-    <h3>文型1　今4時5分です</h3>
+    <h3><span class="yomi"><span class="yomi-rt">ぶんけい</span><span class="yomi-rb">文型</span></span>1　<span class="yomi"><span class="yomi-rt">いまよじごふん</span><span class="yomi-rb">今4時5分</span></span>です</h3>
     <p><span class="tag">學什麼</span>　說現在幾點、星期幾、營業時間。</p>
     <p><span class="tag">怎麼用</span>　問幾點：今何時ですか。回答：今4時5分です。問星期：何曜日ですか。從幾點到幾點：何時から何時までですか。上午ごぜん，下午ごご。半點用半，讀はん。0點的0讀れい。</p>
     <p><span class="tag">會變的讀音</span>　4時よじ、7時しちじ、9時くじ。1分いっぷん、6分ろっぷん、8分はっぷん、10分じゅっぷん（也可以じっぷん）。3分さんぷん。</p>
     <ul>
-      <li><span class="jp">今何時ですか。……2時10分です。</span></li>
-      <li><span class="jp">休みは何曜日ですか。……土曜日と日曜日です。</span></li>
-      <li><span class="jp">銀行は何時から何時までですか。……9時から3時までです。</span></li>
-      <li><span class="jp">きょうは何曜日ですか。……火曜日です。</span></li>
+      <li><span class="jp"><span class="yomi"><span class="yomi-rt">いま</span><span class="yomi-rb">今</span></span><span class="yomi"><span class="yomi-rt">なんじ</span><span class="yomi-rb">何時</span></span>ですか。……<span class="yomi"><span class="yomi-rt">にじじゅっぷん</span><span class="yomi-rb">2時10分</span></span>です。</span></li>
+      <li><span class="jp"><span class="yomi"><span class="yomi-rt">やすみ</span><span class="yomi-rb">休み</span></span>は<span class="yomi"><span class="yomi-rt">なんようび</span><span class="yomi-rb">何曜日</span></span>ですか。……<span class="yomi"><span class="yomi-rt">どようび</span><span class="yomi-rb">土曜日</span></span>と<span class="yomi"><span class="yomi-rt">にちようび</span><span class="yomi-rb">日曜日</span></span>です。</span></li>
+      <li><span class="jp"><span class="yomi"><span class="yomi-rt">ぎんこうは</span><span class="yomi-rb">銀行は</span></span><span class="yomi"><span class="yomi-rt">なんじ</span><span class="yomi-rb">何時</span></span>から<span class="yomi"><span class="yomi-rt">なんじ</span><span class="yomi-rb">何時</span></span>までですか。……<span class="yomi"><span class="yomi-rt">くじ</span><span class="yomi-rb">9時</span></span>から<span class="yomi"><span class="yomi-rt">さんじ</span><span class="yomi-rb">3時</span></span>までです。</span></li>
+      <li><span class="jp">きょうは<span class="yomi"><span class="yomi-rt">なんようび</span><span class="yomi-rb">何曜日</span></span>ですか。……<span class="yomi"><span class="yomi-rt">かようび</span><span class="yomi-rb">火曜日</span></span>です。</span></li>
     </ul>
   </article>
 
   <article class="block">
-    <h3>文型2　時間に動詞</h3>
+    <h3><span class="yomi"><span class="yomi-rt">ぶんけい</span><span class="yomi-rb">文型</span></span>2　<span class="yomi"><span class="yomi-rt">じかん</span><span class="yomi-rb">時間</span></span>に<span class="yomi"><span class="yomi-rt">どうし</span><span class="yomi-rb">動詞</span></span></h3>
     <p><span class="tag">學什麼</span>　在某個時間做某事。</p>
     <p><span class="tag">怎麼用</span>　幾點、星期幾後面加に，再加動詞。從到：〜から〜まで動詞。きょう、あした、きのう、今、いつ、来週、来月、来年後面不加に。毎朝、毎晩、毎日放在前面，幾點仍然加に：毎朝7時に起きます。</p>
     <p><span class="tag">為什麼</span>　に標的是一個時間點。今天、明天這種詞本身已經是時間，再加に就多了。</p>
     <ul>
-      <li><span class="jp">6時に起きます。</span></li>
-      <li><span class="jp">3時に勉強します。</span></li>
-      <li><span class="jp">毎朝何時に起きますか。……7時に起きます。</span></li>
-      <li><span class="jp">わたしは9時から5時まで働きます。</span></li>
-      <li><span class="jp">毎晩何時から何時まで勉強しますか。……7時半から9時半まで勉強します。</span></li>
+      <li><span class="jp"><span class="yomi"><span class="yomi-rt">ろくじ</span><span class="yomi-rb">6時</span></span>に<span class="yomi"><span class="yomi-rt">おきます</span><span class="yomi-rb">起きます</span></span>。</span></li>
+      <li><span class="jp"><span class="yomi"><span class="yomi-rt">さんじ</span><span class="yomi-rb">3時</span></span>に<span class="yomi"><span class="yomi-rt">べんきょうします</span><span class="yomi-rb">勉強します</span></span>。</span></li>
+      <li><span class="jp"><span class="yomi"><span class="yomi-rt">まいあさ</span><span class="yomi-rb">毎朝</span></span><span class="yomi"><span class="yomi-rt">なんじ</span><span class="yomi-rb">何時</span></span>に<span class="yomi"><span class="yomi-rt">おきます</span><span class="yomi-rb">起きます</span></span>か。……<span class="yomi"><span class="yomi-rt">しちじ</span><span class="yomi-rb">7時</span></span>に<span class="yomi"><span class="yomi-rt">おきます</span><span class="yomi-rb">起きます</span></span>。</span></li>
+      <li><span class="jp">わたしは<span class="yomi"><span class="yomi-rt">くじ</span><span class="yomi-rb">9時</span></span>から<span class="yomi"><span class="yomi-rt">ごじ</span><span class="yomi-rb">5時</span></span>まで<span class="yomi"><span class="yomi-rt">はたらきます</span><span class="yomi-rb">働きます</span></span>。</span></li>
+      <li><span class="jp"><span class="yomi"><span class="yomi-rt">まいばん</span><span class="yomi-rb">毎晩</span></span><span class="yomi"><span class="yomi-rt">なんじ</span><span class="yomi-rb">何時</span></span>から<span class="yomi"><span class="yomi-rt">なんじ</span><span class="yomi-rb">何時</span></span>まで<span class="yomi"><span class="yomi-rt">べんきょうします</span><span class="yomi-rb">勉強します</span></span>か。……<span class="yomi"><span class="yomi-rt">しちじはん</span><span class="yomi-rb">7時半</span></span>から<span class="yomi"><span class="yomi-rt">くじはん</span><span class="yomi-rb">9時半</span></span>まで<span class="yomi"><span class="yomi-rt">べんきょうします</span><span class="yomi-rb">勉強します</span></span>。</span></li>
     </ul>
   </article>
 
   <article class="block">
-    <h3>文型3　四種ます</h3>
+    <h3><span class="yomi"><span class="yomi-rt">ぶんけい</span><span class="yomi-rb">文型</span></span>3　<span class="yomi"><span class="yomi-rt">よんしゅ</span><span class="yomi-rb">四種</span></span>ます</h3>
     <p><span class="tag">學什麼</span>　現在、將來、過去、否定。</p>
     <p><span class="tag">怎麼用</span>　每天做、現在做、明天做，都用ます。否定用ません。昨天、已經過去，用ました。過去的否定用ませんでした。先找時間詞。</p>
     <p><span class="tag">為什麼</span>　明天不是過去，所以あした休みます，不寫ました。昨天沒做，要用ませんでした，不能只寫ません。</p>
     <ul>
-      <li><span class="jp">わたしは毎朝6時に起きます。</span>　習慣，ます。</li>
-      <li><span class="jp">わたしは明日休みます。</span>　將來，仍然ます。</li>
-      <li><span class="jp">わたしは昨日23時に寝ました。</span>　過去，ました。</li>
-      <li><span class="jp">わたしは昨日勉強しませんでした。</span>　過去否定。</li>
+      <li><span class="jp">わたしは<span class="yomi"><span class="yomi-rt">まいあさ</span><span class="yomi-rb">毎朝</span></span><span class="yomi"><span class="yomi-rt">ろくじ</span><span class="yomi-rb">6時</span></span>に<span class="yomi"><span class="yomi-rt">おきます</span><span class="yomi-rb">起きます</span></span>。</span>　習慣，ます。</li>
+      <li><span class="jp">わたしは<span class="yomi"><span class="yomi-rt">あした</span><span class="yomi-rb">明日</span></span><span class="yomi"><span class="yomi-rt">やすみます</span><span class="yomi-rb">休みます</span></span>。</span>　將來，仍然ます。</li>
+      <li><span class="jp">わたしは<span class="yomi"><span class="yomi-rt">きのう</span><span class="yomi-rb">昨日</span></span><span class="yomi"><span class="yomi-rt">にじゅうさんじ</span><span class="yomi-rb">23時</span></span>に<span class="yomi"><span class="yomi-rt">ねました</span><span class="yomi-rb">寝ました</span></span>。</span>　過去，ました。</li>
+      <li><span class="jp">わたしは<span class="yomi"><span class="yomi-rt">きのう</span><span class="yomi-rb">昨日</span></span><span class="yomi"><span class="yomi-rt">べんきょうしませんでした</span><span class="yomi-rb">勉強しませんでした</span></span>。</span>　過去否定。</li>
     </ul>
     <p>ます形要會變：起きます／起きません／起きました／起きませんでした。同樣：寝ます、働きます、休みます、勉強します、終わります。</p>
     <p>名詞句和動詞句不同。圖書館星期一休息，可以說休みです，也可以說休みます。前者是名詞句，後者是動詞句。</p>
     <ul>
-      <li><span class="jp">図書館は月曜日と火曜日休みです。</span></li>
-      <li><span class="jp">図書館は月曜日と火曜日休みます。</span></li>
+      <li><span class="jp"><span class="yomi"><span class="yomi-rt">としょかん</span><span class="yomi-rb">図書館</span></span>は<span class="yomi"><span class="yomi-rt">げつようび</span><span class="yomi-rb">月曜日</span></span>と<span class="yomi"><span class="yomi-rt">かようび</span><span class="yomi-rb">火曜日</span></span><span class="yomi"><span class="yomi-rt">やすみ</span><span class="yomi-rb">休み</span></span>です。</span></li>
+      <li><span class="jp"><span class="yomi"><span class="yomi-rt">としょかん</span><span class="yomi-rb">図書館</span></span>は<span class="yomi"><span class="yomi-rt">げつようび</span><span class="yomi-rb">月曜日</span></span>と<span class="yomi"><span class="yomi-rt">かようび</span><span class="yomi-rb">火曜日</span></span><span class="yomi"><span class="yomi-rt">やすみます</span><span class="yomi-rb">休みます</span></span>。</span></li>
     </ul>
   </article>
 
   <h3>第4課生字</h3>
   <div class="lex">
-    <p><span class="jp">起きます</span><span class="kana">おきます</span><span class="zh">起床</span></p>
-    <p><span class="jp">寝ます</span><span class="kana">ねます</span><span class="zh">睡覺</span></p>
-    <p><span class="jp">働きます</span><span class="kana">はたらきます</span><span class="zh">工作</span></p>
-    <p><span class="jp">休みます</span><span class="kana">やすみます</span><span class="zh">休息、放假</span></p>
-    <p><span class="jp">勉強します</span><span class="kana">べんきょうします</span><span class="zh">學習</span></p>
-    <p><span class="jp">終わります</span><span class="kana">おわります</span><span class="zh">結束</span></p>
-    <p><span class="jp">デパート</span><span class="zh">百貨公司</span></p>
-    <p><span class="jp">銀行</span><span class="kana">ぎんこう</span><span class="zh">銀行</span></p>
-    <p><span class="jp">郵便局</span><span class="kana">ゆうびんきょく</span><span class="zh">郵局</span></p>
-    <p><span class="jp">図書館</span><span class="kana">としょかん</span><span class="zh">圖書館</span></p>
-    <p><span class="jp">美術館</span><span class="kana">びじゅつかん</span><span class="zh">美術館</span></p>
-    <p><span class="jp">今</span><span class="kana">いま</span><span class="zh">現在</span></p>
-    <p><span class="jp">時</span><span class="kana">じ</span><span class="zh">點。何時なんじ</span></p>
-    <p><span class="jp">分</span><span class="kana">ふん／ぷん</span><span class="zh">分。何分なんぷん</span></p>
-    <p><span class="jp">半</span><span class="kana">はん</span><span class="zh">半</span></p>
-    <p><span class="jp">午前／午後</span><span class="zh">ごぜん、ごご</span></p>
-    <p><span class="jp">朝／昼／晩</span><span class="zh">あさ、ひる、ばん。晚上也可以よる</span></p>
-    <p><span class="jp">おととい</span><span class="zh">前天</span></p>
-    <p><span class="jp">きのう／きょう／あした／あさって</span><span class="zh">昨天、今天、明天、後天</span></p>
-    <p><span class="jp">けさ</span><span class="zh">今天早上</span></p>
-    <p><span class="jp">今晩</span><span class="kana">こんばん</span><span class="zh">今晚</span></p>
-    <p><span class="jp">休み</span><span class="kana">やすみ</span><span class="zh">假期</span></p>
-    <p><span class="jp">昼休み</span><span class="kana">ひるやすみ</span><span class="zh">午休</span></p>
-    <p><span class="jp">試験</span><span class="kana">しけん</span><span class="zh">考試</span></p>
-    <p><span class="jp">会議</span><span class="kana">かいぎ</span><span class="zh">會議</span></p>
-    <p><span class="jp">映画</span><span class="kana">えいが</span><span class="zh">電影</span></p>
-    <p><span class="jp">毎朝／毎晩／毎日</span><span class="zh">まいあさ、まいばん、まいにち</span></p>
-    <p><span class="jp">月曜日</span><span class="kana">げつようび</span><span class="zh">星期一</span></p>
-    <p><span class="jp">火曜日</span><span class="kana">かようび</span><span class="zh">星期二</span></p>
-    <p><span class="jp">水曜日</span><span class="kana">すいようび</span><span class="zh">星期三</span></p>
-    <p><span class="jp">木曜日</span><span class="kana">もくようび</span><span class="zh">星期四</span></p>
-    <p><span class="jp">金曜日</span><span class="kana">きんようび</span><span class="zh">星期五</span></p>
-    <p><span class="jp">土曜日</span><span class="kana">どようび</span><span class="zh">星期六</span></p>
-    <p><span class="jp">日曜日</span><span class="kana">にちようび</span><span class="zh">星期日</span></p>
-    <p><span class="jp">何曜日</span><span class="kana">なんようび</span><span class="zh">星期幾</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">おきます</span><span class="yomi-rb">起きます</span></span></span><button class="speak" type="button" data-say="起きます" aria-label="播放"></button><span class="zh">起床</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">ねます</span><span class="yomi-rb">寝ます</span></span></span><button class="speak" type="button" data-say="寝ます" aria-label="播放"></button><span class="zh">睡覺</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">はたらきます</span><span class="yomi-rb">働きます</span></span></span><button class="speak" type="button" data-say="働きます" aria-label="播放"></button><span class="zh">工作</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">やすみます</span><span class="yomi-rb">休みます</span></span></span><button class="speak" type="button" data-say="休みます" aria-label="播放"></button><span class="zh">休息、放假</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">べんきょうします</span><span class="yomi-rb">勉強します</span></span></span><button class="speak" type="button" data-say="勉強します" aria-label="播放"></button><span class="zh">學習</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">おわります</span><span class="yomi-rb">終わります</span></span></span><button class="speak" type="button" data-say="終わります" aria-label="播放"></button><span class="zh">結束</span></p>
+    <p><span class="jp">デパート</span><button class="speak" type="button" data-say="デパート" aria-label="播放"></button><span class="zh">百貨公司</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">ぎんこう</span><span class="yomi-rb">銀行</span></span></span><button class="speak" type="button" data-say="銀行" aria-label="播放"></button><span class="zh">銀行</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">ゆうびんきょく</span><span class="yomi-rb">郵便局</span></span></span><button class="speak" type="button" data-say="郵便局" aria-label="播放"></button><span class="zh">郵局</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">としょかん</span><span class="yomi-rb">図書館</span></span></span><button class="speak" type="button" data-say="図書館" aria-label="播放"></button><span class="zh">圖書館</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">びじゅつかん</span><span class="yomi-rb">美術館</span></span></span><button class="speak" type="button" data-say="美術館" aria-label="播放"></button><span class="zh">美術館</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">いま</span><span class="yomi-rb">今</span></span></span><button class="speak" type="button" data-say="今" aria-label="播放"></button><span class="zh">現在</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">じ</span><span class="yomi-rb">時</span></span></span><button class="speak" type="button" data-say="時" aria-label="播放"></button><span class="zh">點。何時なんじ</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">ふん</span><span class="yomi-rb">分</span></span></span><button class="speak" type="button" data-say="分" aria-label="播放"></button><span class="zh">分。何分なんぷん</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">はん</span><span class="yomi-rb">半</span></span></span><button class="speak" type="button" data-say="半" aria-label="播放"></button><span class="zh">半</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">ごぜん</span><span class="yomi-rb">午前</span></span>／<span class="yomi"><span class="yomi-rt">ごご</span><span class="yomi-rb">午後</span></span></span><button class="speak" type="button" data-say="午前、午後" aria-label="播放"></button><span class="zh">ごぜん、ごご</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">あさ</span><span class="yomi-rb">朝</span></span>／<span class="yomi"><span class="yomi-rt">ひる</span><span class="yomi-rb">昼</span></span>／<span class="yomi"><span class="yomi-rt">ばん</span><span class="yomi-rb">晩</span></span></span><button class="speak" type="button" data-say="朝、昼、晩" aria-label="播放"></button><span class="zh">あさ、ひる、ばん。晚上也可以よる</span></p>
+    <p><span class="jp">おととい</span><button class="speak" type="button" data-say="おととい" aria-label="播放"></button><span class="zh">前天</span></p>
+    <p><span class="jp">きのう／きょう／あした／あさって</span><button class="speak" type="button" data-say="きのう、きょう、あした、あさって" aria-label="播放"></button><span class="zh">昨天、今天、明天、後天</span></p>
+    <p><span class="jp">けさ</span><button class="speak" type="button" data-say="けさ" aria-label="播放"></button><span class="zh">今天早上</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">こんばん</span><span class="yomi-rb">今晩</span></span></span><button class="speak" type="button" data-say="今晩" aria-label="播放"></button><span class="zh">今晚</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">やすみ</span><span class="yomi-rb">休み</span></span></span><button class="speak" type="button" data-say="休み" aria-label="播放"></button><span class="zh">假期</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">ひるやすみ</span><span class="yomi-rb">昼休み</span></span></span><button class="speak" type="button" data-say="昼休み" aria-label="播放"></button><span class="zh">午休</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">しけん</span><span class="yomi-rb">試験</span></span></span><button class="speak" type="button" data-say="試験" aria-label="播放"></button><span class="zh">考試</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">かいぎ</span><span class="yomi-rb">会議</span></span></span><button class="speak" type="button" data-say="会議" aria-label="播放"></button><span class="zh">會議</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">えいが</span><span class="yomi-rb">映画</span></span></span><button class="speak" type="button" data-say="映画" aria-label="播放"></button><span class="zh">電影</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">まいあさ</span><span class="yomi-rb">毎朝</span></span>／<span class="yomi"><span class="yomi-rt">まいばん</span><span class="yomi-rb">毎晩</span></span>／<span class="yomi"><span class="yomi-rt">まいにち</span><span class="yomi-rb">毎日</span></span></span><button class="speak" type="button" data-say="毎朝、毎晩、毎日" aria-label="播放"></button><span class="zh">まいあさ、まいばん、まいにち</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">げつようび</span><span class="yomi-rb">月曜日</span></span></span><button class="speak" type="button" data-say="月曜日" aria-label="播放"></button><span class="zh">星期一</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">かようび</span><span class="yomi-rb">火曜日</span></span></span><button class="speak" type="button" data-say="火曜日" aria-label="播放"></button><span class="zh">星期二</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">すいようび</span><span class="yomi-rb">水曜日</span></span></span><button class="speak" type="button" data-say="水曜日" aria-label="播放"></button><span class="zh">星期三</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">もくようび</span><span class="yomi-rb">木曜日</span></span></span><button class="speak" type="button" data-say="木曜日" aria-label="播放"></button><span class="zh">星期四</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">きんようび</span><span class="yomi-rb">金曜日</span></span></span><button class="speak" type="button" data-say="金曜日" aria-label="播放"></button><span class="zh">星期五</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">どようび</span><span class="yomi-rb">土曜日</span></span></span><button class="speak" type="button" data-say="土曜日" aria-label="播放"></button><span class="zh">星期六</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">にちようび</span><span class="yomi-rb">日曜日</span></span></span><button class="speak" type="button" data-say="日曜日" aria-label="播放"></button><span class="zh">星期日</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">なんようび</span><span class="yomi-rb">何曜日</span></span></span><button class="speak" type="button" data-say="何曜日" aria-label="播放"></button><span class="zh">星期幾</span></p>
   </div>
 </section>
 
 <section id="l5">
-  <h2>第5課　行きます、来ます、帰ります</h2>
+  <h2>第5<span class="yomi"><span class="yomi-rt">か</span><span class="yomi-rb">課</span></span>　<span class="yomi"><span class="yomi-rt">いきます</span><span class="yomi-rb">行きます</span></span>、<span class="yomi"><span class="yomi-rt">きます</span><span class="yomi-rb">来ます</span></span>、<span class="yomi"><span class="yomi-rt">かえります</span><span class="yomi-rb">帰ります</span></span></h2>
   <div class="note">這課只學三個移動動詞。地方用へ，交通工具用で，和誰用と。日期的特別讀音也在這一課。</div>
 
   <article class="block">
-    <h3>文型1　京都へ行きます</h3>
+    <h3><span class="yomi"><span class="yomi-rt">ぶんけい</span><span class="yomi-rb">文型</span></span>1　<span class="yomi"><span class="yomi-rt">きょうと</span><span class="yomi-rb">京都</span></span>へ<span class="yomi"><span class="yomi-rt">いきます</span><span class="yomi-rb">行きます</span></span></h3>
     <p><span class="tag">學什麼</span>　去、來、回去的目的地。</p>
     <p><span class="tag">怎麼用</span>　地方へ行きます／来ます／帰ります。へ寫へ，讀え。問去哪：どこへ。哪裡都不去：どこも，或どこへも，動詞用否定。</p>
     <p><span class="tag">為什麼</span>　へ標方向。全部否定必須配否定動詞，不能說どこも行きます。</p>
     <ul>
-      <li><span class="jp">わたしは京都へ行きます。</span></li>
-      <li><span class="jp">彼は来年マカオ大学へ来ます。</span></li>
-      <li><span class="jp">わたしはうちへ帰ります。</span></li>
-      <li><span class="jp">どこへ行きましたか。……京都へ行きました。</span></li>
-      <li><span class="jp">あしたどこへ行きますか。……どこも行きません。</span></li>
+      <li><span class="jp">わたしは<span class="yomi"><span class="yomi-rt">きょうと</span><span class="yomi-rb">京都</span></span>へ<span class="yomi"><span class="yomi-rt">いきます</span><span class="yomi-rb">行きます</span></span>。</span></li>
+      <li><span class="jp"><span class="yomi"><span class="yomi-rt">かれ</span><span class="yomi-rb">彼</span></span>は<span class="yomi"><span class="yomi-rt">らいねん</span><span class="yomi-rb">来年</span></span>マカオ<span class="yomi"><span class="yomi-rt">だいがく</span><span class="yomi-rb">大学</span></span>へ<span class="yomi"><span class="yomi-rt">きます</span><span class="yomi-rb">来ます</span></span>。</span></li>
+      <li><span class="jp">わたしはうちへ<span class="yomi"><span class="yomi-rt">かえります</span><span class="yomi-rb">帰ります</span></span>。</span></li>
+      <li><span class="jp">どこへ<span class="yomi"><span class="yomi-rt">いきました</span><span class="yomi-rb">行きました</span></span>か。……<span class="yomi"><span class="yomi-rt">きょうと</span><span class="yomi-rb">京都</span></span>へ<span class="yomi"><span class="yomi-rt">いきました</span><span class="yomi-rb">行きました</span></span>。</span></li>
+      <li><span class="jp">あしたどこへ<span class="yomi"><span class="yomi-rt">いきます</span><span class="yomi-rb">行きます</span></span>か。……どこも<span class="yomi"><span class="yomi-rt">いきません</span><span class="yomi-rb">行きません</span></span>。</span></li>
     </ul>
   </article>
 
   <article class="block">
-    <h3>文型2　タクシーでうちへ帰ります</h3>
+    <h3><span class="yomi"><span class="yomi-rt">ぶんけい</span><span class="yomi-rb">文型</span></span>2　タクシーでうちへ<span class="yomi"><span class="yomi-rt">かえります</span><span class="yomi-rb">帰ります</span></span></h3>
     <p><span class="tag">學什麼</span>　用什麼交通工具。</p>
     <p><span class="tag">怎麼用</span>　工具で、地方へ、動詞。問法何で，讀なんで。走路用歩いて，後面不加で。</p>
     <p><span class="tag">為什麼</span>　で是手段，へ是目的地。兩個可以同時出現。走路已經用歩いて表示方式，再加で就重複了。</p>
     <ul>
-      <li><span class="jp">わたしはバスでうちへ帰ります。</span></li>
-      <li><span class="jp">彼女は飛行機で日本へ行きます。</span></li>
-      <li><span class="jp">田中さんは船でマカオへ来ました。</span></li>
-      <li><span class="jp">何で学校へ来ましたか。……バスで来ました。</span></li>
-      <li><span class="jp">何でうちへ帰りますか。……歩いて帰ります。</span></li>
+      <li><span class="jp">わたしはバスでうちへ<span class="yomi"><span class="yomi-rt">かえります</span><span class="yomi-rb">帰ります</span></span>。</span></li>
+      <li><span class="jp"><span class="yomi"><span class="yomi-rt">かのじょ</span><span class="yomi-rb">彼女</span></span>は<span class="yomi"><span class="yomi-rt">ひこうき</span><span class="yomi-rb">飛行機</span></span>で<span class="yomi"><span class="yomi-rt">にほん</span><span class="yomi-rb">日本</span></span>へ<span class="yomi"><span class="yomi-rt">いきます</span><span class="yomi-rb">行きます</span></span>。</span></li>
+      <li><span class="jp"><span class="yomi"><span class="yomi-rt">たなか</span><span class="yomi-rb">田中</span></span>さんは<span class="yomi"><span class="yomi-rt">ふね</span><span class="yomi-rb">船</span></span>でマカオへ<span class="yomi"><span class="yomi-rt">きました</span><span class="yomi-rb">来ました</span></span>。</span></li>
+      <li><span class="jp"><span class="yomi"><span class="yomi-rt">なんで</span><span class="yomi-rb">何で</span></span><span class="yomi"><span class="yomi-rt">がっこう</span><span class="yomi-rb">学校</span></span>へ<span class="yomi"><span class="yomi-rt">きました</span><span class="yomi-rb">来ました</span></span>か。……<span class="yomi"><span class="yomi-rt">バスできました</span><span class="yomi-rb">バスで来ました</span></span>。</span></li>
+      <li><span class="jp"><span class="yomi"><span class="yomi-rt">なんで</span><span class="yomi-rb">何で</span></span>うちへ<span class="yomi"><span class="yomi-rt">かえります</span><span class="yomi-rb">帰ります</span></span>か。……<span class="yomi"><span class="yomi-rt">あるいてかえります</span><span class="yomi-rb">歩いて帰ります</span></span>。</span></li>
     </ul>
   </article>
 
   <article class="block">
-    <h3>文型3　家族と日本へ来ました</h3>
+    <h3><span class="yomi"><span class="yomi-rt">ぶんけい</span><span class="yomi-rb">文型</span></span>3　<span class="yomi"><span class="yomi-rt">かぞく</span><span class="yomi-rb">家族</span></span>と<span class="yomi"><span class="yomi-rt">にほん</span><span class="yomi-rb">日本</span></span>へ<span class="yomi"><span class="yomi-rt">きました</span><span class="yomi-rb">来ました</span></span></h3>
     <p><span class="tag">學什麼</span>　和誰一起去。</p>
     <p><span class="tag">怎麼用</span>　人用と。一個人用一人で，不說一人と。問だれと。</p>
     <ul>
-      <li><span class="jp">友達と秋葉原へ行きます。</span></li>
-      <li><span class="jp">だれと美術館へ行きますか。……彼女と行きます。</span></li>
-      <li><span class="jp">おとといだれと新宿へ行きましたか。……一人で行きました。</span></li>
+      <li><span class="jp"><span class="yomi"><span class="yomi-rt">ともだち</span><span class="yomi-rb">友達</span></span>と<span class="yomi"><span class="yomi-rt">あきはばら</span><span class="yomi-rb">秋葉原</span></span>へ<span class="yomi"><span class="yomi-rt">いきます</span><span class="yomi-rb">行きます</span></span>。</span></li>
+      <li><span class="jp">だれと<span class="yomi"><span class="yomi-rt">びじゅつかん</span><span class="yomi-rb">美術館</span></span>へ<span class="yomi"><span class="yomi-rt">いきます</span><span class="yomi-rb">行きます</span></span>か。……<span class="yomi"><span class="yomi-rt">かのじょ</span><span class="yomi-rb">彼女</span></span>と<span class="yomi"><span class="yomi-rt">いきます</span><span class="yomi-rb">行きます</span></span>。</span></li>
+      <li><span class="jp">おとといだれと<span class="yomi"><span class="yomi-rt">しんじゅく</span><span class="yomi-rb">新宿</span></span>へ<span class="yomi"><span class="yomi-rt">いきました</span><span class="yomi-rb">行きました</span></span>か。……<span class="yomi"><span class="yomi-rt">ひとりで</span><span class="yomi-rb">一人で</span></span><span class="yomi"><span class="yomi-rt">いきました</span><span class="yomi-rb">行きました</span></span>。</span></li>
     </ul>
   </article>
 
@@ -475,185 +486,185 @@
     <h3>日期</h3>
     <p>句子裡幾月幾日後面加に。四月しがつ、七月しちがつ、九月くがつ。一號ついたち、二ふつか、三みっか、四よっか、五いつか、六むいか、七なのか、八ようか、九ここのか、十とおか、十四じゅうよっか、二十はつか、二十四にじゅうよっか。十七是じゅうしちにち，十九是じゅうくにち。</p>
     <ul>
-      <li><span class="jp">3月3日に京都へ行きます。</span>　さんがつみっか。</li>
-      <li><span class="jp">来週京都へ行きます。</span>　来週不加に。</li>
+      <li><span class="jp"><span class="yomi"><span class="yomi-rt">さんがつみっか</span><span class="yomi-rb">3月3日</span></span>に<span class="yomi"><span class="yomi-rt">きょうと</span><span class="yomi-rb">京都</span></span>へ<span class="yomi"><span class="yomi-rt">いきます</span><span class="yomi-rb">行きます</span></span>。</span>　さんがつみっか。</li>
+      <li><span class="jp"><span class="yomi"><span class="yomi-rt">らいしゅう</span><span class="yomi-rb">来週</span></span><span class="yomi"><span class="yomi-rt">きょうと</span><span class="yomi-rb">京都</span></span>へ<span class="yomi"><span class="yomi-rt">いきます</span><span class="yomi-rb">行きます</span></span>。</span>　来週不加に。</li>
     </ul>
     <p>事情做完道謝：どうもありがとうございました。回答どういたしまして。</p>
   </article>
 
   <h3>第5課生字</h3>
   <div class="lex">
-    <p><span class="jp">行きます</span><span class="kana">いきます</span><span class="zh">去</span></p>
-    <p><span class="jp">来ます</span><span class="kana">きます</span><span class="zh">來</span></p>
-    <p><span class="jp">帰ります</span><span class="kana">かえります</span><span class="zh">回去</span></p>
-    <p><span class="jp">学校</span><span class="kana">がっこう</span><span class="zh">學校</span></p>
-    <p><span class="jp">駅</span><span class="kana">えき</span><span class="zh">車站</span></p>
-    <p><span class="jp">飛行機</span><span class="kana">ひこうき</span><span class="zh">飛機</span></p>
-    <p><span class="jp">船</span><span class="kana">ふね</span><span class="zh">船</span></p>
-    <p><span class="jp">電車</span><span class="kana">でんしゃ</span><span class="zh">電車</span></p>
-    <p><span class="jp">地下鉄</span><span class="kana">ちかてつ</span><span class="zh">地鐵</span></p>
-    <p><span class="jp">新幹線</span><span class="kana">しんかんせん</span><span class="zh">新幹線</span></p>
-    <p><span class="jp">自転車</span><span class="kana">じてんしゃ</span><span class="zh">自行車</span></p>
-    <p><span class="jp">歩いて</span><span class="kana">あるいて</span><span class="zh">走路。不加で</span></p>
-    <p><span class="jp">人</span><span class="kana">ひと</span><span class="zh">人</span></p>
-    <p><span class="jp">友達</span><span class="kana">ともだち</span><span class="zh">朋友</span></p>
-    <p><span class="jp">彼</span><span class="kana">かれ</span><span class="zh">他；男朋友</span></p>
-    <p><span class="jp">彼女</span><span class="kana">かのじょ</span><span class="zh">她；女朋友</span></p>
-    <p><span class="jp">家族</span><span class="kana">かぞく</span><span class="zh">家人</span></p>
-    <p><span class="jp">一人で</span><span class="kana">ひとりで</span><span class="zh">自己一個人</span></p>
-    <p><span class="jp">先週／今週／来週</span><span class="zh">せんしゅう、こんしゅう、らいしゅう</span></p>
-    <p><span class="jp">先月／今月／来月</span><span class="zh">せんげつ、こんげつ、らいげつ</span></p>
-    <p><span class="jp">去年／今年／来年</span><span class="zh">きょねん、ことし、らいねん</span></p>
-    <p><span class="jp">何年／何月／何日</span><span class="zh">なんねん、なんがつ、なんにち</span></p>
-    <p><span class="jp">誕生日</span><span class="kana">たんじょうび</span><span class="zh">生日</span></p>
-    <p><span class="jp">番線</span><span class="kana">ばんせん</span><span class="zh">月台</span></p>
-    <p><span class="jp">次</span><span class="kana">つぎ</span><span class="zh">下一個</span></p>
-    <p><span class="jp">普通／急行／特急</span><span class="zh">ふつう、きゅうこう、とっきゅう</span></p>
-    <p><span class="jp">いつ</span><span class="zh">什麼時候。不加に</span></p>
-    <p><span class="jp">バス／タクシー／スーパー</span><span class="zh">公車、計程車、超市</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">いきます</span><span class="yomi-rb">行きます</span></span></span><button class="speak" type="button" data-say="行きます" aria-label="播放"></button><span class="zh">去</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">きます</span><span class="yomi-rb">来ます</span></span></span><button class="speak" type="button" data-say="来ます" aria-label="播放"></button><span class="zh">來</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">かえります</span><span class="yomi-rb">帰ります</span></span></span><button class="speak" type="button" data-say="帰ります" aria-label="播放"></button><span class="zh">回去</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">がっこう</span><span class="yomi-rb">学校</span></span></span><button class="speak" type="button" data-say="学校" aria-label="播放"></button><span class="zh">學校</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">えき</span><span class="yomi-rb">駅</span></span></span><button class="speak" type="button" data-say="駅" aria-label="播放"></button><span class="zh">車站</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">ひこうき</span><span class="yomi-rb">飛行機</span></span></span><button class="speak" type="button" data-say="飛行機" aria-label="播放"></button><span class="zh">飛機</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">ふね</span><span class="yomi-rb">船</span></span></span><button class="speak" type="button" data-say="船" aria-label="播放"></button><span class="zh">船</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">でんしゃ</span><span class="yomi-rb">電車</span></span></span><button class="speak" type="button" data-say="電車" aria-label="播放"></button><span class="zh">電車</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">ちかてつ</span><span class="yomi-rb">地下鉄</span></span></span><button class="speak" type="button" data-say="地下鉄" aria-label="播放"></button><span class="zh">地鐵</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">しんかんせん</span><span class="yomi-rb">新幹線</span></span></span><button class="speak" type="button" data-say="新幹線" aria-label="播放"></button><span class="zh">新幹線</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">じてんしゃ</span><span class="yomi-rb">自転車</span></span></span><button class="speak" type="button" data-say="自転車" aria-label="播放"></button><span class="zh">自行車</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">あるいて</span><span class="yomi-rb">歩いて</span></span></span><button class="speak" type="button" data-say="歩いて" aria-label="播放"></button><span class="zh">走路。不加で</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">ひと</span><span class="yomi-rb">人</span></span></span><button class="speak" type="button" data-say="人" aria-label="播放"></button><span class="zh">人</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">ともだち</span><span class="yomi-rb">友達</span></span></span><button class="speak" type="button" data-say="友達" aria-label="播放"></button><span class="zh">朋友</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">かれ</span><span class="yomi-rb">彼</span></span></span><button class="speak" type="button" data-say="彼" aria-label="播放"></button><span class="zh">他；男朋友</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">かのじょ</span><span class="yomi-rb">彼女</span></span></span><button class="speak" type="button" data-say="彼女" aria-label="播放"></button><span class="zh">她；女朋友</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">かぞく</span><span class="yomi-rb">家族</span></span></span><button class="speak" type="button" data-say="家族" aria-label="播放"></button><span class="zh">家人</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">ひとりで</span><span class="yomi-rb">一人で</span></span></span><button class="speak" type="button" data-say="一人で" aria-label="播放"></button><span class="zh">自己一個人</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">せんしゅう</span><span class="yomi-rb">先週</span></span>／<span class="yomi"><span class="yomi-rt">こんしゅう</span><span class="yomi-rb">今週</span></span>／<span class="yomi"><span class="yomi-rt">らいしゅう</span><span class="yomi-rb">来週</span></span></span><button class="speak" type="button" data-say="先週、今週、来週" aria-label="播放"></button><span class="zh">せんしゅう、こんしゅう、らいしゅう</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">せんげつ</span><span class="yomi-rb">先月</span></span>／<span class="yomi"><span class="yomi-rt">こんげつ</span><span class="yomi-rb">今月</span></span>／<span class="yomi"><span class="yomi-rt">らいげつ</span><span class="yomi-rb">来月</span></span></span><button class="speak" type="button" data-say="先月、今月、来月" aria-label="播放"></button><span class="zh">せんげつ、こんげつ、らいげつ</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">きょねん</span><span class="yomi-rb">去年</span></span>／<span class="yomi"><span class="yomi-rt">ことし</span><span class="yomi-rb">今年</span></span>／<span class="yomi"><span class="yomi-rt">らいねん</span><span class="yomi-rb">来年</span></span></span><button class="speak" type="button" data-say="去年、今年、来年" aria-label="播放"></button><span class="zh">きょねん、ことし、らいねん</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">なんねん</span><span class="yomi-rb">何年</span></span>／<span class="yomi"><span class="yomi-rt">なんがつ</span><span class="yomi-rb">何月</span></span>／<span class="yomi"><span class="yomi-rt">なんにち</span><span class="yomi-rb">何日</span></span></span><button class="speak" type="button" data-say="何年、何月、何日" aria-label="播放"></button><span class="zh">なんねん、なんがつ、なんにち</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">たんじょうび</span><span class="yomi-rb">誕生日</span></span></span><button class="speak" type="button" data-say="誕生日" aria-label="播放"></button><span class="zh">生日</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">ばんせん</span><span class="yomi-rb">番線</span></span></span><button class="speak" type="button" data-say="番線" aria-label="播放"></button><span class="zh">月台</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">つぎ</span><span class="yomi-rb">次</span></span></span><button class="speak" type="button" data-say="次" aria-label="播放"></button><span class="zh">下一個</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">ふつう</span><span class="yomi-rb">普通</span></span>／<span class="yomi"><span class="yomi-rt">きゅうこう</span><span class="yomi-rb">急行</span></span>／<span class="yomi"><span class="yomi-rt">とっきゅう</span><span class="yomi-rb">特急</span></span></span><button class="speak" type="button" data-say="普通、急行、特急" aria-label="播放"></button><span class="zh">ふつう、きゅうこう、とっきゅう</span></p>
+    <p><span class="jp">いつ</span><button class="speak" type="button" data-say="いつ" aria-label="播放"></button><span class="zh">什麼時候。不加に</span></p>
+    <p><span class="jp">バス／タクシー／スーパー</span><button class="speak" type="button" data-say="バス、タクシー、スーパー" aria-label="播放"></button><span class="zh">公車、計程車、超市</span></p>
   </div>
 </section>
 
 <section id="l6">
-  <h2>第6課　何をしますか</h2>
+  <h2>第6<span class="yomi"><span class="yomi-rt">か</span><span class="yomi-rb">課</span></span>　<span class="yomi"><span class="yomi-rt">なにを</span><span class="yomi-rb">何を</span></span>しますか</h2>
   <div class="note">這課學動作的對象、在哪裡做、邀請和「我們做吧」。移動仍然用へ，做事情的地方用で。</div>
 
   <article class="block">
-    <h3>文型1　本を読みます</h3>
+    <h3><span class="yomi"><span class="yomi-rt">ぶんけい</span><span class="yomi-rb">文型</span></span>1　<span class="yomi"><span class="yomi-rt">ほん</span><span class="yomi-rb">本</span></span>を<span class="yomi"><span class="yomi-rt">よみます</span><span class="yomi-rb">読みます</span></span></h3>
     <p><span class="tag">學什麼</span>　吃、看、買、讀的對象。</p>
     <p><span class="tag">怎麼用</span>　對象加を。問做什麼：何を，讀なにを。什麼都沒做：何も，動詞用否定。運動、會議、作業、賞花用します。信、報告用書きます，不用します。一件事之後另一件，第二句用それから。</p>
     <p><span class="tag">為什麼</span>　を回答「做什麼」。します是進行一項活動，書きます是寫出來，所以報告不能寫成します。</p>
     <ul>
-      <li><span class="jp">わたしはごはんを食べます。</span></li>
-      <li><span class="jp">きのう本を読みました。</span></li>
-      <li><span class="jp">お酒を飲みますか。……いいえ、飲みません。</span></li>
-      <li><span class="jp">何をしますか。……サッカーをします。</span></li>
-      <li><span class="jp">毎朝何を食べますか。……パンと卵を食べます。</span></li>
-      <li><span class="jp">けさ何を食べましたか。……何も食べませんでした。</span></li>
-      <li><span class="jp">レポートを書きます。</span>　寫。宿題をします。作業用します。</li>
-      <li><span class="jp">日本語を勉強しました。それから友達と映画を見ました。</span></li>
+      <li><span class="jp">わたしはごはんを<span class="yomi"><span class="yomi-rt">たべます</span><span class="yomi-rb">食べます</span></span>。</span></li>
+      <li><span class="jp">きのう<span class="yomi"><span class="yomi-rt">ほん</span><span class="yomi-rb">本</span></span>を<span class="yomi"><span class="yomi-rt">よみました</span><span class="yomi-rb">読みました</span></span>。</span></li>
+      <li><span class="jp"><span class="yomi"><span class="yomi-rt">おさけ</span><span class="yomi-rb">お酒</span></span>を<span class="yomi"><span class="yomi-rt">のみます</span><span class="yomi-rb">飲みます</span></span>か。……いいえ、<span class="yomi"><span class="yomi-rt">のみません</span><span class="yomi-rb">飲みません</span></span>。</span></li>
+      <li><span class="jp"><span class="yomi"><span class="yomi-rt">なにを</span><span class="yomi-rb">何を</span></span>しますか。……サッカーをします。</span></li>
+      <li><span class="jp"><span class="yomi"><span class="yomi-rt">まいあさ</span><span class="yomi-rb">毎朝</span></span><span class="yomi"><span class="yomi-rt">なにを</span><span class="yomi-rb">何を</span></span><span class="yomi"><span class="yomi-rt">たべます</span><span class="yomi-rb">食べます</span></span>か。……パンと<span class="yomi"><span class="yomi-rt">たまご</span><span class="yomi-rb">卵</span></span>を<span class="yomi"><span class="yomi-rt">たべます</span><span class="yomi-rb">食べます</span></span>。</span></li>
+      <li><span class="jp">けさ<span class="yomi"><span class="yomi-rt">なにを</span><span class="yomi-rb">何を</span></span><span class="yomi"><span class="yomi-rt">たべました</span><span class="yomi-rb">食べました</span></span>か。……<span class="yomi"><span class="yomi-rt">なにもたべません</span><span class="yomi-rb">何も食べません</span></span>でした。</span></li>
+      <li><span class="jp"><span class="yomi"><span class="yomi-rt">レポートをかきます</span><span class="yomi-rb">レポートを書きます</span></span>。</span>　寫。宿題をします。作業用します。</li>
+      <li><span class="jp"><span class="yomi"><span class="yomi-rt">にほんご</span><span class="yomi-rb">日本語</span></span>を<span class="yomi"><span class="yomi-rt">べんきょう</span><span class="yomi-rb">勉強</span></span>しました。それから<span class="yomi"><span class="yomi-rt">ともだち</span><span class="yomi-rb">友達</span></span>と<span class="yomi"><span class="yomi-rt">えいが</span><span class="yomi-rb">映画</span></span>を<span class="yomi"><span class="yomi-rt">みました</span><span class="yomi-rb">見ました</span></span>。</span></li>
     </ul>
   </article>
 
   <article class="block">
-    <h3>文型2　駅で新聞を買います</h3>
+    <h3><span class="yomi"><span class="yomi-rt">ぶんけい</span><span class="yomi-rb">文型</span></span>2　<span class="yomi"><span class="yomi-rt">えき</span><span class="yomi-rb">駅</span></span>で<span class="yomi"><span class="yomi-rt">しんぶん</span><span class="yomi-rb">新聞</span></span>を<span class="yomi"><span class="yomi-rt">かいます</span><span class="yomi-rb">買います</span></span></h3>
     <p><span class="tag">學什麼</span>　在哪裡做這件事。</p>
     <p><span class="tag">怎麼用</span>　地方で、對象を、動詞。問哪裡做：どこで。去某個地方仍然用へ。</p>
     <p><span class="tag">為什麼</span>　第5課的で是交通工具，第6課的で是地點。兩個都寫で，靠動詞分辨：行きます前面的で是工具，買います前面的で是地點。</p>
     <ul>
-      <li><span class="jp">駅で新聞を買います。</span></li>
-      <li><span class="jp">教室で勉強します。</span></li>
-      <li><span class="jp">どこでそのかばんを買いましたか。……メキシコで買いました。</span></li>
-      <li><span class="jp">どこで写真を撮りますか。……庭で撮ります。</span></li>
+      <li><span class="jp"><span class="yomi"><span class="yomi-rt">えき</span><span class="yomi-rb">駅</span></span>で<span class="yomi"><span class="yomi-rt">しんぶん</span><span class="yomi-rb">新聞</span></span>を<span class="yomi"><span class="yomi-rt">かいます</span><span class="yomi-rb">買います</span></span>。</span></li>
+      <li><span class="jp"><span class="yomi"><span class="yomi-rt">きょうしつ</span><span class="yomi-rb">教室</span></span>で<span class="yomi"><span class="yomi-rt">べんきょうします</span><span class="yomi-rb">勉強します</span></span>。</span></li>
+      <li><span class="jp">どこでそのかばんを<span class="yomi"><span class="yomi-rt">かいました</span><span class="yomi-rb">買いました</span></span>か。……メキシコで<span class="yomi"><span class="yomi-rt">かいました</span><span class="yomi-rb">買いました</span></span>。</span></li>
+      <li><span class="jp">どこで<span class="yomi"><span class="yomi-rt">しゃしん</span><span class="yomi-rb">写真</span></span>を<span class="yomi"><span class="yomi-rt">とります</span><span class="yomi-rb">撮ります</span></span>か。……<span class="yomi"><span class="yomi-rt">にわでとります</span><span class="yomi-rb">庭で撮ります</span></span>。</span></li>
     </ul>
   </article>
 
   <article class="block">
-    <h3>文型3　いっしょに行きませんか</h3>
+    <h3><span class="yomi"><span class="yomi-rt">ぶんけい</span><span class="yomi-rb">文型</span></span>3　いっしょに<span class="yomi"><span class="yomi-rt">いきませんか</span><span class="yomi-rb">行きませんか</span></span></h3>
     <p><span class="tag">學什麼</span>　邀請。事情還沒發生。</p>
     <p><span class="tag">怎麼用</span>　動詞ませんか。同意：ええ、いいですね。覺得不方便，先說ちょっと。</p>
     <ul>
-      <li><span class="jp">お酒を飲みませんか。</span></li>
-      <li><span class="jp">いっしょに神戸へ行きませんか。……ええ、いいですね。</span></li>
+      <li><span class="jp"><span class="yomi"><span class="yomi-rt">おさけ</span><span class="yomi-rb">お酒</span></span>を<span class="yomi"><span class="yomi-rt">のみません</span><span class="yomi-rb">飲みません</span></span>か。</span></li>
+      <li><span class="jp">いっしょに<span class="yomi"><span class="yomi-rt">こうべ</span><span class="yomi-rb">神戸</span></span>へ<span class="yomi"><span class="yomi-rt">いきませんか</span><span class="yomi-rb">行きませんか</span></span>。……ええ、いいですね。</span></li>
       <li><span class="jp">あしたテニスをしませんか。</span></li>
     </ul>
   </article>
 
   <article class="block">
-    <h3>文型4　ちょっと休みましょう</h3>
+    <h3><span class="yomi"><span class="yomi-rt">ぶんけい</span><span class="yomi-rb">文型</span></span>4　ちょっと<span class="yomi"><span class="yomi-rt">やすみましょう</span><span class="yomi-rb">休みましょう</span></span></h3>
     <p><span class="tag">學什麼</span>　提議一起做，雙方決定。</p>
     <p><span class="tag">怎麼用</span>　動詞ましょう。ちょっと可以放在前面，表示「一下」。</p>
     <p><span class="tag">為什麼</span>　ませんか是在問對方。ましょう是已經決定一起做。兩個詞尾不能對調。</p>
     <ul>
-      <li><span class="jp">ちょっと休みましょう。</span></li>
-      <li><span class="jp">お酒を飲みましょう。</span></li>
+      <li><span class="jp">ちょっと<span class="yomi"><span class="yomi-rt">やすみましょう</span><span class="yomi-rb">休みましょう</span></span>。</span></li>
+      <li><span class="jp"><span class="yomi"><span class="yomi-rt">おさけ</span><span class="yomi-rb">お酒</span></span>を<span class="yomi"><span class="yomi-rt">のみましょう</span><span class="yomi-rb">飲みましょう</span></span>。</span></li>
     </ul>
   </article>
 
   <h3>第6課生字</h3>
   <div class="lex">
-    <p><span class="jp">食べます</span><span class="kana">たべます</span><span class="zh">吃</span></p>
-    <p><span class="jp">飲みます</span><span class="kana">のみます</span><span class="zh">喝</span></p>
-    <p><span class="jp">吸います</span><span class="kana">すいます</span><span class="zh">抽（煙）</span></p>
-    <p><span class="jp">見ます</span><span class="kana">みます</span><span class="zh">看</span></p>
-    <p><span class="jp">聞きます</span><span class="kana">ききます</span><span class="zh">聽</span></p>
-    <p><span class="jp">読みます</span><span class="kana">よみます</span><span class="zh">讀</span></p>
-    <p><span class="jp">書きます</span><span class="kana">かきます</span><span class="zh">寫。報告、信用這個</span></p>
-    <p><span class="jp">買います</span><span class="kana">かいます</span><span class="zh">買</span></p>
-    <p><span class="jp">撮ります</span><span class="kana">とります</span><span class="zh">拍照</span></p>
-    <p><span class="jp">します</span><span class="zh">做。運動、作業、賞花</span></p>
-    <p><span class="jp">会います</span><span class="kana">あいます</span><span class="zh">見面。人用に</span></p>
-    <p><span class="jp">朝ごはん／昼ごはん／晩ごはん</span><span class="zh">早、午、晚餐</span></p>
-    <p><span class="jp">卵／肉／魚／野菜／果物</span><span class="zh">たまご、にく、さかな、やさい、くだもの</span></p>
-    <p><span class="jp">水／お茶／紅茶／牛乳／お酒</span><span class="zh">みず、おちゃ、こうちゃ、ぎゅうにゅう、おさけ</span></p>
-    <p><span class="jp">パン／ジュース／ビール</span><span class="zh">麵包、果汁、啤酒</span></p>
-    <p><span class="jp">手紙</span><span class="kana">てがみ</span><span class="zh">信</span></p>
-    <p><span class="jp">写真</span><span class="kana">しゃしん</span><span class="zh">照片</span></p>
-    <p><span class="jp">店</span><span class="kana">みせ</span><span class="zh">商店</span></p>
-    <p><span class="jp">庭</span><span class="kana">にわ</span><span class="zh">院子</span></p>
-    <p><span class="jp">宿題</span><span class="kana">しゅくだい</span><span class="zh">作業</span></p>
-    <p><span class="jp">お花見</span><span class="kana">おはなみ</span><span class="zh">賞花</span></p>
-    <p><span class="jp">テニス／サッカー</span><span class="zh">網球、足球</span></p>
-    <p><span class="jp">レポート</span><span class="zh">報告。用書きます</span></p>
-    <p><span class="jp">いっしょに</span><span class="zh">一起</span></p>
-    <p><span class="jp">ちょっと</span><span class="zh">一下；有點不方便</span></p>
-    <p><span class="jp">いつも／時々</span><span class="zh">いつも總是，ときどき有時</span></p>
-    <p><span class="jp">それから</span><span class="zh">然後</span></p>
-    <p><span class="jp">ええ／いいですね</span><span class="zh">嗯、真好</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">たべます</span><span class="yomi-rb">食べます</span></span></span><button class="speak" type="button" data-say="食べます" aria-label="播放"></button><span class="zh">吃</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">のみます</span><span class="yomi-rb">飲みます</span></span></span><button class="speak" type="button" data-say="飲みます" aria-label="播放"></button><span class="zh">喝</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">すいます</span><span class="yomi-rb">吸います</span></span></span><button class="speak" type="button" data-say="吸います" aria-label="播放"></button><span class="zh">抽（煙）</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">みます</span><span class="yomi-rb">見ます</span></span></span><button class="speak" type="button" data-say="見ます" aria-label="播放"></button><span class="zh">看</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">ききます</span><span class="yomi-rb">聞きます</span></span></span><button class="speak" type="button" data-say="聞きます" aria-label="播放"></button><span class="zh">聽</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">よみます</span><span class="yomi-rb">読みます</span></span></span><button class="speak" type="button" data-say="読みます" aria-label="播放"></button><span class="zh">讀</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">かきます</span><span class="yomi-rb">書きます</span></span></span><button class="speak" type="button" data-say="書きます" aria-label="播放"></button><span class="zh">寫。報告、信用這個</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">かいます</span><span class="yomi-rb">買います</span></span></span><button class="speak" type="button" data-say="買います" aria-label="播放"></button><span class="zh">買</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">とります</span><span class="yomi-rb">撮ります</span></span></span><button class="speak" type="button" data-say="撮ります" aria-label="播放"></button><span class="zh">拍照</span></p>
+    <p><span class="jp">します</span><button class="speak" type="button" data-say="します" aria-label="播放"></button><span class="zh">做。運動、作業、賞花</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">あいます</span><span class="yomi-rb">会います</span></span></span><button class="speak" type="button" data-say="会います" aria-label="播放"></button><span class="zh">見面。人用に</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">あさごはん</span><span class="yomi-rb">朝ごはん</span></span>／<span class="yomi"><span class="yomi-rt">ひるごはん</span><span class="yomi-rb">昼ごはん</span></span>／<span class="yomi"><span class="yomi-rt">ばんごはん</span><span class="yomi-rb">晩ごはん</span></span></span><button class="speak" type="button" data-say="朝ごはん、昼ごはん、晩ごはん" aria-label="播放"></button><span class="zh">早、午、晚餐</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">たまご</span><span class="yomi-rb">卵</span></span>／<span class="yomi"><span class="yomi-rt">にく</span><span class="yomi-rb">肉</span></span>／<span class="yomi"><span class="yomi-rt">さかな</span><span class="yomi-rb">魚</span></span>／<span class="yomi"><span class="yomi-rt">やさい</span><span class="yomi-rb">野菜</span></span>／<span class="yomi"><span class="yomi-rt">くだもの</span><span class="yomi-rb">果物</span></span></span><button class="speak" type="button" data-say="卵、肉、魚、野菜、果物" aria-label="播放"></button><span class="zh">たまご、にく、さかな、やさい、くだもの</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">みず</span><span class="yomi-rb">水</span></span>／<span class="yomi"><span class="yomi-rt">おちゃ</span><span class="yomi-rb">お茶</span></span>／<span class="yomi"><span class="yomi-rt">こうちゃ</span><span class="yomi-rb">紅茶</span></span>／<span class="yomi"><span class="yomi-rt">ぎゅうにゅう</span><span class="yomi-rb">牛乳</span></span>／<span class="yomi"><span class="yomi-rt">おさけ</span><span class="yomi-rb">お酒</span></span></span><button class="speak" type="button" data-say="水、お茶、紅茶、牛乳、お酒" aria-label="播放"></button><span class="zh">みず、おちゃ、こうちゃ、ぎゅうにゅう、おさけ</span></p>
+    <p><span class="jp">パン／ジュース／ビール</span><button class="speak" type="button" data-say="パン、ジュース、ビール" aria-label="播放"></button><span class="zh">麵包、果汁、啤酒</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">てがみ</span><span class="yomi-rb">手紙</span></span></span><button class="speak" type="button" data-say="手紙" aria-label="播放"></button><span class="zh">信</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">しゃしん</span><span class="yomi-rb">写真</span></span></span><button class="speak" type="button" data-say="写真" aria-label="播放"></button><span class="zh">照片</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">みせ</span><span class="yomi-rb">店</span></span></span><button class="speak" type="button" data-say="店" aria-label="播放"></button><span class="zh">商店</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">にわ</span><span class="yomi-rb">庭</span></span></span><button class="speak" type="button" data-say="庭" aria-label="播放"></button><span class="zh">院子</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">しゅくだい</span><span class="yomi-rb">宿題</span></span></span><button class="speak" type="button" data-say="宿題" aria-label="播放"></button><span class="zh">作業</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">おはなみ</span><span class="yomi-rb">お花見</span></span></span><button class="speak" type="button" data-say="お花見" aria-label="播放"></button><span class="zh">賞花</span></p>
+    <p><span class="jp">テニス／サッカー</span><button class="speak" type="button" data-say="テニス、サッカー" aria-label="播放"></button><span class="zh">網球、足球</span></p>
+    <p><span class="jp">レポート</span><button class="speak" type="button" data-say="レポート" aria-label="播放"></button><span class="zh">報告。用書きます</span></p>
+    <p><span class="jp">いっしょに</span><button class="speak" type="button" data-say="いっしょに" aria-label="播放"></button><span class="zh">一起</span></p>
+    <p><span class="jp">ちょっと</span><button class="speak" type="button" data-say="ちょっと" aria-label="播放"></button><span class="zh">一下；有點不方便</span></p>
+    <p><span class="jp">いつも／<span class="yomi"><span class="yomi-rt">ときどき</span><span class="yomi-rb">時々</span></span></span><button class="speak" type="button" data-say="いつも、時々" aria-label="播放"></button><span class="zh">いつも總是，ときどき有時</span></p>
+    <p><span class="jp">それから</span><button class="speak" type="button" data-say="それから" aria-label="播放"></button><span class="zh">然後</span></p>
+    <p><span class="jp">ええ／いいですね</span><button class="speak" type="button" data-say="ええ、いいですね" aria-label="播放"></button><span class="zh">嗯、真好</span></p>
   </div>
 </section>
 
 <section id="l7">
-  <h2>第7課　あげます、もらいます</h2>
+  <h2>第7<span class="yomi"><span class="yomi-rt">か</span><span class="yomi-rb">課</span></span>　あげます、もらいます</h2>
   <div class="note">這課學工具或語言的で，給和收，以及已經、還沒有、接下來。自己的父母和別人的父母用詞不同。</div>
 
   <article class="block">
-    <h3>文型1　パソコンで映画を見ます</h3>
+    <h3><span class="yomi"><span class="yomi-rt">ぶんけい</span><span class="yomi-rb">文型</span></span>1　パソコンで<span class="yomi"><span class="yomi-rt">えいが</span><span class="yomi-rb">映画</span></span>を<span class="yomi"><span class="yomi-rt">みます</span><span class="yomi-rb">見ます</span></span></h3>
     <p><span class="tag">學什麼</span>　用什麼工具、用什麼語言。</p>
     <p><span class="tag">怎麼用</span>　工具或語言加で。問某種語言怎麼說：〜は日本語で何ですか。</p>
     <p><span class="tag">為什麼</span>　這是第三個で。第5課是交通工具，第6課是地點，第7課是工具和語言。三個都寫で。</p>
     <ul>
-      <li><span class="jp">わたしははしでごはんを食べます。</span></li>
-      <li><span class="jp">テレビで日本語を勉強しましたか。……いいえ、ラジオで勉強しました。</span></li>
-      <li><span class="jp">日本語でレポートを書きますか。……いいえ、英語で書きます。</span></li>
-      <li><span class="jp">「Goodbye」は日本語で何ですか。……「さようなら」です。</span></li>
+      <li><span class="jp">わたしははしでごはんを<span class="yomi"><span class="yomi-rt">たべます</span><span class="yomi-rb">食べます</span></span>。</span></li>
+      <li><span class="jp">テレビで<span class="yomi"><span class="yomi-rt">にほんご</span><span class="yomi-rb">日本語</span></span>を<span class="yomi"><span class="yomi-rt">べんきょう</span><span class="yomi-rb">勉強</span></span>しましたか。……いいえ、ラジオで<span class="yomi"><span class="yomi-rt">べんきょう</span><span class="yomi-rb">勉強</span></span>しました。</span></li>
+      <li><span class="jp"><span class="yomi"><span class="yomi-rt">にほんご</span><span class="yomi-rb">日本語</span></span>で<span class="yomi"><span class="yomi-rt">レポートをかきます</span><span class="yomi-rb">レポートを書きます</span></span>か。……いいえ、<span class="yomi"><span class="yomi-rt">えいご</span><span class="yomi-rb">英語</span></span>で<span class="yomi"><span class="yomi-rt">かきます</span><span class="yomi-rb">書きます</span></span>。</span></li>
+      <li><span class="jp">「Goodbye」は<span class="yomi"><span class="yomi-rt">にほんご</span><span class="yomi-rb">日本語</span></span>で<span class="yomi"><span class="yomi-rt">なんですか</span><span class="yomi-rb">何ですか</span></span>。……「さようなら」です。</span></li>
     </ul>
   </article>
 
   <article class="block">
-    <h3>文型2　人に物をあげます</h3>
+    <h3><span class="yomi"><span class="yomi-rt">ぶんけい</span><span class="yomi-rb">文型</span></span>2　<span class="yomi"><span class="yomi-rt">ひと</span><span class="yomi-rb">人</span></span>に<span class="yomi"><span class="yomi-rt">もの</span><span class="yomi-rb">物</span></span>をあげます</h3>
     <p><span class="tag">學什麼</span>　給出去：あげます、送ります、貸します、教えます。打電話、見面也用に。</p>
     <p><span class="tag">怎麼用</span>　人に、東西を、動詞。貸します是借給別人。電話をかけます。人に会います，這句沒有を。</p>
     <p><span class="tag">為什麼</span>　に是接受者。東西不是人，所以東西用を。</p>
     <ul>
-      <li><span class="jp">わたしは木村さんに花をあげます。</span></li>
-      <li><span class="jp">友達に写真を送ります。</span></li>
-      <li><span class="jp">ワンさんはミラーさんにお金を貸しました。</span>　借給米勒。</li>
-      <li><span class="jp">山田さんはタワポンさんに日本語を教えました。</span></li>
-      <li><span class="jp">先生に電話をかけます。</span></li>
-      <li><span class="jp">友達に会います。</span></li>
+      <li><span class="jp">わたしは<span class="yomi"><span class="yomi-rt">きむら</span><span class="yomi-rb">木村</span></span>さんに<span class="yomi"><span class="yomi-rt">はな</span><span class="yomi-rb">花</span></span>をあげます。</span></li>
+      <li><span class="jp"><span class="yomi"><span class="yomi-rt">ともだち</span><span class="yomi-rb">友達</span></span>に<span class="yomi"><span class="yomi-rt">しゃしん</span><span class="yomi-rb">写真</span></span>を<span class="yomi"><span class="yomi-rt">おくります</span><span class="yomi-rb">送ります</span></span>。</span></li>
+      <li><span class="jp"><span class="yomi"><span class="yomi-rt">ワンさんはミラーさんにおかねをかしました</span><span class="yomi-rb">ワンさんはミラーさんにお金を貸しました</span></span>。</span>　借給米勒。</li>
+      <li><span class="jp"><span class="yomi"><span class="yomi-rt">やまだ</span><span class="yomi-rb">山田</span></span>さんはタワポンさんに<span class="yomi"><span class="yomi-rt">にほんご</span><span class="yomi-rb">日本語</span></span>を<span class="yomi"><span class="yomi-rt">おしえました</span><span class="yomi-rb">教えました</span></span>。</span></li>
+      <li><span class="jp"><span class="yomi"><span class="yomi-rt">せんせいに</span><span class="yomi-rb">先生に</span></span><span class="yomi"><span class="yomi-rt">でんわ</span><span class="yomi-rb">電話</span></span>をかけます。</span></li>
+      <li><span class="jp"><span class="yomi"><span class="yomi-rt">ともだち</span><span class="yomi-rb">友達</span></span>に<span class="yomi"><span class="yomi-rt">あいます</span><span class="yomi-rb">会います</span></span>。</span></li>
     </ul>
   </article>
 
   <article class="block">
-    <h3>文型3　人に物をもらいます</h3>
+    <h3><span class="yomi"><span class="yomi-rt">ぶんけい</span><span class="yomi-rb">文型</span></span>3　<span class="yomi"><span class="yomi-rt">ひと</span><span class="yomi-rb">人</span></span>に<span class="yomi"><span class="yomi-rt">もの</span><span class="yomi-rb">物</span></span>をもらいます</h3>
     <p><span class="tag">學什麼</span>　拿進來：もらいます、借ります、習います。試卷會把上一句反過來說。</p>
     <p><span class="tag">怎麼用</span>　人對調，東西不動。あげます改もらいます，貸します改借ります，教えます改習います。人可以用に，也可以用から。公司、圖書館、學校只用から。</p>
     <p><span class="tag">為什麼</span>　主語換了，動作方向就要換。組織不是「人」，課本只用から。</p>
     <ul>
       <li><span class="jp">わたしはカリナさんにチョコレートをもらいました。</span></li>
-      <li><span class="jp">ミラーさんはワンさんにお金を借りました。</span>　向小王借。</li>
-      <li><span class="jp">タワポンさんは山田さんに日本語を習いました。</span></li>
-      <li><span class="jp">図書館から本を借りました。</span>　組織填から。</li>
+      <li><span class="jp">ミラーさんはワンさんに<span class="yomi"><span class="yomi-rt">おかね</span><span class="yomi-rb">お金</span></span>を<span class="yomi"><span class="yomi-rt">かりました</span><span class="yomi-rb">借りました</span></span>。</span>　向小王借。</li>
+      <li><span class="jp"><span class="yomi"><span class="yomi-rt">タワポンさんはやまださんににほんごをならいました</span><span class="yomi-rb">タワポンさんは山田さんに日本語を習いました</span></span>。</span></li>
+      <li><span class="jp"><span class="yomi"><span class="yomi-rt">としょかん</span><span class="yomi-rb">図書館</span></span>から<span class="yomi"><span class="yomi-rt">ほん</span><span class="yomi-rb">本</span></span>を<span class="yomi"><span class="yomi-rt">かりました</span><span class="yomi-rb">借りました</span></span>。</span>　組織填から。</li>
     </ul>
   </article>
 
   <article class="block">
-    <h3>文型4　もう、まだ、これから</h3>
+    <h3><span class="yomi"><span class="yomi-rt">ぶんけい</span><span class="yomi-rb">文型</span></span>4　もう、まだ、これから</h3>
     <p><span class="tag">怎麼用</span>　問：もう動詞ましたか。做了：はい、もう動詞ました。沒做：いいえ、まだです。正要做：これから動詞ます。</p>
     <ul>
-      <li><span class="jp">わたしはもうメールを送りました。</span></li>
-      <li><span class="jp">もう宿題をしましたか。……いいえ、まだです。これからします。</span></li>
+      <li><span class="jp">わたしはもうメールを<span class="yomi"><span class="yomi-rt">おくりました</span><span class="yomi-rb">送りました</span></span>。</span></li>
+      <li><span class="jp">もう<span class="yomi"><span class="yomi-rt">しゅくだいをしました</span><span class="yomi-rb">宿題をしました</span></span>か。……いいえ、まだです。これからします。</span></li>
     </ul>
   </article>
 
@@ -664,64 +675,64 @@
 
   <h3>第7課生字</h3>
   <div class="lex">
-    <p><span class="jp">あげます</span><span class="zh">給。課本寫平假名</span></p>
-    <p><span class="jp">もらいます</span><span class="zh">得到。課本寫平假名</span></p>
-    <p><span class="jp">送ります</span><span class="kana">おくります</span><span class="zh">寄、送</span></p>
-    <p><span class="jp">貸します</span><span class="kana">かします</span><span class="zh">借給別人</span></p>
-    <p><span class="jp">借ります</span><span class="kana">かります</span><span class="zh">向別人借</span></p>
-    <p><span class="jp">教えます</span><span class="kana">おしえます</span><span class="zh">教</span></p>
-    <p><span class="jp">習います</span><span class="kana">ならいます</span><span class="zh">學</span></p>
-    <p><span class="jp">かけます</span><span class="zh">打（電話）</span></p>
-    <p><span class="jp">切ります</span><span class="kana">きります</span><span class="zh">切、剪</span></p>
-    <p><span class="jp">はし／スプーン／ナイフ／フォーク</span><span class="zh">筷子、匙、刀、叉</span></p>
-    <p><span class="jp">はさみ</span><span class="zh">剪刀</span></p>
-    <p><span class="jp">パソコン／ケータイ／メール</span><span class="zh">電腦、手機、電郵</span></p>
-    <p><span class="jp">紙</span><span class="kana">かみ</span><span class="zh">紙</span></p>
-    <p><span class="jp">花</span><span class="kana">はな</span><span class="zh">花</span></p>
-    <p><span class="jp">荷物</span><span class="kana">にもつ</span><span class="zh">行李</span></p>
-    <p><span class="jp">お金</span><span class="kana">おかね</span><span class="zh">錢</span></p>
-    <p><span class="jp">切符</span><span class="kana">きっぷ</span><span class="zh">車票</span></p>
-    <p><span class="jp">消しゴム</span><span class="kana">けしゴム</span><span class="zh">橡皮</span></p>
-    <p><span class="jp">父／母</span><span class="zh">ちち、はは。講自己的</span></p>
-    <p><span class="jp">お父さん／お母さん</span><span class="zh">別人的，或當面叫</span></p>
-    <p><span class="jp">もう</span><span class="zh">已經。加ました</span></p>
-    <p><span class="jp">まだ</span><span class="zh">還沒。還沒有說まだです</span></p>
-    <p><span class="jp">これから</span><span class="zh">接下來。加ます</span></p>
-    <p><span class="jp">いかがですか</span><span class="zh">要不要</span></p>
-    <p><span class="jp">いただきます</span><span class="zh">我開動了</span></p>
-    <p><span class="jp">ごちそうさまでした</span><span class="zh">我吃飽了</span></p>
-    <p><span class="jp">失礼します</span><span class="kana">しつれいします</span><span class="zh">打擾了</span></p>
+    <p><span class="jp">あげます</span><button class="speak" type="button" data-say="あげます" aria-label="播放"></button><span class="zh">給。課本寫平假名</span></p>
+    <p><span class="jp">もらいます</span><button class="speak" type="button" data-say="もらいます" aria-label="播放"></button><span class="zh">得到。課本寫平假名</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">おくります</span><span class="yomi-rb">送ります</span></span></span><button class="speak" type="button" data-say="送ります" aria-label="播放"></button><span class="zh">寄、送</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">かします</span><span class="yomi-rb">貸します</span></span></span><button class="speak" type="button" data-say="貸します" aria-label="播放"></button><span class="zh">借給別人</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">かります</span><span class="yomi-rb">借ります</span></span></span><button class="speak" type="button" data-say="借ります" aria-label="播放"></button><span class="zh">向別人借</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">おしえます</span><span class="yomi-rb">教えます</span></span></span><button class="speak" type="button" data-say="教えます" aria-label="播放"></button><span class="zh">教</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">ならいます</span><span class="yomi-rb">習います</span></span></span><button class="speak" type="button" data-say="習います" aria-label="播放"></button><span class="zh">學</span></p>
+    <p><span class="jp">かけます</span><button class="speak" type="button" data-say="かけます" aria-label="播放"></button><span class="zh">打（電話）</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">きります</span><span class="yomi-rb">切ります</span></span></span><button class="speak" type="button" data-say="切ります" aria-label="播放"></button><span class="zh">切、剪</span></p>
+    <p><span class="jp">はし／スプーン／ナイフ／フォーク</span><button class="speak" type="button" data-say="はし、スプーン、ナイフ、フォーク" aria-label="播放"></button><span class="zh">筷子、匙、刀、叉</span></p>
+    <p><span class="jp">はさみ</span><button class="speak" type="button" data-say="はさみ" aria-label="播放"></button><span class="zh">剪刀</span></p>
+    <p><span class="jp">パソコン／ケータイ／メール</span><button class="speak" type="button" data-say="パソコン、ケータイ、メール" aria-label="播放"></button><span class="zh">電腦、手機、電郵</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">かみ</span><span class="yomi-rb">紙</span></span></span><button class="speak" type="button" data-say="紙" aria-label="播放"></button><span class="zh">紙</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">はな</span><span class="yomi-rb">花</span></span></span><button class="speak" type="button" data-say="花" aria-label="播放"></button><span class="zh">花</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">にもつ</span><span class="yomi-rb">荷物</span></span></span><button class="speak" type="button" data-say="荷物" aria-label="播放"></button><span class="zh">行李</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">おかね</span><span class="yomi-rb">お金</span></span></span><button class="speak" type="button" data-say="お金" aria-label="播放"></button><span class="zh">錢</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">きっぷ</span><span class="yomi-rb">切符</span></span></span><button class="speak" type="button" data-say="切符" aria-label="播放"></button><span class="zh">車票</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">けしゴム</span><span class="yomi-rb">消しゴム</span></span></span><button class="speak" type="button" data-say="消しゴム" aria-label="播放"></button><span class="zh">橡皮</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">ちち</span><span class="yomi-rb">父</span></span>／<span class="yomi"><span class="yomi-rt">はは</span><span class="yomi-rb">母</span></span></span><button class="speak" type="button" data-say="父、母" aria-label="播放"></button><span class="zh">ちち、はは。講自己的</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">おとうさん</span><span class="yomi-rb">お父さん</span></span>／<span class="yomi"><span class="yomi-rt">おかあさん</span><span class="yomi-rb">お母さん</span></span></span><button class="speak" type="button" data-say="お父さん、お母さん" aria-label="播放"></button><span class="zh">別人的，或當面叫</span></p>
+    <p><span class="jp">もう</span><button class="speak" type="button" data-say="もう" aria-label="播放"></button><span class="zh">已經。加ました</span></p>
+    <p><span class="jp">まだ</span><button class="speak" type="button" data-say="まだ" aria-label="播放"></button><span class="zh">還沒。還沒有說まだです</span></p>
+    <p><span class="jp">これから</span><button class="speak" type="button" data-say="これから" aria-label="播放"></button><span class="zh">接下來。加ます</span></p>
+    <p><span class="jp">いかがですか</span><button class="speak" type="button" data-say="いかがですか" aria-label="播放"></button><span class="zh">要不要</span></p>
+    <p><span class="jp">いただきます</span><button class="speak" type="button" data-say="いただきます" aria-label="播放"></button><span class="zh">我開動了</span></p>
+    <p><span class="jp">ごちそうさまでした</span><button class="speak" type="button" data-say="ごちそうさまでした" aria-label="播放"></button><span class="zh">我吃飽了</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">しつれいします</span><span class="yomi-rb">失礼します</span></span></span><button class="speak" type="button" data-say="失礼します" aria-label="播放"></button><span class="zh">打擾了</span></p>
   </div>
 </section>
 
 <section id="l8">
-  <h2>第8課　形容詞</h2>
+  <h2>第8<span class="yomi"><span class="yomi-rt">か</span><span class="yomi-rb">課</span></span>　<span class="yomi"><span class="yomi-rt">けいようし</span><span class="yomi-rb">形容詞</span></span></h2>
   <div class="note">先分な和い。否定、以及後面要不要加な，都看這一分。いい的否定是よくないです。</div>
 
   <article class="block">
-    <h3>な形容詞</h3>
+    <h3>な<span class="yomi"><span class="yomi-rt">けいようし</span><span class="yomi-rb">形容詞</span></span></h3>
     <p><span class="tag">學什麼</span>　きれい、静か、にぎやか、有名、親切、元気、暇、便利、ハンサム。</p>
     <p><span class="tag">怎麼用</span>　做結尾：です。否定：じゃありません，也可以ではありません。後面加名詞：中間加な。きれいな花。</p>
     <p><span class="tag">為什麼</span>　這一組詞尾不是い，不能改成くない。</p>
     <ul>
-      <li><span class="jp">大阪はにぎやかです。</span></li>
+      <li><span class="jp"><span class="yomi"><span class="yomi-rt">おおさか</span><span class="yomi-rb">大阪</span></span>はにぎやかです。</span></li>
       <li><span class="jp">きれいじゃありません。</span></li>
-      <li><span class="jp">有名じゃありません。</span></li>
-      <li><span class="jp">桜はきれいな花です。</span></li>
+      <li><span class="jp"><span class="yomi"><span class="yomi-rt">ゆうめい</span><span class="yomi-rb">有名</span></span>じゃありません。</span></li>
+      <li><span class="jp"><span class="yomi"><span class="yomi-rt">さくら</span><span class="yomi-rb">桜</span></span>は<span class="yomi"><span class="yomi-rt">きれいなはな</span><span class="yomi-rb">きれいな花</span></span>です。</span></li>
     </ul>
   </article>
 
   <article class="block">
-    <h3>い形容詞</h3>
+    <h3>い<span class="yomi"><span class="yomi-rt">けいようし</span><span class="yomi-rb">形容詞</span></span></h3>
     <p><span class="tag">怎麼用</span>　做結尾：です。否定：把最後的い改成く，加ないです。おもしろい變成おもしろくないです。接名詞直接接，不加な：高い山。いい等於よい，否定是よくないです。不要寫いくない。</p>
     <ul>
-      <li><span class="jp">富士山は高いです。</span></li>
-      <li><span class="jp">マカオ大学は大きいです。</span></li>
-      <li><span class="jp">その本はおもしろいです。……おもしろくないです。</span></li>
-      <li><span class="jp">寒いです。……寒くないです。</span></li>
-      <li><span class="jp">この本はいいです。＝この本はよいです。</span></li>
-      <li><span class="jp">この本はよくないです。</span>　不寫いくないです。</li>
-      <li><span class="jp">富士山は高い山です。</span>　直接接名詞。</li>
+      <li><span class="jp"><span class="yomi"><span class="yomi-rt">ふじさん</span><span class="yomi-rb">富士山</span></span>は<span class="yomi"><span class="yomi-rt">たかいです</span><span class="yomi-rb">高いです</span></span>。</span></li>
+      <li><span class="jp">マカオ<span class="yomi"><span class="yomi-rt">だいがく</span><span class="yomi-rb">大学</span></span>は<span class="yomi"><span class="yomi-rt">おおきい</span><span class="yomi-rb">大きい</span></span>です。</span></li>
+      <li><span class="jp">その<span class="yomi"><span class="yomi-rt">ほん</span><span class="yomi-rb">本</span></span>はおもしろいです。……おもしろくないです。</span></li>
+      <li><span class="jp"><span class="yomi"><span class="yomi-rt">さむい</span><span class="yomi-rb">寒い</span></span>です。……<span class="yomi"><span class="yomi-rt">さむくない</span><span class="yomi-rb">寒くない</span></span>です。</span></li>
+      <li><span class="jp">この<span class="yomi"><span class="yomi-rt">ほん</span><span class="yomi-rb">本</span></span>はいいです。＝この<span class="yomi"><span class="yomi-rt">ほん</span><span class="yomi-rb">本</span></span>はよいです。</span></li>
+      <li><span class="jp">この<span class="yomi"><span class="yomi-rt">ほん</span><span class="yomi-rb">本</span></span>はよくないです。</span>　不寫いくないです。</li>
+      <li><span class="jp"><span class="yomi"><span class="yomi-rt">ふじさん</span><span class="yomi-rb">富士山</span></span>は<span class="yomi"><span class="yomi-rt">たかい</span><span class="yomi-rb">高い</span></span><span class="yomi"><span class="yomi-rt">やまです</span><span class="yomi-rb">山です</span></span>。</span>　直接接名詞。</li>
     </ul>
   </article>
 
@@ -729,68 +740,68 @@
     <h3>程度、怎麼樣、但是</h3>
     <p>肯定用とても。否定用あまり：あまりよくないです。問感覺、後面沒有名詞，用どう。後面有名詞，用どんな，回答是形容詞加名詞。前後相反用が。前後同一個方向用そして。</p>
     <ul>
-      <li><span class="jp">きょうはとても寒いです。</span></li>
+      <li><span class="jp">きょうは<span class="yomi"><span class="yomi-rt">とてもさむいです</span><span class="yomi-rb">とても寒いです</span></span>。</span></li>
       <li><span class="jp">そのパソコンはあまりよくないです。</span></li>
-      <li><span class="jp">勉強はどうですか。……おもしろいです。</span></li>
-      <li><span class="jp">奈良はどんな町ですか。……静かな町です。</span></li>
-      <li><span class="jp">おいしいですが、高いです。</span></li>
-      <li><span class="jp">便利です。そして、きれいです。</span></li>
+      <li><span class="jp"><span class="yomi"><span class="yomi-rt">べんきょう</span><span class="yomi-rb">勉強</span></span>はどうですか。……おもしろいです。</span></li>
+      <li><span class="jp"><span class="yomi"><span class="yomi-rt">なら</span><span class="yomi-rb">奈良</span></span>はどんな<span class="yomi"><span class="yomi-rt">まち</span><span class="yomi-rb">町</span></span>ですか。……<span class="yomi"><span class="yomi-rt">しずかなまち</span><span class="yomi-rb">静かな町</span></span>です。</span></li>
+      <li><span class="jp">おいしいですが、<span class="yomi"><span class="yomi-rt">たかいです</span><span class="yomi-rb">高いです</span></span>。</span></li>
+      <li><span class="jp"><span class="yomi"><span class="yomi-rt">べんり</span><span class="yomi-rb">便利</span></span>です。そして、きれいです。</span></li>
     </ul>
     <p>あつい有兩個漢字。天氣熱是暑い，茶和湯是熱い。天氣冷是寒い，摸起來涼是冷たい。人的年紀不用古い。小是ちいさい。早起用早く，快走用速く，第9課再分開。</p>
   </article>
 
   <h3>第8課生字</h3>
   <div class="lex">
-    <p><span class="jp">きれい</span><span class="zh">漂亮、乾淨。な</span></p>
-    <p><span class="jp">静か</span><span class="kana">しずか</span><span class="zh">安靜。な</span></p>
-    <p><span class="jp">にぎやか</span><span class="zh">熱鬧。な</span></p>
-    <p><span class="jp">有名</span><span class="kana">ゆうめい</span><span class="zh">有名。な</span></p>
-    <p><span class="jp">親切</span><span class="kana">しんせつ</span><span class="zh">親切。な</span></p>
-    <p><span class="jp">元気</span><span class="kana">げんき</span><span class="zh">有精神。な</span></p>
-    <p><span class="jp">暇</span><span class="kana">ひま</span><span class="zh">有空。な</span></p>
-    <p><span class="jp">便利</span><span class="kana">べんり</span><span class="zh">方便。な</span></p>
-    <p><span class="jp">大きい</span><span class="kana">おおきい</span><span class="zh">大。い</span></p>
-    <p><span class="jp">小さい</span><span class="kana">ちいさい</span><span class="zh">小</span></p>
-    <p><span class="jp">新しい</span><span class="kana">あたらしい</span><span class="zh">新</span></p>
-    <p><span class="jp">古い</span><span class="kana">ふるい</span><span class="zh">舊。不形容年紀</span></p>
-    <p><span class="jp">いい</span><span class="zh">好。否定よくない</span></p>
-    <p><span class="jp">悪い</span><span class="kana">わるい</span><span class="zh">壞</span></p>
-    <p><span class="jp">暑い／熱い</span><span class="kana">あつい</span><span class="zh">天氣熱／東西熱</span></p>
-    <p><span class="jp">寒い／冷たい</span><span class="zh">さむい天氣冷，つめたい摸起來涼</span></p>
-    <p><span class="jp">難しい／易しい</span><span class="zh">むずかしい、やさしい</span></p>
-    <p><span class="jp">高い／安い／低い</span><span class="zh">たかい貴或高，やすい便宜，ひくい低</span></p>
-    <p><span class="jp">おもしろい／おいしい</span><span class="zh">有趣、好吃</span></p>
-    <p><span class="jp">忙しい／楽しい</span><span class="zh">いそがしい、たのしい</span></p>
-    <p><span class="jp">白い／黒い／赤い／青い</span><span class="zh">しろい、くろい、あかい、あおい</span></p>
-    <p><span class="jp">桜</span><span class="kana">さくら</span><span class="zh">櫻花</span></p>
-    <p><span class="jp">山／町</span><span class="zh">やま、まち</span></p>
-    <p><span class="jp">食べ物</span><span class="kana">たべもの</span><span class="zh">食物</span></p>
-    <p><span class="jp">生活／仕事</span><span class="zh">せいかつ、しごと</span></p>
-    <p><span class="jp">どう／どんな</span><span class="zh">怎麼樣／什麼樣的</span></p>
-    <p><span class="jp">とても／あまり</span><span class="zh">很，接肯定／不太，接否定</span></p>
-    <p><span class="jp">そして／が</span><span class="zh">而且／但是</span></p>
+    <p><span class="jp">きれい</span><button class="speak" type="button" data-say="きれい" aria-label="播放"></button><span class="zh">漂亮、乾淨。な</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">しずか</span><span class="yomi-rb">静か</span></span></span><button class="speak" type="button" data-say="静か" aria-label="播放"></button><span class="zh">安靜。な</span></p>
+    <p><span class="jp">にぎやか</span><button class="speak" type="button" data-say="にぎやか" aria-label="播放"></button><span class="zh">熱鬧。な</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">ゆうめい</span><span class="yomi-rb">有名</span></span></span><button class="speak" type="button" data-say="有名" aria-label="播放"></button><span class="zh">有名。な</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">しんせつ</span><span class="yomi-rb">親切</span></span></span><button class="speak" type="button" data-say="親切" aria-label="播放"></button><span class="zh">親切。な</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">げんき</span><span class="yomi-rb">元気</span></span></span><button class="speak" type="button" data-say="元気" aria-label="播放"></button><span class="zh">有精神。な</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">ひま</span><span class="yomi-rb">暇</span></span></span><button class="speak" type="button" data-say="暇" aria-label="播放"></button><span class="zh">有空。な</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">べんり</span><span class="yomi-rb">便利</span></span></span><button class="speak" type="button" data-say="便利" aria-label="播放"></button><span class="zh">方便。な</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">おおきい</span><span class="yomi-rb">大きい</span></span></span><button class="speak" type="button" data-say="大きい" aria-label="播放"></button><span class="zh">大。い</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">ちいさい</span><span class="yomi-rb">小さい</span></span></span><button class="speak" type="button" data-say="小さい" aria-label="播放"></button><span class="zh">小</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">あたらしい</span><span class="yomi-rb">新しい</span></span></span><button class="speak" type="button" data-say="新しい" aria-label="播放"></button><span class="zh">新</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">ふるい</span><span class="yomi-rb">古い</span></span></span><button class="speak" type="button" data-say="古い" aria-label="播放"></button><span class="zh">舊。不形容年紀</span></p>
+    <p><span class="jp">いい</span><button class="speak" type="button" data-say="いい" aria-label="播放"></button><span class="zh">好。否定よくない</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">わるい</span><span class="yomi-rb">悪い</span></span></span><button class="speak" type="button" data-say="悪い" aria-label="播放"></button><span class="zh">壞</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">あつい</span><span class="yomi-rb">暑い</span></span>／<span class="yomi"><span class="yomi-rt">あつい</span><span class="yomi-rb">熱い</span></span></span><button class="speak" type="button" data-say="暑い、熱い" aria-label="播放"></button><span class="zh">天氣熱／東西熱</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">さむい</span><span class="yomi-rb">寒い</span></span>／<span class="yomi"><span class="yomi-rt">つめたい</span><span class="yomi-rb">冷たい</span></span></span><button class="speak" type="button" data-say="寒い、冷たい" aria-label="播放"></button><span class="zh">さむい天氣冷，つめたい摸起來涼</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">むずかしい</span><span class="yomi-rb">難しい</span></span>／<span class="yomi"><span class="yomi-rt">やさしい</span><span class="yomi-rb">易しい</span></span></span><button class="speak" type="button" data-say="難しい、易しい" aria-label="播放"></button><span class="zh">むずかしい、やさしい</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">たかい</span><span class="yomi-rb">高い</span></span>／<span class="yomi"><span class="yomi-rt">やすい</span><span class="yomi-rb">安い</span></span>／<span class="yomi"><span class="yomi-rt">ひくい</span><span class="yomi-rb">低い</span></span></span><button class="speak" type="button" data-say="高い、安い、低い" aria-label="播放"></button><span class="zh">たかい貴或高，やすい便宜，ひくい低</span></p>
+    <p><span class="jp">おもしろい／おいしい</span><button class="speak" type="button" data-say="おもしろい、おいしい" aria-label="播放"></button><span class="zh">有趣、好吃</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">いそがしい</span><span class="yomi-rb">忙しい</span></span>／<span class="yomi"><span class="yomi-rt">たのしい</span><span class="yomi-rb">楽しい</span></span></span><button class="speak" type="button" data-say="忙しい、楽しい" aria-label="播放"></button><span class="zh">いそがしい、たのしい</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">しろい</span><span class="yomi-rb">白い</span></span>／<span class="yomi"><span class="yomi-rt">くろい</span><span class="yomi-rb">黒い</span></span>／<span class="yomi"><span class="yomi-rt">あかい</span><span class="yomi-rb">赤い</span></span>／<span class="yomi"><span class="yomi-rt">あおい</span><span class="yomi-rb">青い</span></span></span><button class="speak" type="button" data-say="白い、黒い、赤い、青い" aria-label="播放"></button><span class="zh">しろい、くろい、あかい、あおい</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">さくら</span><span class="yomi-rb">桜</span></span></span><button class="speak" type="button" data-say="桜" aria-label="播放"></button><span class="zh">櫻花</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">やま</span><span class="yomi-rb">山</span></span>／<span class="yomi"><span class="yomi-rt">まち</span><span class="yomi-rb">町</span></span></span><button class="speak" type="button" data-say="山、町" aria-label="播放"></button><span class="zh">やま、まち</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">たべもの</span><span class="yomi-rb">食べ物</span></span></span><button class="speak" type="button" data-say="食べ物" aria-label="播放"></button><span class="zh">食物</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">せいかつ</span><span class="yomi-rb">生活</span></span>／<span class="yomi"><span class="yomi-rt">しごと</span><span class="yomi-rb">仕事</span></span></span><button class="speak" type="button" data-say="生活、仕事" aria-label="播放"></button><span class="zh">せいかつ、しごと</span></p>
+    <p><span class="jp">どう／どんな</span><button class="speak" type="button" data-say="どう、どんな" aria-label="播放"></button><span class="zh">怎麼樣／什麼樣的</span></p>
+    <p><span class="jp">とても／あまり</span><button class="speak" type="button" data-say="とても、あまり" aria-label="播放"></button><span class="zh">很，接肯定／不太，接否定</span></p>
+    <p><span class="jp">そして／が</span><button class="speak" type="button" data-say="そして、が" aria-label="播放"></button><span class="zh">而且／但是</span></p>
   </div>
 </section>
 
 <section id="l9">
-  <h2>第9課　好き、わかります、から</h2>
+  <h2>第9<span class="yomi"><span class="yomi-rt">か</span><span class="yomi-rb">課</span></span>　<span class="yomi"><span class="yomi-rt">すき</span><span class="yomi-rb">好き</span></span>、わかります、から</h2>
   <div class="note">對象一律用が。原因放前面，用から。問原因用どうして。不要寫だから。</div>
 
   <article class="block">
-    <h3>文法1　イタリア料理が好きです</h3>
+    <h3><span class="yomi"><span class="yomi-rt">ぶんぽう</span><span class="yomi-rb">文法</span></span>1　<span class="yomi"><span class="yomi-rt">イタリアりょうり</span><span class="yomi-rb">イタリア料理</span></span>が<span class="yomi"><span class="yomi-rt">すきです</span><span class="yomi-rb">好きです</span></span></h3>
     <p><span class="tag">學什麼</span>　喜歡、討厭、擅長、不擅長、懂、有。</p>
     <p><span class="tag">怎麼用</span>　對象加が，不加を。好き、嫌い、上手、下手用です，否定用じゃありません。わかります的否定是わかりません。あります的否定是ありません。あります除了「擁有」，考試、約定、事情、時間也可以用。</p>
     <p><span class="tag">為什麼</span>　這一課不把這些對象當を。日本語をわかります、スポーツを好きです都錯。</p>
     <ul>
-      <li><span class="jp">わたしはイタリア料理が好きです。</span></li>
-      <li><span class="jp">わたしはスポーツが嫌いです。</span></li>
-      <li><span class="jp">わたしは料理が上手です。</span>　否定：上手じゃありません。</li>
-      <li><span class="jp">わたしは料理が下手です。</span></li>
-      <li><span class="jp">わたしは日本語がわかります。</span>　否定：わかりません。</li>
-      <li><span class="jp">わたしは車があります。</span>　否定：ありません。</li>
-      <li><span class="jp">日曜日に試験があります。</span>　有安排，也用あります。</li>
-      <li><span class="jp">ダンスが好きですか。……いいえ、好きじゃありません。</span></li>
-      <li><span class="jp">カラオケが好きですか。……いいえ、あまり好きじゃありません。</span></li>
+      <li><span class="jp">わたしは<span class="yomi"><span class="yomi-rt">イタリアりょうり</span><span class="yomi-rb">イタリア料理</span></span>が<span class="yomi"><span class="yomi-rt">すきです</span><span class="yomi-rb">好きです</span></span>。</span></li>
+      <li><span class="jp">わたしはスポーツが<span class="yomi"><span class="yomi-rt">きらい</span><span class="yomi-rb">嫌い</span></span>です。</span></li>
+      <li><span class="jp">わたしは<span class="yomi"><span class="yomi-rt">りょうり</span><span class="yomi-rb">料理</span></span>が<span class="yomi"><span class="yomi-rt">じょうず</span><span class="yomi-rb">上手</span></span>です。</span>　否定：上手じゃありません。</li>
+      <li><span class="jp">わたしは<span class="yomi"><span class="yomi-rt">りょうり</span><span class="yomi-rb">料理</span></span>が<span class="yomi"><span class="yomi-rt">へた</span><span class="yomi-rb">下手</span></span>です。</span></li>
+      <li><span class="jp">わたしは<span class="yomi"><span class="yomi-rt">にほんご</span><span class="yomi-rb">日本語</span></span>がわかります。</span>　否定：わかりません。</li>
+      <li><span class="jp">わたしは<span class="yomi"><span class="yomi-rt">くるま</span><span class="yomi-rb">車</span></span>があります。</span>　否定：ありません。</li>
+      <li><span class="jp"><span class="yomi"><span class="yomi-rt">にちようび</span><span class="yomi-rb">日曜日</span></span>に<span class="yomi"><span class="yomi-rt">しけん</span><span class="yomi-rb">試験</span></span>があります。</span>　有安排，也用あります。</li>
+      <li><span class="jp"><span class="yomi"><span class="yomi-rt">ダンスがすきですか</span><span class="yomi-rb">ダンスが好きですか</span></span>。……<span class="yomi"><span class="yomi-rt">いいえすきじゃありません</span><span class="yomi-rb">いいえ、好きじゃありません</span></span>。</span></li>
+      <li><span class="jp">カラオケが<span class="yomi"><span class="yomi-rt">すきです</span><span class="yomi-rb">好きです</span></span>か。……いいえ、<span class="yomi"><span class="yomi-rt">あまりすきじゃありません</span><span class="yomi-rb">あまり好きじゃありません</span></span>。</span></li>
     </ul>
   </article>
 
@@ -798,28 +809,28 @@
     <h3>文法2　程度</h3>
     <p><span class="tag">怎麼用</span>　先看肯定還是否定。懂：肯定用よく、だいたい、少し，否定用あまり、全然。有：肯定用たくさん、少し，否定用あまり、全然。少し、あまり、全然也可以放在形容詞前面。とても配形容詞，包括好きです。全然和あまり不能配肯定。</p>
     <ul>
-      <li><span class="jp">わたしは日本語が少しわかります。</span></li>
-      <li><span class="jp">英語がよくわかります。</span></li>
-      <li><span class="jp">漢字があまりわかりません。</span></li>
-      <li><span class="jp">フランス語が全然わかりません。</span></li>
-      <li><span class="jp">お金がたくさんあります。</span></li>
-      <li><span class="jp">きょうは少し寒いです。</span></li>
-      <li><span class="jp">あの映画は全然おもしろくないです。</span></li>
-      <li><span class="jp">日本料理がとても好きです。</span></li>
-      <li><span class="jp">どんなスポーツが好きですか。……野球が好きです。</span>　問種類用どんな。</li>
+      <li><span class="jp">わたしは<span class="yomi"><span class="yomi-rt">にほんご</span><span class="yomi-rb">日本語</span></span>が<span class="yomi"><span class="yomi-rt">すこしわかります</span><span class="yomi-rb">少しわかります</span></span>。</span></li>
+      <li><span class="jp"><span class="yomi"><span class="yomi-rt">えいご</span><span class="yomi-rb">英語</span></span>がよくわかります。</span></li>
+      <li><span class="jp"><span class="yomi"><span class="yomi-rt">かんじ</span><span class="yomi-rb">漢字</span></span>があまりわかりません。</span></li>
+      <li><span class="jp"><span class="yomi"><span class="yomi-rt">フランスご</span><span class="yomi-rb">フランス語</span></span>が<span class="yomi"><span class="yomi-rt">ぜんぜんわかりません</span><span class="yomi-rb">全然わかりません</span></span>。</span></li>
+      <li><span class="jp"><span class="yomi"><span class="yomi-rt">おかね</span><span class="yomi-rb">お金</span></span>がたくさんあります。</span></li>
+      <li><span class="jp">きょうは<span class="yomi"><span class="yomi-rt">すこし</span><span class="yomi-rb">少し</span></span><span class="yomi"><span class="yomi-rt">さむい</span><span class="yomi-rb">寒い</span></span>です。</span></li>
+      <li><span class="jp">あの<span class="yomi"><span class="yomi-rt">えいが</span><span class="yomi-rb">映画</span></span>は<span class="yomi"><span class="yomi-rt">ぜんぜん</span><span class="yomi-rb">全然</span></span>おもしろくないです。</span></li>
+      <li><span class="jp"><span class="yomi"><span class="yomi-rt">にほんりょうり</span><span class="yomi-rb">日本料理</span></span>が<span class="yomi"><span class="yomi-rt">とてもすきです</span><span class="yomi-rb">とても好きです</span></span>。</span></li>
+      <li><span class="jp">どんなスポーツが<span class="yomi"><span class="yomi-rt">すきです</span><span class="yomi-rb">好きです</span></span>か。……<span class="yomi"><span class="yomi-rt">やきゅう</span><span class="yomi-rb">野球</span></span>が<span class="yomi"><span class="yomi-rt">すきです</span><span class="yomi-rb">好きです</span></span>。</span>　問種類用どんな。</li>
     </ul>
   </article>
 
   <article class="block">
-    <h3>文法3　から、どうして</h3>
+    <h3><span class="yomi"><span class="yomi-rt">ぶんぽう</span><span class="yomi-rb">文法</span></span>3　から、どうして</h3>
     <p><span class="tag">怎麼用</span>　原因在前。名詞：誕生日ですから。動詞：ません、ます、ました後面加から。い形容詞：寒いですから。句子裡已經有です，就在です後面加から：忙しいですから。な形容詞用詞幹：好きですから。問：どうして…か。回答用から。</p>
     <p><span class="tag">為什麼</span>　から接在原因後面。だから這一課沒有學。</p>
     <ul>
-      <li><span class="jp">きょうは子どもの誕生日ですから、早く帰ります。</span></li>
-      <li><span class="jp">時間がありませんから。</span></li>
-      <li><span class="jp">寒いですから。</span></li>
-      <li><span class="jp">映画が好きですから、毎晩見ます。</span></li>
-      <li><span class="jp">どうして京都へ行きませんか。……約束がありますから。</span></li>
+      <li><span class="jp">きょうは<span class="yomi"><span class="yomi-rt">こども</span><span class="yomi-rb">子ども</span></span>の<span class="yomi"><span class="yomi-rt">たんじょうび</span><span class="yomi-rb">誕生日</span></span>ですから、<span class="yomi"><span class="yomi-rt">はやく</span><span class="yomi-rb">早く</span></span><span class="yomi"><span class="yomi-rt">かえります</span><span class="yomi-rb">帰ります</span></span>。</span></li>
+      <li><span class="jp"><span class="yomi"><span class="yomi-rt">じかん</span><span class="yomi-rb">時間</span></span>がありませんから。</span></li>
+      <li><span class="jp"><span class="yomi"><span class="yomi-rt">さむい</span><span class="yomi-rb">寒い</span></span>ですから。</span></li>
+      <li><span class="jp"><span class="yomi"><span class="yomi-rt">えいが</span><span class="yomi-rb">映画</span></span>が<span class="yomi"><span class="yomi-rt">すきです</span><span class="yomi-rb">好きです</span></span>から、<span class="yomi"><span class="yomi-rt">まいばんみます</span><span class="yomi-rb">毎晩見ます</span></span>。</span></li>
+      <li><span class="jp">どうして<span class="yomi"><span class="yomi-rt">きょうと</span><span class="yomi-rb">京都</span></span>へ<span class="yomi"><span class="yomi-rt">いきませんか</span><span class="yomi-rb">行きませんか</span></span>。……<span class="yomi"><span class="yomi-rt">やくそくがありますから</span><span class="yomi-rb">約束がありますから</span></span>。</span></li>
     </ul>
     <p>早く起きます是「早」。速く行きます是「快」。兩個都讀はやく，漢字看中文。</p>
   </article>
@@ -828,48 +839,118 @@
     <h3>丈夫、妻子，和拒絕</h3>
     <p>問別人用ご主人、奥さん。說自己的丈夫用夫，也可以說主人。自己的妻子用妻，也可以說家内。和父、母同一套。</p>
     <ul>
-      <li><span class="jp">どうしてご主人はテニスをしませんか。……夫はスポーツが嫌いですから。</span></li>
+      <li><span class="jp">どうして<span class="yomi"><span class="yomi-rt">ごしゅじん</span><span class="yomi-rb">ご主人</span></span>はテニスをしませんか。……<span class="yomi"><span class="yomi-rt">おっとはスポーツがきらいですから</span><span class="yomi-rb">夫はスポーツが嫌いですから</span></span>。</span></li>
     </ul>
     <p>被邀請時的順序：いっしょにいかがですか。想拒絕先說ちょっと。然後残念ですが、原因から。最後また今度お願いします。請別人借東西只背：貸してください。……いいですよ。</p>
     <ul>
       <li><span class="jp">クラシックのコンサート、いっしょにいかがですか。</span></li>
-      <li><span class="jp">金曜日の晩はちょっと……。</span></li>
-      <li><span class="jp">残念ですが、友達と約束がありますから。</span></li>
-      <li><span class="jp">また今度お願いします。</span></li>
-      <li><span class="jp">貸してください。……いいですよ。</span></li>
+      <li><span class="jp"><span class="yomi"><span class="yomi-rt">きんようび</span><span class="yomi-rb">金曜日</span></span>の<span class="yomi"><span class="yomi-rt">ばん</span><span class="yomi-rb">晩</span></span>はちょっと……。</span></li>
+      <li><span class="jp"><span class="yomi"><span class="yomi-rt">ざんねんですが</span><span class="yomi-rb">残念ですが</span></span>、<span class="yomi"><span class="yomi-rt">ともだち</span><span class="yomi-rb">友達</span></span>と<span class="yomi"><span class="yomi-rt">やくそくがありますから</span><span class="yomi-rb">約束がありますから</span></span>。</span></li>
+      <li><span class="jp"><span class="yomi"><span class="yomi-rt">またこんどおねがいします</span><span class="yomi-rb">また今度お願いします</span></span>。</span></li>
+      <li><span class="jp"><span class="yomi"><span class="yomi-rt">かしてください</span><span class="yomi-rb">貸してください</span></span>。……いいですよ。</span></li>
     </ul>
   </article>
 
   <h3>第9課生字</h3>
   <div class="lex">
-    <p><span class="jp">好き／嫌い</span><span class="zh">すき、きらい。對象用が</span></p>
-    <p><span class="jp">上手／下手</span><span class="zh">じょうず、へた。對象用が</span></p>
-    <p><span class="jp">わかります</span><span class="zh">懂。對象用が</span></p>
-    <p><span class="jp">あります</span><span class="zh">有；也表示有安排</span></p>
-    <p><span class="jp">料理／飲み物</span><span class="zh">りょうり、のみもの</span></p>
-    <p><span class="jp">野球／旅行／音楽／歌</span><span class="zh">やきゅう、りょこう、おんがく、うた</span></p>
-    <p><span class="jp">漢字／平仮名／片仮名</span><span class="zh">かんじ、ひらがな、かたかな</span></p>
-    <p><span class="jp">時間／用事／約束</span><span class="zh">じかん、ようじ、やくそく</span></p>
-    <p><span class="jp">ご主人／夫／主人</span><span class="zh">別人的丈夫／自己的丈夫</span></p>
-    <p><span class="jp">奥さん／妻／家内</span><span class="zh">別人的妻子／自己的妻子</span></p>
-    <p><span class="jp">子供</span><span class="kana">こども</span><span class="zh">小孩</span></p>
-    <p><span class="jp">よく／だいたい／少し</span><span class="zh">很懂、大致、一點。接肯定</span></p>
-    <p><span class="jp">たくさん</span><span class="zh">很多。接あります</span></p>
-    <p><span class="jp">あまり／全然</span><span class="zh">不太、完全。接否定</span></p>
-    <p><span class="jp">から／どうして</span><span class="zh">因為／為什麼</span></p>
-    <p><span class="jp">早く／速く</span><span class="kana">はやく</span><span class="zh">早／快</span></p>
-    <p><span class="jp">残念</span><span class="kana">ざんねん</span><span class="zh">真可惜</span></p>
-    <p><span class="jp">スポーツ／ダンス／カラオケ</span><span class="zh">運動、跳舞、卡拉OK</span></p>
-    <p><span class="jp">コンサート／チケット</span><span class="zh">音樂會、演唱會的票</span></p>
-    <p><span class="jp">アルバイト</span><span class="zh">打工</span></p>
-    <p><span class="jp">また今度お願いします</span><span class="zh">下次再約我</span></p>
-    <p><span class="jp">貸してください</span><span class="kana">かしてください</span><span class="zh">請借給我。回答いいですよ</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">すき</span><span class="yomi-rb">好き</span></span>／<span class="yomi"><span class="yomi-rt">きらい</span><span class="yomi-rb">嫌い</span></span></span><button class="speak" type="button" data-say="好き、嫌い" aria-label="播放"></button><span class="zh">すき、きらい。對象用が</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">じょうず</span><span class="yomi-rb">上手</span></span>／<span class="yomi"><span class="yomi-rt">へた</span><span class="yomi-rb">下手</span></span></span><button class="speak" type="button" data-say="上手、下手" aria-label="播放"></button><span class="zh">じょうず、へた。對象用が</span></p>
+    <p><span class="jp">わかります</span><button class="speak" type="button" data-say="わかります" aria-label="播放"></button><span class="zh">懂。對象用が</span></p>
+    <p><span class="jp">あります</span><button class="speak" type="button" data-say="あります" aria-label="播放"></button><span class="zh">有；也表示有安排</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">りょうり</span><span class="yomi-rb">料理</span></span>／<span class="yomi"><span class="yomi-rt">のみもの</span><span class="yomi-rb">飲み物</span></span></span><button class="speak" type="button" data-say="料理、飲み物" aria-label="播放"></button><span class="zh">りょうり、のみもの</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">やきゅう</span><span class="yomi-rb">野球</span></span>／<span class="yomi"><span class="yomi-rt">りょこう</span><span class="yomi-rb">旅行</span></span>／<span class="yomi"><span class="yomi-rt">おんがく</span><span class="yomi-rb">音楽</span></span>／<span class="yomi"><span class="yomi-rt">うた</span><span class="yomi-rb">歌</span></span></span><button class="speak" type="button" data-say="野球、旅行、音楽、歌" aria-label="播放"></button><span class="zh">やきゅう、りょこう、おんがく、うた</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">かんじ</span><span class="yomi-rb">漢字</span></span>／<span class="yomi"><span class="yomi-rt">ひらがな</span><span class="yomi-rb">平仮名</span></span>／<span class="yomi"><span class="yomi-rt">かたかな</span><span class="yomi-rb">片仮名</span></span></span><button class="speak" type="button" data-say="漢字、平仮名、片仮名" aria-label="播放"></button><span class="zh">かんじ、ひらがな、かたかな</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">じかん</span><span class="yomi-rb">時間</span></span>／<span class="yomi"><span class="yomi-rt">ようじ</span><span class="yomi-rb">用事</span></span>／<span class="yomi"><span class="yomi-rt">やくそく</span><span class="yomi-rb">約束</span></span></span><button class="speak" type="button" data-say="時間、用事、約束" aria-label="播放"></button><span class="zh">じかん、ようじ、やくそく</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">ごしゅじん</span><span class="yomi-rb">ご主人</span></span>／<span class="yomi"><span class="yomi-rt">おっと</span><span class="yomi-rb">夫</span></span>／<span class="yomi"><span class="yomi-rt">しゅじん</span><span class="yomi-rb">主人</span></span></span><button class="speak" type="button" data-say="ご主人、夫、主人" aria-label="播放"></button><span class="zh">別人的丈夫／自己的丈夫</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">おくさん</span><span class="yomi-rb">奥さん</span></span>／<span class="yomi"><span class="yomi-rt">つま</span><span class="yomi-rb">妻</span></span>／<span class="yomi"><span class="yomi-rt">かない</span><span class="yomi-rb">家内</span></span></span><button class="speak" type="button" data-say="奥さん、妻、家内" aria-label="播放"></button><span class="zh">別人的妻子／自己的妻子</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">こども</span><span class="yomi-rb">子供</span></span></span><button class="speak" type="button" data-say="子供" aria-label="播放"></button><span class="zh">小孩</span></p>
+    <p><span class="jp">よく／だいたい／<span class="yomi"><span class="yomi-rt">すこし</span><span class="yomi-rb">少し</span></span></span><button class="speak" type="button" data-say="よく、だいたい、少し" aria-label="播放"></button><span class="zh">很懂、大致、一點。接肯定</span></p>
+    <p><span class="jp">たくさん</span><button class="speak" type="button" data-say="たくさん" aria-label="播放"></button><span class="zh">很多。接あります</span></p>
+    <p><span class="jp">あまり／<span class="yomi"><span class="yomi-rt">ぜんぜん</span><span class="yomi-rb">全然</span></span></span><button class="speak" type="button" data-say="あまり、全然" aria-label="播放"></button><span class="zh">不太、完全。接否定</span></p>
+    <p><span class="jp">から／どうして</span><button class="speak" type="button" data-say="から、どうして" aria-label="播放"></button><span class="zh">因為／為什麼</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">はやく</span><span class="yomi-rb">早く</span></span>／<span class="yomi"><span class="yomi-rt">はやく</span><span class="yomi-rb">速く</span></span></span><button class="speak" type="button" data-say="早く、速く" aria-label="播放"></button><span class="zh">早／快</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">ざんねん</span><span class="yomi-rb">残念</span></span></span><button class="speak" type="button" data-say="残念" aria-label="播放"></button><span class="zh">真可惜</span></p>
+    <p><span class="jp">スポーツ／ダンス／カラオケ</span><button class="speak" type="button" data-say="スポーツ、ダンス、カラオケ" aria-label="播放"></button><span class="zh">運動、跳舞、卡拉OK</span></p>
+    <p><span class="jp">コンサート／チケット</span><button class="speak" type="button" data-say="コンサート、チケット" aria-label="播放"></button><span class="zh">音樂會、演唱會的票</span></p>
+    <p><span class="jp">アルバイト</span><button class="speak" type="button" data-say="アルバイト" aria-label="播放"></button><span class="zh">打工</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">またこんどおねがいします</span><span class="yomi-rb">また今度お願いします</span></span></span><button class="speak" type="button" data-say="また今度お願いします" aria-label="播放"></button><span class="zh">下次再約我</span></p>
+    <p><span class="jp"><span class="yomi"><span class="yomi-rt">かしてください</span><span class="yomi-rb">貸してください</span></span></span><button class="speak" type="button" data-say="貸してください" aria-label="播放"></button><span class="zh">請借給我。回答いいですよ</span></p>
   </div>
 </section>
 
 </main>
 <footer>
-  <p>生字和句型按第1至9課的課件。單詞頁只考第5至9課的寫法。其餘題用第1至9課。練習在 <a href="final.html">期末練習</a>。</p>
+  <p>漢字上面是讀音。生字右邊可以播放。手機請關掉靜音。練習在 <a href="final.html">期末練習</a>。</p>
 </footer>
+<div class="toast" id="toast"></div>
+<script>
+const SPEAKER = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9v6h4l5 4V5L7 9H3zm13.5 3a4.5 4.5 0 0 0-2.5-4.03v8.06A4.5 4.5 0 0 0 16.5 12zM14 3.23v2.06a7 7 0 0 1 0 13.42v2.06a9 9 0 0 0 0-17.54z"/></svg>';
+let voice = null, phoneAudio = null, audioToken = 0, speakToken = 0;
+function isPhone() {
+  const ua = navigator.userAgent || "";
+  return /Android|iPhone|iPad|iPod/i.test(ua) || (/Macintosh/i.test(ua) && navigator.maxTouchPoints > 1);
+}
+function pickVoice() {
+  const list = window.speechSynthesis ? window.speechSynthesis.getVoices() : [];
+  voice = list.find(v => /ja[-_]JP/i.test(v.lang)) || list.find(v => /^ja/i.test(v.lang)) || null;
+}
+if ("speechSynthesis" in window) {
+  pickVoice();
+  window.speechSynthesis.onvoiceschanged = pickVoice;
+}
+function toast(msg) {
+  const t = document.getElementById("toast");
+  t.textContent = msg; t.style.display = "block";
+  clearTimeout(toast._h);
+  toast._h = setTimeout(() => { t.style.display = "none"; }, 2600);
+}
+function speakDesktop(text, btn) {
+  if (!("speechSynthesis" in window)) { toast("這個瀏覽器不能朗讀。"); if (btn) btn.classList.remove("on"); return; }
+  const synth = window.speechSynthesis;
+  pickVoice();
+  const token = ++speakToken;
+  synth.resume(); synth.cancel();
+  const u = new SpeechSynthesisUtterance(text);
+  u.lang = "ja-JP"; u.rate = 0.92; if (voice) u.voice = voice;
+  u.onend = () => { if (token === speakToken && btn) btn.classList.remove("on"); };
+  u.onerror = () => { if (token === speakToken && btn) btn.classList.remove("on"); };
+  synth.speak(u);
+}
+function ttsUrl(text) {
+  return "https://translate.google.com/translate_tts?ie=UTF-8&client=tw-ob&tl=ja&q=" + encodeURIComponent(text);
+}
+function speakPhone(text, btn) {
+  const token = audioToken;
+  const a = new Audio();
+  a.referrerPolicy = "no-referrer";
+  a.preload = "auto";
+  a.src = ttsUrl(text);
+  phoneAudio = a;
+  a.onended = () => { if (token === audioToken && btn) btn.classList.remove("on"); };
+  a.onerror = () => { if (token === audioToken) speakDesktop(text, btn); };
+  const p = a.play();
+  if (p && p.catch) p.catch(() => { if (token === audioToken) speakDesktop(text, btn); });
+}
+function stopSpeak() {
+  audioToken++; speakToken++;
+  if (phoneAudio) { phoneAudio.pause(); phoneAudio.src = ""; phoneAudio = null; }
+  if ("speechSynthesis" in window) speechSynthesis.cancel();
+  document.querySelectorAll("button.speak.on").forEach(b => b.classList.remove("on"));
+}
+function speak(text, btn) {
+  stopSpeak();
+  if (btn) btn.classList.add("on");
+  const jaVoice = voice && /^ja/i.test(voice.lang);
+  if (!isPhone() || jaVoice) speakDesktop(text, btn);
+  else speakPhone(text, btn);
+}
+document.querySelectorAll("button.speak").forEach(b => { b.innerHTML = SPEAKER; });
+document.body.addEventListener("click", (e) => {
+  const btn = e.target.closest("button.speak");
+  if (!btn) return;
+  if (btn.classList.contains("on")) { stopSpeak(); return; }
+  speak(btn.getAttribute("data-say") || "", btn);
+});
+</script>
 </body>
 </html>
