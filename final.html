@@ -41,9 +41,10 @@
   nav.bar .inner { max-width: 1080px; margin: 0 auto; padding: 8px 16px; display: flex; gap: 8px; overflow-x: auto; }
   nav.bar a { flex: 0 0 auto; text-decoration: none; color: var(--ink); background: var(--card); border: 1px solid var(--line); border-radius: 999px; padding: 8px 12px; font-size: 14px; }
   main { padding: 18px 16px 80px; }
-  section { margin: 0 0 28px; }
+  section { margin: 0 0 28px; scroll-margin-top: 58px; }
+  .chips a { text-decoration: none; color: var(--ink); background: var(--card); border: 1px solid var(--line); border-radius: 999px; padding: 8px 12px; font-size: 14px; }
   .block, .q, .flash, .dlg, .vcard { background: var(--card); border: 1px solid var(--line); border-radius: 16px; box-shadow: var(--shadow); }
-  .block, .dlg, .q { padding: 14px 16px; margin: 10px 0; }
+  .block, .dlg, .q { padding: 14px 16px; margin: 10px 0; scroll-margin-top: 58px; }
   .note { background: var(--teal-soft); border-radius: 14px; padding: 12px 14px; margin: 10px 0; }
   .warn { background: #fbf1e6; border-radius: 14px; padding: 12px 14px; margin: 10px 0; }
   .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(270px, 1fr)); gap: 10px; }
@@ -99,7 +100,7 @@
 <header class="top" id="top">
   <p class="eyebrow">University of Macau · JAPN1004 · 2026/2027 Semester 1</p>
   <h1>第1–9課　考試練習</h1>
-  <p class="lede">單詞頁只從第5–9課抽題，形式和期中一樣：漢字、平假名、片假名。其餘題型用第1–9課。超出這個範圍的說法會判錯。可以一直出新的一份。<a href="index.html">第1–4課</a>　<a href="quiz3.html">Quiz 3</a>　<a href="quiz4.html">Quiz 4</a></p>
+  <p class="lede">單詞頁只從第5–9課抽題，形式和期中一樣：漢字、平假名、片假名。其餘題型用第1–9課。每一種題型的做法在「題型」。超出這個範圍的說法會判錯。可以一直出新的一份。<a href="index.html">第1–4課</a>　<a href="quiz3.html">Quiz 3</a>　<a href="quiz4.html">Quiz 4</a></p>
   <div class="meta">
     <span class="pill">單詞 <strong>第5–9課</strong></span>
     <span class="pill">其他題 <strong>第1–9課</strong></span>
@@ -110,6 +111,7 @@
 <nav class="bar" aria-label="頁內導覽">
   <div class="inner">
     <a href="#quiz">開始練習</a>
+    <a href="#types">題型</a>
     <a href="#scope">範圍</a>
     <a href="#l9">第9課</a>
     <a href="#cards">生字</a>
@@ -142,6 +144,7 @@ function addRuby(surface, reading) {
 }
 EXTRA_PAIRS.forEach(pair => addRuby(pair[0], pair[1]));
 VOCAB.forEach(it => { if (it.kanji) addRuby(it.kanji, it.kana); });
+addRuby("3月3日", "さんがつみっか");
 RUBY.sort((a, b) => b[0].length - a[0].length);
 
 let voice = null, voiceReady = false, phoneAudio = null, audioToken = 0, speakToken = 0;
@@ -372,6 +375,176 @@ function renderScope() {
       <tr><td>な</td><td>な形容詞接名詞</td><td class="jp">${jpHtml("きれいな花です。")}</td></tr>
     </tbody></table></div>
   </section>`;
+}
+function typeBlock(id, title, lesson, pool, p, ex) {
+  const btn = pool
+    ? `<p><button class="btn" type="button" data-drill="${pool}">練這個題型</button></p>`
+    : `<p>這種句子在「開始練習」裡，選完整一份或只練其餘題型。</p>`;
+  return `<div class="block" id="${id}"><h3>${esc(title)}</h3><p class="lesson-kicker">${esc(lesson)}</p><p>${p}</p>${examplesHTML(ex)}${btn}</div>`;
+}
+function renderTypes() {
+  const blocks = [
+    typeBlock("t-kanji", "一、寫漢字", "單詞頁。只從第5–9課出。形式和期中一樣。", "kanji",
+      "看平假名，寫課本的漢字。動詞寫ます形。貸します是借給別人，借ります是向別人借。あつい要看中文：天氣是暑い，茶和湯是熱い。",
+      [["がっこう", "學校"], ["かします", "借給別人：貸します"], ["かります", "向別人借：借ります"], ["しずか", "静か"], ["やくそく", "約束"]]),
+    typeBlock("t-hira", "二、寫平假名", "單詞頁。只從第5–9課出。", "hira",
+      "看漢字，寫平假名。長音的う、お，和小っ，都要寫出來。小さい是ちいさい，不是ちっさい。切符是きっぷ。消しゴム是けしゴム。日期的特別讀音也在這一題。",
+      [["4月", "しがつ"], ["7月", "しちがつ"], ["9月", "くがつ"], ["1日", "ついたち"], ["20日", "はつか"], ["小さい", "ちいさい"], ["切符", "きっぷ"]]),
+    typeBlock("t-kata", "三、寫片假名", "單詞頁。只從第5–9課出。", "kata",
+      "看中文，寫片假名。長音用ー。手機是ケータイ。車票切符是平假名題，演唱會的票才是チケット。",
+      [["ケータイ", "手機"], ["メール", "電子郵件"], ["ホッチキス", "釘書機"], ["チケット", "演唱會、電影的票"], ["アルバイト", "打工"]]),
+    typeBlock("t-noun", "四、名詞句", "第1課。不在單詞頁，其餘題型會考。", "",
+      "N1はN2です。否定是じゃありません，也可以寫ではありません。問句加か。肯定可以答はい、そうです，或はい、Nです。否定可以答いいえ、違います，或いいえ、Nじゃありません。也用も。誰的、哪裡的、什麼的用の。",
+      [
+        ["わたしは学生です。", "我是學生。"],
+        ["ミラーさんは先生じゃありません。", "米勒不是老師。"],
+        ["サントスさんは会社員ですか。……はい、会社員です。", "也可以答はい、そうです。"],
+        ["田中さんは学生ですか。……いいえ、違います。", "不是的話用違います。"],
+        ["これはわたしの傘です。", "這是我的傘。"],
+        ["ミラーさんは会社員です。山田さんも会社員です。", "山田也是。"],
+        ["ドイツの車です。", "德國的車。"],
+        ["何の本ですか。……日本語の本です。", "什麼書。何の的何讀なん。"]
+      ]),
+    typeBlock("t-demo", "五、指示詞", "第2課指東西，第3課指地方。", "",
+      "これ、それ、あれ、どれ單獨用。この、その、あの、どの後面一定有名詞。ここ、そこ、あそこ、どこ是地方。こちら、そちら、あちら、どちら更客氣，也可以指人或方向。",
+      [
+        ["それはわたしの傘です。", "那把傘是我的。"],
+        ["このかぎはあなたのですか。……いいえ、わたしのじゃありません。", "這把鑰匙是你的嗎。"],
+        ["あれはきれいですね。", "那個真漂亮。"],
+        ["トイレはどこですか。……あちらです。", "洗手間在哪邊。"],
+        ["教室は2階です。", "教室在二樓。2階讀にかい。"],
+        ["どの本ですか。……この本です。", "哪一本。どの後面有名詞。"]
+      ]),
+    typeBlock("t-num", "六、數字、時間、樓層", "第3–4課。不在單詞頁。", "num",
+      "4用よ，7用しち，9用く，0用れい。1、6、8、10的分和樓層常有小っ。問價錢用いくら，回答數字加円。幾點、幾月幾日要に。来週、来月、来年、きょう、あした、きのう、いつ不加に。",
+      [
+        ["4時", "よじ"], ["7時", "しちじ"], ["9時", "くじ"], ["7時半", "しちじはん"],
+        ["1分", "いっぷん"], ["10分", "じゅっぷん"], ["1階", "いっかい"], ["3階", "さんがい"], ["何階", "なんがい"],
+        ["20歳", "はたち"], ["何歳", "なんさい"],
+        ["毎朝6時に起きます。", "幾點要加に。"],
+        ["会社は9時から5時までです。", "從9點到5點。"],
+        ["3月3日に京都へ行きます。", "日期要加に。3月讀さんがつ，3日讀みっか。"],
+        ["来週京都へ行きます。", "来週不加に。"]
+      ]),
+    typeBlock("t-verb", "七、動詞形式", "第4課起，第6課加上邀請。", "verb",
+      "現在和將來、習慣，用ます。否定用ません。過去用ました。過去否定用ませんでした。邀請用ませんか。一起決定用ましょう。報告和信用書きます，不用します。します用在足球、作業、賞花。",
+      [
+        ["わたしは毎朝6時に起きます。", "每天都這樣，用ます。"],
+        ["あした大阪城へ行きます。", "明天也用ます，不用ました。"],
+        ["きのうの晩手紙を書きました。", "昨天用ました。"],
+        ["きのうの晩テレビを見ましたか。……いいえ、見ませんでした。", "昨晚沒看，是過去否定。"],
+        ["毎朝新聞を読みますか。……いいえ、読みません。", "每天看不看，否定用ません。"],
+        ["いっしょに美術館へ行きませんか。……ええ、行きましょう。", "邀請，然後同意。"],
+        ["あした何をしますか。……レポートを書きます。", "報告用書きます。"],
+        ["きのう何をしましたか。……宿題をしました。", "作業用します。"]
+      ]),
+    typeBlock("t-move", "八、去、來、回去", "第5課。", "",
+      "目的地用へ，寫へ，讀え。交通工具用で。走路用歩いて，不再加で。和誰用と。一個人用一人で。怎麼去用何で，讀なんで。哪裡都不去，用どこも或どこへも，動詞要否定。",
+      [
+        ["わたしは京都へ行きます。", "去京都。"],
+        ["バスで学校へ行きます。", "坐公車去學校。"],
+        ["何でうちへ帰りますか。……歩いて帰ります。", "走路不加で。"],
+        ["家族と日本へ来ました。", "和家人來的。"],
+        ["一人で行きました。", "一個人去的。不說一人と。"],
+        ["あしたどこへも行きません。", "明天哪裡都不去。"]
+      ]),
+    typeBlock("t-give", "九、給、收、已經", "第7課。Quiz 4 考過把句子反過來說。", "",
+      "給出去：あげます、送ります、貸します、教えます、書きます、電話をかけます，對方用に。拿進來：もらいます、借ります、習います。人可以用に或から。公司、圖書館、學校只用から。反過來說時，人和動詞一起換。已經用もう加ました。還沒有用まだです。接下來用これから加ます。",
+      [
+        ["サントスさんはマリアさんに花をあげました。", "山托斯送花給瑪麗亞。"],
+        ["マリアさんはサントスさんに花をもらいました。", "反過來：瑪麗亞收到山托斯的花。"],
+        ["山田さんはタワポンさんに日本語を教えました。", "山田教塔瓦蓬日語。"],
+        ["タワポンさんは山田さんに日本語を習いました。", "反過來：塔瓦蓬向山田學日語。"],
+        ["ワンさんはミラーさんにお金を貸しました。", "小王把錢借給米勒。貸是借出。"],
+        ["ミラーさんはワンさんにお金を借りました。", "反過來：米勒向小王借錢。"],
+        ["図書館から本を借りました。", "向圖書館借，用から。"],
+        ["もう京都へ行きましたか。……はい、もう行きました。", "已經去了。"],
+        ["もう宿題をしましたか。……いいえ、まだです。これからします。", "還沒有，接下來做。"]
+      ]),
+    typeBlock("t-adj", "十、形容詞", "第8課。", "adj",
+      "な形容詞：です，否定じゃありません，接名詞加な。い形容詞：です，否定把い改成くないです，接名詞不加な。いい的否定是よくないです。とても接肯定，あまり接否定。怎麼樣用どう。什麼樣的後面有名詞，用どんな。相反用が，同一方向用そして。天氣熱是暑い，茶和湯是熱い。天氣冷是寒い，摸起來涼是冷たい。",
+      [
+        ["大阪はにぎやかです。", "大阪很熱鬧。な形容詞。"],
+        ["イーさんは暇じゃありません。", "イー沒空。不要寫暇くないです。"],
+        ["きれいな花を買いました。", "漂亮的花。な形容詞加な。"],
+        ["この自転車は新しくないです。", "這輛自行車不新。"],
+        ["新しい車を買いました。", "い形容詞直接接名詞。"],
+        ["この辞書はよくないです。", "這本詞典不好。不要寫いくないです。"],
+        ["きょうはとても寒いです。", "今天很冷。"],
+        ["そのパソコンはあまりよくないです。", "那台電腦不太好。"],
+        ["日本の食べ物はおいしいですが、高いです。", "好吃，但是貴。"],
+        ["地下鉄は便利です。そして、きれいです。", "方便，而且乾淨。"],
+        ["奈良はどんな町ですか。……静かな町です。", "什麼樣的城市。"]
+      ]),
+    typeBlock("t-l9", "十一、喜歡、懂、有、因為", "第9課。", "l9",
+      "喜歡、討厭、擅長、不擅長、懂、有，對象都用が，不用を。好き、嫌い、上手、下手的否定是じゃありません。わかりません、ありません是動詞否定。肯定的程度用よく、だいたい、たくさん、少し。否定用あまり、全然。原因放前面，用から。名詞用ですから。不要寫だから。問原因用どうして。講自己的丈夫、妻子用夫、妻。講別人的用ご主人、奥さん。",
+      [
+        ["わたしはイタリア料理が好きです。", "我喜歡意大利菜。"],
+        ["ダンスが好きですか。……いいえ、好きじゃありません。", "不喜歡。"],
+        ["カラオケが好きですか。……いいえ、あまり好きじゃありません。", "不大喜歡。"],
+        ["マリアさんはダンスが上手です。", "瑪麗亞跳舞很行。"],
+        ["料理が上手ですか。……いいえ、上手じゃありません。", "不擅長。"],
+        ["シュミットさんは英語がよくわかります。", "英語很懂。"],
+        ["テレーザちゃんは漢字があまりわかりません。", "不大懂漢字。"],
+        ["山田さんの奥さんはフランス語が全然わかりません。", "完全不懂。"],
+        ["消しゴムがありますか。……はい、あります。", "有。"],
+        ["名刺がありますか。……いいえ、ありません。", "沒有。"],
+        ["わたしは日曜日に試験があります。", "星期天有考試。"],
+        ["どうして京都へ行きませんか。……約束がありますから。", "因為有約。"],
+        ["映画が好きですから、毎晩見ます。", "因為喜歡，所以每晚看。"],
+        ["どうしてご主人はテニスをしませんか。……夫はスポーツが嫌いですから。", "問句用ご主人，回答自己的丈夫用夫。"]
+      ]),
+    typeBlock("t-ask", "十二、疑問詞", "第1–9課都會出現。看回答決定用哪個。", "qword",
+      "何的讀音要看後面。何を、何も讀なに。何で、何の、何月、何年、何日、何時、何分、何階、何歳、何曜日、何番線的何讀なん。何語讀なにご。",
+      [
+        ["いつ日本へ来ましたか。……去年の9月に来ました。", "什麼時候。"],
+        ["だれと来ましたか。……家族と来ました。", "和誰。"],
+        ["何で学校へ来ましたか。……バスで来ました。", "用什麼。何で讀なんで。"],
+        ["どこで買いましたか。……大阪で買いました。", "在哪裡做的，用どこで。"],
+        ["どこへ行きますか。……京都へ行きます。", "去哪裡，用どこへ。"],
+        ["何をしますか。……テニスをします。", "做什麼。何を讀なにを。"],
+        ["これはいくらですか。……300円です。", "多少錢。"],
+        ["これはだれの傘ですか。……わたしのです。", "誰的。"],
+        ["あの方はどなたですか。", "那位是誰。客氣用どなた。"],
+        ["教室は何階ですか。……2階です。", "幾樓。何階讀なんがい。"],
+        ["どんな映画が好きですか。……アメリカの映画が好きです。", "什麼樣的，後面有名詞。"],
+        ["勉強はどうですか。……おもしろいです。", "怎麼樣。"],
+        ["どうして料理を習いますか。……下手ですから。", "為什麼。"]
+      ]),
+    typeBlock("t-ox", "十三、句子對不對", "第1–9課。先看對話或規則，再看總結。", "ox",
+      "總結多一個字、換一個詞、換一個助詞，都算錯。超出第1–9課的說法也算錯，例如ている、たい、だから、好きくない、全然接肯定。",
+      [
+        ["サッカーが好きです。", "對話說喜歡足球。總結如果改成網球，就算錯。"],
+        ["少しわかりますが、難しいです。", "只懂一點。總結寫成完全不懂，就算錯。"],
+        ["図書館に本を借りました。", "組織要用から，這句錯。"],
+        ["来週に行きます。", "来週不加に，這句錯。"],
+        ["時間がありませんから、行きません。", "原因用から，這句對。不要寫だから。"]
+      ])
+  ].join("");
+  return `<section id="types"><h2>第1–9課題型</h2>
+    <p>先看這一題要你寫什麼，再按「練這個題型」。單詞三題只會抽第5–9課。名詞句、指示詞、數字時間是第1–4課，出現在單詞頁以外。</p>
+    <div class="chips">
+      <a href="#t-kanji">漢字</a><a href="#t-hira">平假名</a><a href="#t-kata">片假名</a>
+      <a href="#t-noun">名詞句</a><a href="#t-demo">指示詞</a><a href="#t-num">數字時間</a>
+      <a href="#t-verb">動詞</a><a href="#t-move">移動</a><a href="#t-give">給和收</a>
+      <a href="#t-adj">形容詞</a><a href="#t-l9">第9課</a><a href="#t-ask">疑問詞</a><a href="#t-ox">對不對</a>
+    </div>
+    ${blocks}
+  </section>`;
+}
+function drill(pool) {
+  currentMode = "drill";
+  currentDrill = pool;
+  const seen = seenSet();
+  const blocked = new Set();
+  const n = pool === "ox" || pool === "qword" ? 6 : 8;
+  const items = take(pool, n, null, blocked, seen);
+  saveSet(SEEN, seen, false);
+  const root = document.getElementById("paper");
+  root.innerHTML = `<h3>${esc(DRILL_NAME[pool] || pool)}</h3><p>這個題型 ${items.length} 題。再出一份會繼續抽同一題型。</p>` + items.map((it, i) => questionHTML(it, i + 1)).join("");
+  document.querySelectorAll("button[data-mode]").forEach(b => b.classList.remove("on"));
+  document.getElementById("scoreLine").textContent = `${DRILL_NAME[pool]} ${items.length} 題。`;
+  document.getElementById("quiz").scrollIntoView({ behavior: "smooth", block: "start" });
 }
 function renderL9() {
   const blocks = NOTES.map(b => `<div class="block"><h3>${jpHtml(b.h)}</h3><p>${esc(b.p)}</p>${examplesHTML(b.ex)}</div>`).join("");
@@ -615,7 +788,8 @@ function renderQuiz() {
   </section>`;
 }
 
-let deck = [], deckI = 0, currentMode = "paper";
+let deck = [], deckI = 0, currentMode = "paper", currentDrill = "";
+const DRILL_NAME = {kanji:"寫漢字", hira:"寫平假名", kata:"寫片假名", particle:"助詞", verb:"動詞", adj:"形容詞", l9:"第9課", qword:"疑問詞", num:"數字和時間", ox:"對不對"};
 function showCard() {
   const meta = document.getElementById("flashMeta");
   const zh = document.getElementById("flashZh");
@@ -644,6 +818,8 @@ function bind() {
       return;
     }
     if (e.target.id === "stopLink" || e.target.closest("#stopLink")) { e.preventDefault(); stopSpeak(); toast("已停止"); return; }
+    const drillBtn = e.target.closest("button[data-drill]");
+    if (drillBtn) { drill(drillBtn.dataset.drill); return; }
     const modeBtn = e.target.closest("button[data-mode]");
     if (modeBtn) { currentMode = modeBtn.dataset.mode; renderPaper(currentMode, true); return; }
     const check = e.target.closest("button.check");
@@ -673,7 +849,10 @@ function bind() {
       return;
     }
     if (e.target.id === "revealAll") document.querySelectorAll("#paper .q").forEach(box => gradeBox(box, true));
-    if (e.target.id === "again") renderPaper(currentMode, true);
+    if (e.target.id === "again") {
+      if (currentMode === "drill") drill(currentDrill);
+      else renderPaper(currentMode, true);
+    }
   });
   const search = document.getElementById("search");
   search.addEventListener("input", () => {
@@ -688,7 +867,7 @@ function bind() {
 
 const counts = BANK.reduce((m, it) => { m[it.pool] = (m[it.pool] || 0) + 1; return m; }, {});
 document.getElementById("countPill").textContent = `題庫 ${BANK.length} 題，生字 ${VOCAB.length} 個`;
-document.getElementById("app").innerHTML = renderScope() + renderQuiz() + renderL9() + renderCards();
+document.getElementById("app").innerHTML = renderScope() + renderTypes() + renderQuiz() + renderL9() + renderCards();
 bind();
 renderPaper("paper");
 document.getElementById("stopLink").addEventListener("click", e => { e.preventDefault(); stopSpeak(); });
